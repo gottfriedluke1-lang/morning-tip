@@ -1,0 +1,1188 @@
+{
+ "Houston": [
+  {
+   "date": "2026-11-28T00:30Z",
+   "id": "401925703",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Oakland Golden Grizzlies",
+   "opp_abbr": "OAK",
+   "us": "77",
+   "them": "46",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "CBSSN"
+   ]
+  },
+  {
+   "date": "2026-11-29T21:00Z",
+   "id": "401922232",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Queens University Royals",
+   "opp_abbr": "QUC",
+   "us": "95",
+   "them": "60",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN+"
+   ]
+  }
+ ],
+ "Virginia": [
+  {
+   "date": "2026-11-25T17:00Z",
+   "id": "401920428",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Marquette Golden Eagles",
+   "opp_abbr": "MARQ",
+   "us": "60",
+   "them": "54",
+   "result": "W",
+   "status": "Final",
+   "note": "Battle 4 Atlantis - Signature Series",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-27T16:00Z",
+   "id": "401920429",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Xavier Musketeers",
+   "opp_abbr": "XAV",
+   "us": "83",
+   "them": "71",
+   "result": "W",
+   "status": "Final",
+   "note": "Battle 4 Atlantis - Signature Series",
+   "tv": [
+    "ESPN2"
+   ]
+  }
+ ],
+ "Florida": [
+  {
+   "date": "2026-11-25T00:00Z",
+   "id": "401906774",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Milwaukee Panthers",
+   "opp_abbr": "MILW",
+   "us": "76",
+   "them": "67",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SECN+"
+   ]
+  },
+  {
+   "date": "2026-12-02T02:30Z",
+   "id": "401906775",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Duke Blue Devils",
+   "opp_abbr": "DUKE",
+   "us": "63",
+   "them": "74",
+   "result": "L",
+   "status": "Final",
+   "note": "SEC/ACC Men's Challenge",
+   "tv": [
+    "ESPN"
+   ]
+  }
+ ],
+ "Illinois": [
+  {
+   "date": "2026-11-24T01:00Z",
+   "id": "401913530",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Winthrop Eagles",
+   "opp_abbr": "WIN",
+   "us": "133",
+   "them": "83",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "BTN"
+   ]
+  },
+  {
+   "date": "2026-11-27T23:00Z",
+   "id": "401913531",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Western Kentucky Hilltoppers",
+   "opp_abbr": "WKU",
+   "us": "116",
+   "them": "76",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "FS1"
+   ]
+  }
+ ],
+ "Texas": [
+  {
+   "date": "2026-11-26T19:30Z",
+   "id": "401906869",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Georgetown Hoyas",
+   "opp_abbr": "GTWN",
+   "us": "92",
+   "them": "83",
+   "result": "W",
+   "status": "Final",
+   "note": "Rady Children's Invitational",
+   "tv": [
+    "FS1"
+   ]
+  },
+  {
+   "date": "2026-11-27T22:00Z",
+   "id": "401921718",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Saint Mary's Gaels",
+   "opp_abbr": "SMC",
+   "us": "76",
+   "them": "73",
+   "result": "W",
+   "status": "Final",
+   "note": "Rady Children's Invitational - Championship",
+   "tv": [
+    "Fox"
+   ]
+  },
+  {
+   "date": "2026-12-02T02:00Z",
+   "id": "401906870",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Louisville Cardinals",
+   "opp_abbr": "LOU",
+   "us": "77",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "SEC/ACC Men's Challenge",
+   "tv": [
+    "ESPN2"
+   ]
+  }
+ ],
+ "Arizona": [
+  {
+   "date": "2026-11-24T04:55Z",
+   "id": "401909743",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Colorado State Rams",
+   "opp_abbr": "CSU",
+   "us": "96",
+   "them": "83",
+   "result": "W",
+   "status": "Final",
+   "note": "Southwest Maui Invitational",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-24T22:00Z",
+   "id": "401921710",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Providence Friars",
+   "opp_abbr": "PROV",
+   "us": "84",
+   "them": "66",
+   "result": "W",
+   "status": "Final",
+   "note": "Southwest Maui Invitational",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-25T19:30Z",
+   "id": "401921715",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Ole Miss Rebels",
+   "opp_abbr": "MISS",
+   "us": "84",
+   "them": "73",
+   "result": "W",
+   "status": "Final",
+   "note": "Southwest Maui Invitational - Championship",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-12-02T02:00Z",
+   "id": "401909744",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "LSU New Orleans Privateers",
+   "opp_abbr": "NOLA",
+   "us": "97",
+   "them": "63",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN+"
+   ]
+  }
+ ],
+ "Louisville": [
+  {
+   "date": "2026-11-25T01:37Z",
+   "id": "401915942",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Texas Tech Red Raiders",
+   "opp_abbr": "TTU",
+   "us": "72",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-11-27T02:00Z",
+   "id": "401920530",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "St. John's Red Storm",
+   "opp_abbr": "SJU",
+   "us": "93",
+   "them": "90",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-28T02:00Z",
+   "id": "401920534",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Tennessee Volunteers",
+   "opp_abbr": "TENN",
+   "us": "84",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16 - Bracket Final",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-11-29T03:30Z",
+   "id": "401920536",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Creighton Bluejays",
+   "opp_abbr": "CREI",
+   "us": "96",
+   "them": "69",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16 - Championship",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-12-02T02:00Z",
+   "id": "401906870",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Texas Longhorns",
+   "opp_abbr": "TEX",
+   "us": "64",
+   "them": "77",
+   "result": "L",
+   "status": "Final",
+   "note": "SEC/ACC Men's Challenge",
+   "tv": [
+    "ESPN2"
+   ]
+  }
+ ],
+ "Michigan State": [
+  {
+   "date": "2026-11-26T21:30Z",
+   "id": "401925757",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Arkansas Razorbacks",
+   "opp_abbr": "ARK",
+   "us": "70",
+   "them": "67",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "CBS"
+   ]
+  }
+ ],
+ "Texas Tech": [
+  {
+   "date": "2026-11-25T01:37Z",
+   "id": "401915942",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Louisville Cardinals",
+   "opp_abbr": "LOU",
+   "us": "64",
+   "them": "72",
+   "result": "L",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-11-27T04:57Z",
+   "id": "401920531",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Oregon Ducks",
+   "opp_abbr": "ORE",
+   "us": "62",
+   "them": "59",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-28T04:30Z",
+   "id": "401920535",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "San Diego State Aztecs",
+   "opp_abbr": "SDSU",
+   "us": "78",
+   "them": "75",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16 - Fifth Place Game",
+   "tv": [
+    "ESPN2"
+   ]
+  }
+ ],
+ "Kansas": [
+  {
+   "date": "2026-11-24T01:00Z",
+   "id": "401909788",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Denver Pioneers",
+   "opp_abbr": "DEN",
+   "us": "84",
+   "them": "67",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN+"
+   ]
+  },
+  {
+   "date": "2026-11-27T22:00Z",
+   "id": "401909789",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Villanova Wildcats",
+   "opp_abbr": "VILL",
+   "us": "65",
+   "them": "50",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-12-02T01:00Z",
+   "id": "401909790",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Northern Iowa Panthers",
+   "opp_abbr": "UNI",
+   "us": "80",
+   "them": "57",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN+"
+   ]
+  }
+ ],
+ "Tennessee": [
+  {
+   "date": "2026-11-24T20:00Z",
+   "id": "401906853",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Maryland Terrapins",
+   "opp_abbr": "MD",
+   "us": "72",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-11-26T20:30Z",
+   "id": "401920529",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Iowa State Cyclones",
+   "opp_abbr": "ISU",
+   "us": "75",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-11-28T02:00Z",
+   "id": "401920534",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Louisville Cardinals",
+   "opp_abbr": "LOU",
+   "us": "64",
+   "them": "84",
+   "result": "L",
+   "status": "Final",
+   "note": "Players Era 16 - Bracket Final",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-12-02T00:00Z",
+   "id": "401906854",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Florida State Seminoles",
+   "opp_abbr": "FSU",
+   "us": "87",
+   "them": "75",
+   "result": "W",
+   "status": "Final",
+   "note": "SEC/ACC Men's Challenge",
+   "tv": [
+    "ESPN2"
+   ]
+  }
+ ],
+ "Vanderbilt": [
+  {
+   "date": "2026-11-25T00:00Z",
+   "id": "401916319",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Ohio State Buckeyes",
+   "opp_abbr": "OSU",
+   "us": "72",
+   "them": "66",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "Peacock"
+   ]
+  },
+  {
+   "date": "2026-11-27T19:00Z",
+   "id": "401921827",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Southern Jaguars",
+   "opp_abbr": "SOU",
+   "us": "111",
+   "them": "56",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SECN+"
+   ]
+  }
+ ],
+ "Duke": [
+  {
+   "date": "2026-11-26T00:00Z",
+   "id": "401909568",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "UConn Huskies",
+   "opp_abbr": "CONN",
+   "us": "77",
+   "them": "63",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "Prime Video"
+   ]
+  },
+  {
+   "date": "2026-12-02T02:30Z",
+   "id": "401906775",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Florida Gators",
+   "opp_abbr": "FLA",
+   "us": "74",
+   "them": "63",
+   "result": "W",
+   "status": "Final",
+   "note": "SEC/ACC Men's Challenge",
+   "tv": [
+    "ESPN"
+   ]
+  }
+ ],
+ "UCLA": [
+  {
+   "date": "2026-11-23T00:00Z",
+   "id": "401920905",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Delaware Blue Hens",
+   "opp_abbr": "DEL",
+   "us": "85",
+   "them": "48",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "B1G+"
+   ]
+  },
+  {
+   "date": "2026-11-26T22:00Z",
+   "id": "401917547",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Saint Mary's Gaels",
+   "opp_abbr": "SMC",
+   "us": "70",
+   "them": "85",
+   "result": "L",
+   "status": "Final",
+   "note": "Rady Children's Invitational",
+   "tv": [
+    "FS1"
+   ]
+  },
+  {
+   "date": "2026-11-27T19:30Z",
+   "id": "401921717",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Georgetown Hoyas",
+   "opp_abbr": "GTWN",
+   "us": "75",
+   "them": "63",
+   "result": "W",
+   "status": "Final",
+   "note": "Rady Children's Invitational - Consolation",
+   "tv": [
+    "Fox"
+   ]
+  },
+  {
+   "date": "2026-12-02T03:00Z",
+   "id": "401921875",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Oregon Ducks",
+   "opp_abbr": "ORE",
+   "us": "88",
+   "them": "73",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "FS1"
+   ]
+  }
+ ],
+ "St. John's": [
+  {
+   "date": "2026-11-25T04:18Z",
+   "id": "401915943",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Oregon Ducks",
+   "opp_abbr": "ORE",
+   "us": "90",
+   "them": "79",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-11-27T02:00Z",
+   "id": "401920530",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Louisville Cardinals",
+   "opp_abbr": "LOU",
+   "us": "90",
+   "them": "93",
+   "result": "L",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-27T18:00Z",
+   "id": "401920533",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Iowa State Cyclones",
+   "opp_abbr": "ISU",
+   "us": "80",
+   "them": "75",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16 - Third Place Game",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-12-01T23:30Z",
+   "id": "401920683",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Columbia Lions",
+   "opp_abbr": "COLU",
+   "us": "92",
+   "them": "57",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN+"
+   ]
+  }
+ ],
+ "UConn": [
+  {
+   "date": "2026-11-26T00:00Z",
+   "id": "401909568",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Duke Blue Devils",
+   "opp_abbr": "DUKE",
+   "us": "63",
+   "them": "77",
+   "result": "L",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "Prime Video"
+   ]
+  },
+  {
+   "date": "2026-11-30T23:30Z",
+   "id": "401920687",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Rider Broncs",
+   "opp_abbr": "RID",
+   "us": "103",
+   "them": "49",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "FS1"
+   ]
+  }
+ ],
+ "LSU": [
+  {
+   "date": "2026-11-25T19:00Z",
+   "id": "401921669",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Arizona State Sun Devils",
+   "opp_abbr": "ASU",
+   "us": "94",
+   "them": "92",
+   "result": "W",
+   "status": "Final/2OT",
+   "note": "Acrisure Series",
+   "tv": [
+    "CBSSN"
+   ]
+  },
+  {
+   "date": "2026-11-27T00:00Z",
+   "id": "401918972",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "SMU Mustangs",
+   "opp_abbr": "SMU",
+   "us": "95",
+   "them": "86",
+   "result": "W",
+   "status": "Final/OT",
+   "note": "Acrisure Series",
+   "tv": [
+    "CBSSN"
+   ]
+  },
+  {
+   "date": "2026-12-02T02:00Z",
+   "id": "401909731",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Wake Forest Demon Deacons",
+   "opp_abbr": "WAKE",
+   "us": "84",
+   "them": "80",
+   "result": "W",
+   "status": "Final",
+   "note": "SEC/ACC Men's Challenge",
+   "tv": [
+    "SEC Network"
+   ]
+  }
+ ],
+ "Nebraska": [
+  {
+   "date": "2026-11-25T22:00Z",
+   "id": "401926065",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Southern Jaguars",
+   "opp_abbr": "SOU",
+   "us": "101",
+   "them": "72",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "BTN"
+   ]
+  }
+ ],
+ "Indiana": [
+  {
+   "date": "2026-11-25T00:00Z",
+   "id": "401916291",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Jacksonville Dolphins",
+   "opp_abbr": "JAX",
+   "us": "82",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "B1G+"
+   ]
+  },
+  {
+   "date": "2026-11-27T23:00Z",
+   "id": "401911030",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Bowling Green Falcons",
+   "opp_abbr": "BGSU",
+   "us": "93",
+   "them": "57",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "BTN"
+   ]
+  },
+  {
+   "date": "2026-12-02T01:00Z",
+   "id": "401921873",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Rutgers Scarlet Knights",
+   "opp_abbr": "RUTG",
+   "us": "77",
+   "them": "61",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "FS1"
+   ]
+  }
+ ],
+ "Miami": [
+  {
+   "date": "2026-11-24T20:00Z",
+   "id": "401915941",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "TCU Horned Frogs",
+   "opp_abbr": "TCU",
+   "us": "71",
+   "them": "84",
+   "result": "L",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPNU"
+   ]
+  },
+  {
+   "date": "2026-11-26T20:30Z",
+   "id": "401920537",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Michigan Wolverines",
+   "opp_abbr": "MICH",
+   "us": "97",
+   "them": "70",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-28T01:30Z",
+   "id": "401920543",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Alabama Crimson Tide",
+   "opp_abbr": "ALA",
+   "us": "87",
+   "them": "81",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16 - Fifth Place Game",
+   "tv": [
+    "ESPNU"
+   ]
+  }
+ ],
+ "BYU": [
+  {
+   "date": "2026-11-23T22:00Z",
+   "id": "401921708",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Washington Huskies",
+   "opp_abbr": "WASH",
+   "us": "83",
+   "them": "77",
+   "result": "W",
+   "status": "Final",
+   "note": "Southwest Maui Invitational",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-24T19:30Z",
+   "id": "401921709",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Ole Miss Rebels",
+   "opp_abbr": "MISS",
+   "us": "63",
+   "them": "73",
+   "result": "L",
+   "status": "Final",
+   "note": "Southwest Maui Invitational",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-25T22:30Z",
+   "id": "401921716",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Providence Friars",
+   "opp_abbr": "PROV",
+   "us": "85",
+   "them": "82",
+   "result": "W",
+   "status": "Final",
+   "note": "Southwest Maui Invitational - Third Place Game",
+   "tv": [
+    "ESPN2"
+   ]
+  }
+ ],
+ "USC": [
+  {
+   "date": "2026-11-23T01:00Z",
+   "id": "401926774",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Louisiana Ragin' Cajuns",
+   "opp_abbr": "UL",
+   "us": "82",
+   "them": "56",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "B1G+"
+   ]
+  },
+  {
+   "date": "2026-11-25T22:17Z",
+   "id": "401921670",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "South Carolina Gamecocks",
+   "opp_abbr": "SC",
+   "us": "71",
+   "them": "69",
+   "result": "W",
+   "status": "Final",
+   "note": "Acrisure Series",
+   "tv": [
+    "CBSSN"
+   ]
+  },
+  {
+   "date": "2026-11-26T21:30Z",
+   "id": "401921673",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Utah State Aggies",
+   "opp_abbr": "USU",
+   "us": "74",
+   "them": "78",
+   "result": "L",
+   "status": "Final",
+   "note": "Acrisure Series",
+   "tv": [
+    "CBSSN"
+   ]
+  }
+ ],
+ "Ole Miss": [
+  {
+   "date": "2026-11-23T19:30Z",
+   "id": "401918076",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Clemson Tigers",
+   "opp_abbr": "CLEM",
+   "us": "82",
+   "them": "62",
+   "result": "W",
+   "status": "Final",
+   "note": "Southwest Maui Invitational",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-24T19:30Z",
+   "id": "401921709",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "BYU Cougars",
+   "opp_abbr": "BYU",
+   "us": "73",
+   "them": "63",
+   "result": "W",
+   "status": "Final",
+   "note": "Southwest Maui Invitational",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-25T19:30Z",
+   "id": "401921715",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Arizona Wildcats",
+   "opp_abbr": "ARIZ",
+   "us": "73",
+   "them": "84",
+   "result": "L",
+   "status": "Final",
+   "note": "Southwest Maui Invitational - Championship",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-12-02T02:00Z",
+   "id": "401920383",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Virginia Tech Hokies",
+   "opp_abbr": "VT",
+   "us": "72",
+   "them": "66",
+   "result": "W",
+   "status": "Final",
+   "note": "SEC/ACC Men's Challenge",
+   "tv": [
+    "ACC Network"
+   ]
+  }
+ ],
+ "Alabama": [
+  {
+   "date": "2026-11-25T03:05Z",
+   "id": "401906762",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Baylor Bears",
+   "opp_abbr": "BAY",
+   "us": "63",
+   "them": "68",
+   "result": "L",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-11-27T02:00Z",
+   "id": "401920539",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Kansas State Wildcats",
+   "opp_abbr": "KSU",
+   "us": "104",
+   "them": "91",
+   "result": "W",
+   "status": "Final",
+   "note": "Players Era 16",
+   "tv": [
+    "ESPNU"
+   ]
+  },
+  {
+   "date": "2026-11-28T01:30Z",
+   "id": "401920543",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Miami Hurricanes",
+   "opp_abbr": "MIA",
+   "us": "81",
+   "them": "87",
+   "result": "L",
+   "status": "Final",
+   "note": "Players Era 16 - Fifth Place Game",
+   "tv": [
+    "ESPNU"
+   ]
+  }
+ ],
+ "Pittsburgh": [
+  {
+   "date": "2026-11-24T18:30Z",
+   "id": "401906806",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Oklahoma Sooners",
+   "opp_abbr": "OU",
+   "us": "79",
+   "them": "68",
+   "result": "W",
+   "status": "Final",
+   "note": "Fort Myers Tip-Off - Beach Division",
+   "tv": [
+    "FS2"
+   ]
+  },
+  {
+   "date": "2026-11-27T00:00Z",
+   "id": "401909506",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "DePaul Blue Demons",
+   "opp_abbr": "DEP",
+   "us": "71",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "Fort Myers Tip-Off - Beach Division",
+   "tv": [
+    "FS1"
+   ]
+  },
+  {
+   "date": "2026-12-02T00:00Z",
+   "id": "401909710",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Missouri Tigers",
+   "opp_abbr": "MIZ",
+   "us": "74",
+   "them": "61",
+   "result": "W",
+   "status": "Final",
+   "note": "SEC/ACC Men's Challenge",
+   "tv": [
+    "SEC Network"
+   ]
+  }
+ ]
+}

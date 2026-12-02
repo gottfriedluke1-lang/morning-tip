@@ -1,0 +1,62 @@
+{
+ "torvik": {
+  "ok": true,
+  "detail": "365 teams"
+ },
+ "cbb_scoreboards": {
+  "ok": true,
+  "detail": "66 yesterday, 71 today"
+ },
+ "cbb_rankings": {
+  "ok": true,
+  "detail": "AP Top 25, Coaches Poll"
+ },
+ "cbb_summaries": {
+  "ok": true,
+  "detail": "65 summaries, 0 failed"
+ },
+ "cbb_tracked_teams": {
+  "ok": true,
+  "detail": "ok"
+ },
+ "cbb_news": {
+  "ok": true,
+  "detail": "26 items"
+ },
+ "cbb_ap_tuesday": {
+  "ok": true,
+  "detail": "not Tuesday, skipped"
+ },
+ "nhl": {
+  "ok": true,
+  "detail": "ok"
+ },
+ "nfl": {
+  "ok": true,
+  "detail": "ok"
+ },
+ "nba": {
+  "ok": true,
+  "detail": "ok"
+ },
+ "mlb": {
+  "ok": true,
+  "detail": "9 items"
+ },
+ "epl": {
+  "ok": true,
+  "detail": "3 fixtures"
+ },
+ "golf": {
+  "ok": true,
+  "detail": "1 events"
+ },
+ "youtube": {
+  "ok": true,
+  "detail": "10 games searched"
+ },
+ "links": {
+  "ok": true,
+  "detail": "76 players linked"
+ }
+}

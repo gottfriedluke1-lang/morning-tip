@@ -1,0 +1,109 @@
+{
+ "news": [
+  {
+   "published": "2026-12-02T15:00:13Z",
+   "type": "Story",
+   "headline": "Betting on Tiger in his return? Here are two bets to make and one to pass on",
+   "description": "Pamela Maldonado explains how to bet Tiger Wood's return to golf this week at the Hero World Challenge in the Bahamas.",
+   "byline": "Pamela Maldonado",
+   "url": "https://www.espn.com/betting/golf/story/_/id/50661491/bets-make-tiger-woods-pga-return",
+   "story_id": "50661491"
+  },
+  {
+   "published": "2026-12-02T13:59:45Z",
+   "type": "Story",
+   "headline": "What are the expectations this week and moving forward for Tiger Woods?",
+   "description": "Woods is making his return to tournament golf at the Hero World Challenge. What can we expect to see and what could it mean for the upcoming season?",
+   "byline": "Paolo Uggetti",
+   "url": "https://www.espn.com/golf/story/_/id/50654746/tiger-woods-hero-world-challenge-expectations",
+   "story_id": "50654746"
+  },
+  {
+   "published": "2026-12-01T23:33:18Z",
+   "type": "Media",
+   "headline": "Tiger: It's going to be 'a lot of fun' competing in Hero World Challenge",
+   "description": "Tiger: It's going to be 'a lot of fun' competing in Hero World Challenge",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50657785/going-lot-fun-competing-hero-world-challenge",
+   "story_id": "50657785"
+  },
+  {
+   "published": "2026-12-01T23:33:56Z",
+   "type": "HeadlineNews",
+   "headline": "Tiger Woods on 'good side' of recovery, ready for Hero World Challenge",
+   "description": "In his first news conference since his DUI arrest in March, 15-time major champion Tiger Woods said he's ready to put \"pen to paper\" in this week's Hero World Challenge and is on the \"good side\" in terms of his health.",
+   "byline": "Mark Schlabach",
+   "url": "https://www.espn.com/golf/story/_/id/50654462/tiger-woods-good-side-recovery-ready-return",
+   "story_id": "50654462"
+  }
+ ],
+ "events": [
+  {
+   "name": "Hero World Challenge",
+   "date": "2026-12-03T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Si Woo Kim",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Akshay Bhatia",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Michael Brennan",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Ryan Gerard",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Sepp Straka",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Robert MacIntyre",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "J.J. Spaun",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Jacob Bridgeman",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Sam Burns",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Chris Gotterup",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Rickie Fowler",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Keegan Bradley",
+     "score": "E"
+    }
+   ]
+  }
+ ]
+}

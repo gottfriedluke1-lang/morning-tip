@@ -1,0 +1,23 @@
+{
+  "edition_name": "The Morning Tip",
+  "timezone": "America/New_York",
+  "site_url": "SET_AFTER_PAGES_ENABLED",
+  "cbb": {
+    "favorite_team": {"name": "Villanova", "espn_id": 222},
+    "coaching_watch": [
+      {"coach": "Jerrod Calhoun", "team": "Cincinnati", "espn_id": 2132, "note": "first year at Cincinnati after Utah State"},
+      {"coach": "Niko Medved", "team": "Minnesota", "espn_id": 135, "note": "second year at Minnesota after Colorado State"}
+    ],
+    "power_conference_ids": [1, 2, 4, 7, 8, 23],
+    "x_accounts": ["JonRothstein", "GoodmanHoops", "ryanhammer09", "TheFieldOf68", "MarchMadnessMBB", "CBBonFOX", "RobDauster", "KyleNeubeck", "PeteNakos_", "ZagsBlog"]
+  },
+  "pro": {
+    "nfl": {"team": "min", "name": "Minnesota Vikings", "division": "NFC North"},
+    "nhl": {"team": "nyi", "nhl_abbrev": "NYI", "name": "New York Islanders"},
+    "nba": {"team": "hou", "name": "Houston Rockets", "player": {"name": "James Harden", "espn_id": 3992}},
+    "mlb": {"team": "nym", "name": "New York Mets"},
+    "epl": {"team_id": 367, "name": "Tottenham Hotspur"},
+    "golf": {"tours": ["pga"]}
+  },
+  "national_tv": ["ESPN", "ESPN2", "ABC", "CBS", "FOX", "FS1", "TNT", "TBS", "truTV", "BTN", "ACC Network", "SEC Network", "ESPNU", "CBSSN", "Peacock", "NBC"]
+}

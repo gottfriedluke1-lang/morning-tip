@@ -1,0 +1,5 @@
+# Raw API dumps are large and only needed during a run; the compact files (facts.md, status.json, body.html) are kept as history.
+data/*/raw/
+data/*/cbb_summaries.json
+__pycache__/
+*.pyc
