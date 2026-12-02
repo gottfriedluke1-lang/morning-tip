@@ -71,4 +71,6 @@ The body is a sequence of `<div class="wrap">…</div>` reading columns. Close t
 </div>
 ```
 
+Links open in an in-page panel (`site_template/peek.js`), and linked player and coach names get a quick-look card (`pipeline/profiles.py`), so the reader never leaves the page. Just write normal `<a href>` links. Add `class="no-peek"` only to a link that must open in a new tab.
+
 Other classes: `.w` / `.l` color win/loss cells, `.note` is small muted text, `.lede` is a slightly larger opening paragraph, and `<hr>` separates college coverage from the pros.

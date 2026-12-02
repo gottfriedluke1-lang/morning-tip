@@ -23,6 +23,11 @@ python3 pipeline/digest.py
 ```
 If either crashes outright, run it once more. Then continue no matter what: `status.json` records gaps.
 
+**If `cbb_scoreboards` failed** (the core data is missing, for example a network block shows as "403 … agent proxy"):
+- Skip step 3. Never replace a good page with an empty backup.
+- Build the edition from research alone in steps 5-6 instead: WebSearch/WebFetch for last night's scores, Villanova, today's slate and the pro teams. Say clearly in `run_notes.txt` that the structured data was unavailable.
+- Still publish and notify. A thinner edition beats no edition.
+
 ## 3. Publish the backup edition immediately
 ```bash
 python3 pipeline/backup.py && python3 pipeline/render.py --backup
@@ -53,6 +58,7 @@ facts.md covers scores, box scores, recaps, polls, Torvik, schedules, standings 
 
 ## 8. Publish the full edition
 ```bash
+python3 pipeline/profiles.py   # quick-look cards for linked names (optional; skip if it errors)
 python3 pipeline/render.py
 touch data/DATE/DONE
 git add -A && git commit -qm "Edition DATE" && git push -q
@@ -65,6 +71,7 @@ Wait about 60 seconds for GitHub Pages to deploy, then:
 sleep 60; python3 pipeline/notify.py
 ```
 `NTFY_TOPIC` is given in the scheduled task's own prompt; export it first.
+If `notify.py` fails, send the same text plus the edition link with your PushNotification tool, so the reader still hears about it.
 
 **If steps 4-8 failed:** on a normal run, don't notify (the next hourly run retries). On a LAST_CHANCE run, run `python3 pipeline/notify.py --backup`, then `touch data/DATE/DONE` and commit and push, so the reader still gets the backup edition.
 

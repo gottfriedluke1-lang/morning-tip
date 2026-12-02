@@ -27,6 +27,10 @@ with open(os.path.join(ROOT, "site_template", "page.html"), encoding="utf-8") as
 docs = os.path.join(ROOT, "docs")
 os.makedirs(os.path.join(docs, "editions"), exist_ok=True)
 shutil.copy(os.path.join(ROOT, "site_template", "style.css"), os.path.join(docs, "style.css"))
+shutil.copy(os.path.join(ROOT, "site_template", "peek.js"), os.path.join(docs, "peek.js"))
+import json
+profiles = {} if backup else (load_json(os.path.join(day, "profiles.json"), {}) or {})
+profiles_json = json.dumps(profiles, ensure_ascii=False).replace("</", "<\\/")
 open(os.path.join(docs, ".nojekyll"), "w").close()
 
 status = load_json(os.path.join(day, "status.json"), {}) or {}
@@ -53,6 +57,7 @@ def fill(root):
                 .replace("{{EDITION_LABEL}}", f"Edition {n}" + (" · backup" if backup else ""))
                 .replace("{{STATUS_NOTE}}", status_note.replace("<", "&lt;"))
                 .replace("{{ROOT}}", root)
+                .replace("{{PROFILES}}", profiles_json)
                 .replace("{{BODY}}", body))
 
 
@@ -67,7 +72,7 @@ lis = "\n".join(
     for p in items)
 arch = (page.replace("{{TITLE}}", "The Morning Tip · Archive").replace("{{DATE_LONG}}", "Archive")
         .replace("{{DATA_NOTE}}", f"{len(items)} editions").replace("{{EDITION_LABEL}}", "")
-        .replace("{{STATUS_NOTE}}", "").replace("{{ROOT}}", "")
+        .replace("{{STATUS_NOTE}}", "").replace("{{ROOT}}", "").replace("{{PROFILES}}", "{}")
         .replace("{{BODY}}", f'<div class="wrap">\n  <h2>Every edition</h2>\n  <ul class="archive">\n{lis}\n  </ul>\n</div>'))
 with open(os.path.join(docs, "archive.html"), "w", encoding="utf-8") as f:
     f.write(arch)
