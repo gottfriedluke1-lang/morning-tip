@@ -1,7 +1,7 @@
 {
   "edition_name": "The Morning Tip",
   "timezone": "America/New_York",
-  "site_url": "SET_AFTER_PAGES_ENABLED",
+  "site_url": "https://gottfriedluke1-lang.github.io/morning-tip",
   "cbb": {
     "favorite_team": {"name": "Villanova", "espn_id": 222},
     "coaching_watch": [
