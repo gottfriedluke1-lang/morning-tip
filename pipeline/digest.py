@@ -369,6 +369,28 @@ def enrich(y, t):
     save_json(os.path.join(OUT, "youtube.json"), vids)
     w()
 
+    w("## X posts embedded in today's articles (each verified through X's embed service; quote this text exactly)")
+    posts = []
+    for fname in ("cbb_news.json", "cbb_tracked.json", "nhl.json", "nfl.json", "nba.json", "mlb.json", "epl.json"):
+        blob = load_json(os.path.join(OUT, fname))
+        items = blob if isinstance(blob, list) else [a for k in ("news", "favorite_news") for a in ((blob or {}).get(k) or [])]
+        for a in items:
+            for u in ((a.get("story") or {}).get("embedded_posts") or []):
+                if u not in [p[0] for p in posts]:
+                    posts.append((u, a.get("headline")))
+    shown = 0
+    for u, src in posts[:24]:
+        try:
+            r = media.x_check(u)
+            w(f"- {r['author']} — \"{r['text']}\" — {r['byline']} — {r['url']} (embedded in: {src})")
+            shown += 1
+        except Exception:
+            pass
+    if not shown:
+        w("(none found today; use media.py xfind on articles you read)")
+    ST.ok("x_posts", f"{shown} verified of {len(posts)} found")
+    w()
+
     w("## Verified profile links (Sports Reference first, ESPN fallback). Only link names listed here or printed by links.py.")
     want = []
     summ = load_json(os.path.join(OUT, "cbb_summaries.json"), {}) or {}

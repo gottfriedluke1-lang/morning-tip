@@ -7,7 +7,7 @@ The prime directive: **something accurate always gets published and the reader a
 ## 0. Setup
 ```bash
 git config user.name "Morning Tip Bot"; git config user.email "morning-tip-bot@users.noreply.github.com"
-git pull --rebase --quiet || true
+git fetch -q origin main && git checkout -q -B main origin/main   # the checkout can start on a detached HEAD
 python3 --version
 ```
 
@@ -38,10 +38,20 @@ If the push is rejected, `git pull --rebase` and push again. After this step the
 ## 4. Read the brief
 Read `EDITORIAL.md` (the reader's requirements), `FEEDBACK.md` (newer rules, which win), `COMPONENTS.md` (HTML blocks), and all of `data/DATE/facts.md`. Skim `examples/2026-12-02-body.html` for the expected depth and voice.
 
-## 5. Research (about 20 minutes; stop at 7:35 AM New York time)
-facts.md covers scores, box scores, recaps, polls, Torvik, schedules, standings and ESPN news. Go beyond it:
+## 5. Research (use the time: until about 7:30 AM New York time)
+facts.md covers scores, box scores, recaps, polls, Torvik, schedules, standings and ESPN news. Go beyond it. **Don't rush:** the reader wants a 15-minute read on busy nights. Finishing at 6:55 with a thin edition is a failure, even if every fact is right. Before you write, meet these minimums:
+- At least 15 searches and 6 full articles read from outlets **other than ESPN** (CBS Sports, The Athletic, AP, school and conference sites, beat writers, The Field of 68, Stadium, team blogs).
+- At least 3 mid-major or under-covered stories the reader wouldn't see on ESPN's front page, with Torvik context.
+- Coaching: any hires, firings, hot-seat reporting or notable coaching performances from the last 48 hours.
+- Social: try for 3-6 verified posts (method below). If you truly find none, say so in run_notes.txt.
+- Every pro team: check for news newer than facts.md.
+
+Sources and tools:
 - **College basketball:** use WebSearch/WebFetch on CBS Sports, The Athletic headlines, school and conference sites, beat writers, and specialist outlets (The Field of 68, Stadium, Rothstein's 247 column, KenPom/Torvik write-ups). Look for coaching news, transfers, recruiting, and interesting mid-majors. On Tuesdays, build the AP Top 25 breakdown.
-- **Social:** search X content, e.g. `site:x.com JonRothstein`, `site:x.com GoodmanHoops`, `site:x.com ryanhammer09`, plus memes and fan reactions to last night's games. Verify **every** post with `python3 pipeline/media.py x <url>` and quote the exact text it returns. Unverifiable means it's left out.
+- **Social:** start with the "X posts embedded in today's articles" list in facts.md. Then find more:
+  - Run `python3 pipeline/media.py xfind <article-url>` on game stories, roundups, "best reactions" and meme posts from CBS, SB Nation, team blogs, school athletics and The Field of 68. These often embed the night's best posts from insiders, coaches and fans.
+  - Search for specific moments, e.g. "Momcilovic Virginia reaction", "Rothstein Kentucky", "Goodman coaching", and look for x.com status links in the results.
+  - Don't scrape X profile pages. Verify **every** post with `python3 pipeline/media.py x <url>` and quote the exact text it returns. Unverifiable means it's left out.
 - **Links:** for each player or coach you name, use facts.md's link list or run `python3 pipeline/links.py "Name" "School"`, `--coach "Name"`, or `--school "School"`. NOT_FOUND means no link: write the name as plain text.
 - **Video:** use the candidates in facts.md (MATCH + official channel) or `python3 pipeline/media.py yt "Team A vs Team B highlights" --teams "Team A" "Team B"`. Confirm with `media.py ytcheck ID`.
 - **Pros:** fill gaps for the Mets, Vikings, Islanders, Rockets/Harden, Tottenham and golf from credible current sources.

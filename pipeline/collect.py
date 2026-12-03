@@ -234,8 +234,9 @@ def news(path, since_hours=40, limit=40):
 def story(story_id, max_chars=3500):
     j = fetch(f"https://content.core.api.espn.com/v1/sports/news/{story_id}", tries=2)
     h = j["headlines"][0]
+    posts = sorted(set(m.group(0) for m in re.finditer(r"https?://(?:www\.)?(?:twitter|x)\.com/\w+/status/\d+", h.get("story") or "")))
     return {"headline": h.get("headline"), "byline": h.get("byline"), "published": h.get("published"),
-            "text": strip_html(h.get("story"))[:max_chars]}
+            "text": strip_html(h.get("story"))[:max_chars], "embedded_posts": posts}
 
 
 def with_stories(items, n=6, types=("HeadlineNews", "Story")):
@@ -264,7 +265,7 @@ def get_tracked():
 def get_cbb_news():
     items = news("basketball/mens-college-basketball", 36, 60)
     items = [a for a in items if a["type"] not in ("Preview", "Recap")] + [a for a in items if a["type"] == "Recap"]
-    with_stories(items, 8)
+    with_stories(items, 14, types=("HeadlineNews", "Story", "Recap"))
     save_json(os.path.join(OUT, "cbb_news.json"), items)
     return f"{len(items)} items"
 

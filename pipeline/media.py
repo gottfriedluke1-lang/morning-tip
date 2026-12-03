@@ -7,6 +7,9 @@
       Confirms a video exists and prints its real title and channel.
   python3 pipeline/media.py x https://x.com/user/status/123
       Confirms a post exists and prints its exact text, author and date (X's public embed service).
+  python3 pipeline/media.py xfind https://some-article-url
+      Lists the X posts an article embeds or links, each verified the same way. Good for discovery:
+      recaps, columns and roundups (CBS, The Field of 68, school sites, blogs) often embed the day's best posts.
 """
 import json
 import os
@@ -71,6 +74,27 @@ def x_check(url):
     return {"url": url, "author": j.get("author_name"), "text": text, "byline": date, "embed_html": html}
 
 
+POST_RE = re.compile(r"https?://(?:www\.)?(?:twitter|x)\.com/(\w+)/status/(\d+)")
+
+
+def x_find(url):
+    """Posts embedded or linked in an article page, each verified through X's embed service."""
+    page = fetch(url, as_json=False)
+    seen, out = set(), []
+    for m in POST_RE.finditer(page):
+        key = m.group(2)
+        if key in seen or m.group(1).lower() in ("i", "intent", "share"):
+            continue
+        seen.add(key)
+        try:
+            out.append(x_check(f"https://x.com/{m.group(1)}/status/{key}"))
+        except Exception:
+            pass
+        if len(out) >= 12:
+            break
+    return out
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if not a:
@@ -89,6 +113,9 @@ if __name__ == "__main__":
         elif a[0] == "x":
             r = x_check(a[1])
             print(json.dumps({k: r[k] for k in ("url", "author", "text", "byline")}, ensure_ascii=False))
+        elif a[0] == "xfind":
+            for r in x_find(a[1]):
+                print(json.dumps({k: r[k] for k in ("url", "author", "text", "byline")}, ensure_ascii=False))
         else:
             print(__doc__)
     except Exception as e:
