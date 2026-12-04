@@ -1,0 +1,136 @@
+{
+ "news": [
+  {
+   "published": "2026-12-04T11:09:39Z",
+   "type": "HeadlineNews",
+   "headline": "McIlroy 6 strokes behind leader Niemann after 2 rounds at Australian Open",
+   "description": "Former Australian Open champion Joaquín Niemann shot an early 3-under 68 on Friday at Kingston Heath Golf Club and set a two-round total which none of the afternoon players, including Rory McIlroy, could match in tougher conditions.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open",
+   "story_id": "50683462"
+  },
+  {
+   "published": "2026-12-03T23:27:10Z",
+   "type": "HeadlineNews",
+   "headline": "Tiger Woods struggles to 77 in long-awaited return at Hero World Challenge",
+   "description": "Tiger Woods returned from the longest layoff of his career and it showed in the Hero World Challenge when he finished with a 5-over 77 that left him in last place.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge",
+   "story_id": "50678962"
+  },
+  {
+   "published": "2026-12-03T21:37:42Z",
+   "type": "Story",
+   "headline": "Highlights from Tiger Wood's first-round struggles at the Hero World Challenge",
+   "description": "Tiger Woods is back in action in the Bahamas. Here's a look back at his first round at the 2026 Hero World Challenge.",
+   "byline": "ESPN.com",
+   "url": "https://www.espn.com/golf/story/_/id/50664053/tiger-woods-tracker-2026-hero-world-challenge",
+   "story_id": "50664053"
+  },
+  {
+   "published": "2026-12-03T21:05:38Z",
+   "type": "Media",
+   "headline": "Tiger Woods finds bunker in first competitive golf shot in 867 days",
+   "description": "Tiger Woods finds bunker in first competitive golf shot in 867 days",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50676412/tiger-woods-finds-bunker-first-competitive-golf-shot-867-days",
+   "story_id": "50676412"
+  },
+  {
+   "published": "2026-12-03T00:32:08Z",
+   "type": "HeadlineNews",
+   "headline": "Darrell Survey sues PGA Tour over access, rights to equipment audits",
+   "description": "Darrell Survey, which has been taking inventory of golfers' equipment at tournaments for more than 90 years, has sued the PGA Tour.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50669194/darrell-survey-sues-pga-tour-equipment-audits",
+   "story_id": "50669194"
+  },
+  {
+   "published": "2026-12-02T15:00:13Z",
+   "type": "Story",
+   "headline": "Betting on Tiger in his return? Here are two bets to make and one to pass on",
+   "description": "Pamela Maldonado explains how to bet Tiger Wood's return to golf this week at the Hero World Challenge in the Bahamas.",
+   "byline": "Pamela Maldonado",
+   "url": "https://www.espn.com/betting/golf/story/_/id/50661491/bets-make-tiger-woods-pga-return",
+   "story_id": "50661491"
+  },
+  {
+   "published": "2026-12-02T13:59:45Z",
+   "type": "Story",
+   "headline": "What are the expectations this week and moving forward for Tiger Woods?",
+   "description": "Woods is making his return to tournament golf at the Hero World Challenge. What can we expect to see and what could it mean for the upcoming season?",
+   "byline": "Paolo Uggetti",
+   "url": "https://www.espn.com/golf/story/_/id/50654746/tiger-woods-hero-world-challenge-expectations",
+   "story_id": "50654746"
+  }
+ ],
+ "events": [
+  {
+   "name": "Hero World Challenge",
+   "date": "2026-12-03T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Matt Fitzpatrick",
+     "score": "-7"
+    },
+    {
+     "pos": null,
+     "name": "Xander Schauffele",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Sam Burns",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Scottie Scheffler",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Michael Brennan",
+     "score": "-4"
+    },
+    {
+     "pos": null,
+     "name": "Rickie Fowler",
+     "score": "-4"
+    },
+    {
+     "pos": null,
+     "name": "Hideki Matsuyama",
+     "score": "-3"
+    },
+    {
+     "pos": null,
+     "name": "Si Woo Kim",
+     "score": "-2"
+    },
+    {
+     "pos": null,
+     "name": "J.J. Spaun",
+     "score": "-2"
+    },
+    {
+     "pos": null,
+     "name": "Cameron Young",
+     "score": "-2"
+    },
+    {
+     "pos": null,
+     "name": "Ryan Gerard",
+     "score": "-1"
+    },
+    {
+     "pos": null,
+     "name": "Sepp Straka",
+     "score": "-1"
+    }
+   ]
+  }
+ ]
+}

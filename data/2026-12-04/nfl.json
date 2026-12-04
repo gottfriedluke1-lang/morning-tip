@@ -1,0 +1,1175 @@
+{
+ "schedule": {
+  "record": "8-3",
+  "last": [
+   {
+    "date": "2026-09-13T20:25Z",
+    "id": "401872927",
+    "name": "Green Bay Packers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "39",
+      "winner": true
+     },
+     {
+      "abbr": "GB",
+      "home": false,
+      "score": "22",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-09-20T17:00Z",
+    "id": "401872937",
+    "name": "Minnesota Vikings at Chicago Bears",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "CHI",
+      "home": true,
+      "score": "3",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "9",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-09-27T20:05Z",
+    "id": "401872959",
+    "name": "Minnesota Vikings at Tampa Bay Buccaneers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "TB",
+      "home": true,
+      "score": "16",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-04T20:05Z",
+    "id": "401872974",
+    "name": "Miami Dolphins at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "15",
+      "winner": true
+     },
+     {
+      "abbr": "MIA",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-11T17:00Z",
+    "id": "401872987",
+    "name": "Minnesota Vikings at New Orleans Saints",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NO",
+      "home": true,
+      "score": "13",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-25T17:00Z",
+    "id": "401873014",
+    "name": "Indianapolis Colts at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "16",
+      "winner": true
+     },
+     {
+      "abbr": "IND",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-11-01T18:00Z",
+    "id": "401873030",
+    "name": "Minnesota Vikings at Detroit Lions",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "DET",
+      "home": true,
+      "score": "19",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "15",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-10T01:15Z",
+    "id": "401873051",
+    "name": "Buffalo Bills at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "6",
+      "winner": false
+     },
+     {
+      "abbr": "BUF",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   {
+    "date": "2026-11-15T18:00Z",
+    "id": "401873060",
+    "name": "Minnesota Vikings at Green Bay Packers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "GB",
+      "home": true,
+      "score": "10",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "30",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-23T01:20Z",
+    "id": "401873077",
+    "name": "Minnesota Vikings at San Francisco 49ers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "SF",
+      "home": true,
+      "score": "35",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-11-29T18:00Z",
+    "id": "401873084",
+    "name": "Atlanta Falcons at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "28",
+      "winner": true
+     },
+     {
+      "abbr": "ATL",
+      "home": false,
+      "score": "14",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-06T21:25Z",
+    "id": "401873106",
+    "name": "Carolina Panthers at Minnesota Vikings",
+    "status": "12/6 - 4:25 PM EST",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "CAR",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-12-11T01:15Z",
+    "id": "401873109",
+    "name": "Minnesota Vikings at New England Patriots",
+    "status": "12/10 - 8:15 PM EST",
+    "teams": [
+     {
+      "abbr": "NE",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "Prime Video"
+    ]
+   },
+   {
+    "date": "2026-12-21T01:20Z",
+    "id": "401873138",
+    "name": "Detroit Lions at Minnesota Vikings",
+    "status": "12/20 - 8:20 PM EST",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "DET",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   }
+  ]
+ },
+ "recent": [],
+ "standings": [
+  {
+   "name": "National Football Conference",
+   "rows": [
+    {
+     "team": "San Francisco 49ers",
+     "abbr": "SF",
+     "differential": "+113",
+     "gamesBehind": "-",
+     "losses": "1",
+     "playoffSeed": "1",
+     "pointDifferential": "+113",
+     "pointsAgainst": "223",
+     "pointsFor": "336",
+     "streak": "W4",
+     "ties": "0",
+     "winPercent": ".909",
+     "wins": "10",
+     "divisionLosses": "0",
+     "divisionRecord": "4-0",
+     "divisionTies": "0.000",
+     "divisionWins": "4.000",
+     "lockedDivRank": "0",
+     "overall": "10-1",
+     "Home": "7-0",
+     "Road": "3-1",
+     "vs. Div.": "4-0",
+     "vs. Conf.": "7-1"
+    },
+    {
+     "team": "Chicago Bears",
+     "abbr": "CHI",
+     "differential": "+69",
+     "gamesBehind": "1",
+     "losses": "2",
+     "playoffSeed": "2",
+     "pointDifferential": "+69",
+     "pointsAgainst": "232",
+     "pointsFor": "301",
+     "streak": "W6",
+     "ties": "0",
+     "winPercent": ".818",
+     "wins": "9",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "9-2",
+     "Home": "5-1",
+     "Road": "4-1",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "7-2"
+    },
+    {
+     "team": "Detroit Lions",
+     "abbr": "DET",
+     "differential": "+64",
+     "gamesBehind": "2",
+     "losses": "3",
+     "playoffSeed": "5",
+     "pointDifferential": "+64",
+     "pointsAgainst": "259",
+     "pointsFor": "323",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".727",
+     "wins": "8",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "8-3",
+     "Home": "6-1",
+     "Road": "2-2",
+     "vs. Div.": "2-1",
+     "vs. Conf.": "5-2"
+    },
+    {
+     "team": "Minnesota Vikings",
+     "abbr": "MIN",
+     "differential": "+39",
+     "gamesBehind": "2",
+     "losses": "3",
+     "playoffSeed": "6",
+     "pointDifferential": "+39",
+     "pointsAgainst": "175",
+     "pointsFor": "214",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".727",
+     "wins": "8",
+     "divisionLosses": "1",
+     "divisionRecord": "3-1",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "8-3",
+     "Home": "4-1",
+     "Road": "4-2",
+     "vs. Div.": "3-1",
+     "vs. Conf.": "6-2"
+    },
+    {
+     "team": "New York Giants",
+     "abbr": "NYG",
+     "differential": "+16",
+     "gamesBehind": "2.5",
+     "losses": "3",
+     "playoffSeed": "3",
+     "pointDifferential": "+16",
+     "pointsAgainst": "244",
+     "pointsFor": "260",
+     "streak": "W2",
+     "ties": "1",
+     "winPercent": ".682",
+     "wins": "7",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "7-3-1",
+     "Home": "4-2",
+     "Road": "3-1-1",
+     "vs. Div.": "2-1-1",
+     "vs. Conf.": "3-3-1"
+    },
+    {
+     "team": "Los Angeles Rams",
+     "abbr": "LAR",
+     "differential": "+67",
+     "gamesBehind": "3.5",
+     "losses": "5",
+     "playoffSeed": "7",
+     "pointDifferential": "+67",
+     "pointsAgainst": "217",
+     "pointsFor": "284",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".583",
+     "wins": "7",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "7-5",
+     "Home": "3-4",
+     "Road": "4-1",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "5-2"
+    },
+    {
+     "team": "Carolina Panthers",
+     "abbr": "CAR",
+     "differential": "+3",
+     "gamesBehind": "4",
+     "losses": "5",
+     "playoffSeed": "4",
+     "pointDifferential": "+3",
+     "pointsAgainst": "289",
+     "pointsFor": "292",
+     "streak": "W3",
+     "ties": "0",
+     "winPercent": ".545",
+     "wins": "6",
+     "divisionLosses": "1",
+     "divisionRecord": "3-1",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "6-5",
+     "Home": "2-3",
+     "Road": "4-2",
+     "vs. Div.": "3-1",
+     "vs. Conf.": "5-3"
+    },
+    {
+     "team": "Green Bay Packers",
+     "abbr": "GB",
+     "differential": "-8",
+     "gamesBehind": "4",
+     "losses": "5",
+     "playoffSeed": "8",
+     "pointDifferential": "-8",
+     "pointsAgainst": "247",
+     "pointsFor": "239",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".545",
+     "wins": "6",
+     "divisionLosses": "3",
+     "divisionRecord": "1-3",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "6-5",
+     "Home": "3-2",
+     "Road": "3-3",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "4-5"
+    },
+    {
+     "team": "Seattle Seahawks",
+     "abbr": "SEA",
+     "differential": "+45",
+     "gamesBehind": "4",
+     "losses": "5",
+     "playoffSeed": "9",
+     "pointDifferential": "+45",
+     "pointsAgainst": "195",
+     "pointsFor": "240",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".545",
+     "wins": "6",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "6-5",
+     "Home": "4-2",
+     "Road": "2-3",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "2-4"
+    },
+    {
+     "team": "Washington Commanders",
+     "abbr": "WSH",
+     "differential": "-15",
+     "gamesBehind": "4.5",
+     "losses": "5",
+     "playoffSeed": "10",
+     "pointDifferential": "-15",
+     "pointsAgainst": "260",
+     "pointsFor": "245",
+     "streak": "W3",
+     "ties": "1",
+     "winPercent": ".500",
+     "wins": "5",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "5-5-1",
+     "Home": "3-2-1",
+     "Road": "2-3",
+     "vs. Div.": "2-2-1",
+     "vs. Conf.": "4-4-1"
+    },
+    {
+     "team": "Dallas Cowboys",
+     "abbr": "DAL",
+     "differential": "+24",
+     "gamesBehind": "5.5",
+     "losses": "7",
+     "playoffSeed": "11",
+     "pointDifferential": "+24",
+     "pointsAgainst": "351",
+     "pointsFor": "375",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".417",
+     "wins": "5",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "5-7",
+     "Home": "2-5",
+     "Road": "3-2",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "2-6"
+    },
+    {
+     "team": "Philadelphia Eagles",
+     "abbr": "PHI",
+     "differential": "-69",
+     "gamesBehind": "6",
+     "losses": "7",
+     "playoffSeed": "12",
+     "pointDifferential": "-69",
+     "pointsAgainst": "275",
+     "pointsFor": "206",
+     "streak": "W2",
+     "ties": "0",
+     "winPercent": ".364",
+     "wins": "4",
+     "divisionLosses": "3",
+     "divisionRecord": "2-3",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "4-7",
+     "Home": "2-4",
+     "Road": "2-3",
+     "vs. Div.": "2-3",
+     "vs. Conf.": "2-6"
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "abbr": "TB",
+     "differential": "-4",
+     "gamesBehind": "7",
+     "losses": "8",
+     "playoffSeed": "13",
+     "pointDifferential": "-4",
+     "pointsAgainst": "247",
+     "pointsFor": "243",
+     "streak": "L3",
+     "ties": "0",
+     "winPercent": ".273",
+     "wins": "3",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "3-8",
+     "Home": "1-5",
+     "Road": "2-3",
+     "vs. Div.": "2-1",
+     "vs. Conf.": "3-5"
+    },
+    {
+     "team": "Atlanta Falcons",
+     "abbr": "ATL",
+     "differential": "-71",
+     "gamesBehind": "7",
+     "losses": "8",
+     "playoffSeed": "14",
+     "pointDifferential": "-71",
+     "pointsAgainst": "286",
+     "pointsFor": "215",
+     "streak": "L4",
+     "ties": "0",
+     "winPercent": ".273",
+     "wins": "3",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "3-8",
+     "Home": "1-5",
+     "Road": "2-3",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "3-4"
+    },
+    {
+     "team": "New Orleans Saints",
+     "abbr": "NO",
+     "differential": "-52",
+     "gamesBehind": "7",
+     "losses": "8",
+     "playoffSeed": "15",
+     "pointDifferential": "-52",
+     "pointsAgainst": "276",
+     "pointsFor": "224",
+     "streak": "L3",
+     "ties": "0",
+     "winPercent": ".273",
+     "wins": "3",
+     "divisionLosses": "2",
+     "divisionRecord": "0-2",
+     "divisionTies": "0.000",
+     "divisionWins": "0.000",
+     "lockedDivRank": "0",
+     "overall": "3-8",
+     "Home": "1-5",
+     "Road": "2-3",
+     "vs. Div.": "0-2",
+     "vs. Conf.": "1-5"
+    },
+    {
+     "team": "Arizona Cardinals",
+     "abbr": "ARI",
+     "differential": "-142",
+     "gamesBehind": "7.5",
+     "losses": "9",
+     "playoffSeed": "16",
+     "pointDifferential": "-142",
+     "pointsAgainst": "350",
+     "pointsFor": "208",
+     "streak": "L4",
+     "ties": "0",
+     "winPercent": ".250",
+     "wins": "3",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "3-9",
+     "Home": "0-5",
+     "Road": "3-4",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "2-7"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-04T11:00:02Z",
+   "type": "Story",
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
+   "description": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "story_id": "49794361",
+   "story": {
+    "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
+    "byline": "ESPN staff",
+    "published": "2026-12-04T11:00:02Z",
+    "text": "The 2027 NFL draft is still months away, but with the 2026 season underway, we're starting to track pick order in Round 1. Which teams are in position to add elite prospects in the top 10 next April? What about the top five ... or even at No. 1? What follows is not the current draft order based on records. It is a projection of what ESPN's Football Power Index thinks the order ultimately will be by the end of the season. Each week during the season, the FPI projects the draft order by simulating the remainder of the season 10,000 times. Game probabilities are based primarily on the model's team ratings and game locations. The draft order is determined by the records the model projects for each team after 17 games, as well as each team's average draft position across the simulations. So where do things stand? Here are the full sortable projections, complete with each team's chances to pick in the top five, in the top 10 and at No. 1. See more on the NFL draft First-round picks that have been traded: The Jacksonville Jaguars ' selection was dealt to the Philadelphia Eagles in the Jordan Davis trade . The Chicago Bears ' selection was dealt to the Tennessee Titans in the Jeffery Simmons trade . The Green Bay Packers ' selection was dealt to the Dallas Cowboys in the Micah Parsons trade . The Indianapolis Colts ' selection was dealt to the New York Jets in the Sauce Gardner trade . The Los Angeles Rams ' selection was dealt to the Cleveland Browns in the Myles Garrett trade . The better of Dallas' two selections (either its own pick or the Packers' original pick) was dealt to the Jets in the Quinnen Williams trade .",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-04T04:41:29Z",
+   "type": "Story",
+   "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+   "byline": "Anthony Gharib",
+   "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+   "story_id": "50656912",
+   "story": {
+    "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+    "byline": "Anthony Gharib",
+    "published": "2026-12-04T04:41:29Z",
+    "text": "NFL teams are leaning into nostalgia in Week 13, with two squads sporting throwback uniforms inspired by the 1930s on a loaded slate. The Chicago Bears are wearing their 1936 throwback threads against the visiting Jacksonville Jaguars on Sunday. The look includes white jersey and navy pants, topped off with a navy helmet with three orange stripes. Similarly colored striped socks complete the combination. Chicago last wore this in 2024 as it avoided any throwbacks or alternates last regular season in honor of owner Virginia Halas McCaskey, who died in February 2025 . On \"Sunday Night Football,\" the host Pittsburgh Steelers are opting for a look from the 1933 campaign against the Houston Texans . First unveiled in 2025, Pittsburgh's combination includes beige pants, meant to emulate the original khaki look. The yellow jersey has black striping with black trimming on oversized white block numbers, a modernized version of the team's original uniforms. While the jersey's front numbers are white, the ones on the back are black. Pittsburgh's city crest rests on the left chest to honor the Steelers' heritage and connection to the city. A matte gold lid paying homage to a combination of designs from the 1930s and 1940s tops the look. When the Tampa Bay Buccaneers revealed an all-white \"Creamsicle\" uniform last year to celebrate the 50th season in franchise history, it was meant to be a one-season thing. Instead, the positive reaction prompted the team to bring it back. Tampa Bay will wear it against the visiting Los Angeles Chargers on Sunday. The Buccaneers' look includes the same features as the 1976 version: orange numbers with red outline, orange and red stripes on the sleeve and down the helmet and pants. One difference is lyrics from Tampa Bay's fight song -- \"Hey! Hey! Tampa Bay!\" -- stitched on the inside. The Chargers will counter with their \"Super Charger\" gold threads. It's throwback week for three other NFL teams, as well: the Atlanta Falcons , New York Giants and Seattle Seahawks . Atlanta's 1966 threads include the iconic red helmet with black jerseys and white pants. New York's \"Legacy\" look is an homage to the 1980s with a navy lid and '80s era blue uniform. Seattle's 1990s inspired combination includes royal blue jerseys and a silver helmet and pants. Alternates are well-represented in Week 13, too. The Los Angeles Rams rocked their \"Classic Sol\" look, which honors the Rams' championship in 1951, on \"Thursday Night Football.\" It's \"Rivalries\" week for the New England Patriots on Sunday as they wear storm blue jerseys with a white helmet and pants. Here's a look at the Week 13 uniforms for all NFL teams, excluding the Baltimore Ravens , Indianapolis Colts , Las Vegas Raiders and New York Jets , who are on a bye. Arizona Cardinals Helmet: White Jersey: Red Pants: Red Atlanta Falcons Helmet: Red Jersey: Black Pants: White Buffalo Bills Helmet: White Jersey: White Pants: Blue Carolina Panthers Helmet: Silver Jersey: White Pants: TBA Chicago Bears Helmet: Navy Jersey: White Pants: Navy Cincinnati Bengals Helmet: Orange Jersey: White Pants: Black Cleveland Browns Helmet: Orange Jersey: Brown Pants: Orange Dallas Cowboys Helmet: Silver Jersey: White Pants: Cowboys blue Denver Broncos Helmet: Midnight navy Jersey: Sunset orange Pants: TBA Detroit Lions Helmet: Silver Jersey: White Pants: TBA Green Bay Packers Helmet: Gold Jersey: White Pants: Gold Houston Texans Helmet: Deep steel blue Jersey: Liberty white Pants: Liberty white Jacksonv",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-04T02:09:00Z",
+   "type": "Story",
+   "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
+   "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+   "story_id": "50679596",
+   "story": {
+    "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
+    "byline": "ESPN staff",
+    "published": "2026-12-04T02:09:00Z",
+    "text": "The calendar has shifted to December, meaning even colder climates across the country and cozier outfits across the NFL. The Kansas City Chiefs and Los Angeles Rams kicked off the week as the Chiefs visited a cooler-than-normal Los Angeles as temperatures sat at 65. Chic suits and bundled-up looks were the theme for both teams, but that didn't mean T-shirts were out of the equation. Potentially rainy and chilly temperatures in some parts of the country Sunday might foreshadow hoodies and jackets as players look to stay dry and warm. Meanwhile, Tampa Bay and Jacksonville are set to see temperatures reach the 80s with Florida's trademark humidity. Regardless of the weather, players always seem to bring out their best fits in the pregame tunnel. Here are the standout arrivals from Week 13. Thursday night drip Chiefs tight end Travis Kelce arrived in a pinstripe suit with a white tank underneath. His teammates Patrick Mahomes and Chris Jones donned similar suits themselves. Meanwhile, Chiefs running back Kenneth Walker III 's look was inspired by Built's marshmallow-and-chocolate protein bar. The fit pairs an ivory ultrasuede and tan shearling jacket with chocolate-brown leather pants.",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-03T23:27:49Z",
+   "type": "HeadlineNews",
+   "headline": "QB Kyler Murray understands Vikings' decision to bring back Kirk Cousins",
+   "description": "Kyler Murray, who recently returned from a hamstring injury, says he understands why the Vikings brought back Kirk Cousins last month during his injury absence.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50678946/qb-murray-understands-vikings-decision-bring-back-cousins",
+   "story_id": "50678946",
+   "story": {
+    "headline": "QB Kyler Murray understands Vikings' decision to bring back Kirk Cousins",
+    "byline": "Kevin Seifert",
+    "published": "2026-12-03T23:27:49Z",
+    "text": "EAGAN, Minn. -- Kyler Murray said Thursday he \"understood\" the Minnesota Vikings ' decision to acquire quarterback Kirk Cousins last month, a move that displaced him as the team's starter. \"Obviously, I was injured,\" Murray said in his first public comments since the trade. \"So with me being out, whatever was best for the team at the time. And that's what the organization deemed necessary, and it's been good.\" Murray emphasized his belief that the Vikings turned to Cousins primarily because of the strained hamstring he suffered at the end of the Vikings' 19-15 loss Nov. 1 to the Detroit Lions -- and not because of his performance in a six-game stint as their starter. Murray referred to the strain as a \"serious injury\" and said he knew immediately when it happened that it would cause him to miss time. Ultimately, he was inactive for the Vikings' next three games before he returned as Cousins' backup last Sunday. \"I was out,\" Murray said. \"I wasn't an option. So [making Cousins the starter] has nothing to do with me and Carson [Wentz] or anything like that. I think that for me, again, I was hurt and that's the only thing I can control.\" The Vikings signed Murray to a one-year, $1.3 million contract in March to compete with 2025 starter J.J. McCarthy . Murray was awarded the job in training camp, but his tenure began inauspiciously when he suffered a concussion on the 11th play of the Vikings' opening game against the Green Bay Packers . He missed one game and made five more starts before the Cousins trade. At the time of the hamstring injury, Murray ranked No. 26 out of 30 qualified quarterbacks in QBR (47.2), having thrown for 1,022 yards with five touchdowns and three interceptions. He also rushed 29 times for 147 yards. \"As any competitor, obviously I want to be out there,\" Murray said. \"I do feel that if I would've kept playing, just the more reps that I'd have gotten, the better off I was going to feel within the offense. But again, I got hurt.\"",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-03T22:33:32Z",
+   "type": "Preview",
+   "headline": "Bryce Young and the surging Panthers face their biggest challenge yet, with the Vikings on the road",
+   "description": "— The Carolina Panthers have found their stride as an offense in quarterback Bryce Young's fourth season, carrying a three-game winning streak and...",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873106",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-03T16:27:32Z",
+   "type": "Story",
+   "headline": "NFL players honor foundations and causes close to home with My Cause My Cleats",
+   "description": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50670789/mycause-mycleats-nfl-2026",
+   "story_id": "50670789",
+   "story": {
+    "headline": "NFL players honor foundations and causes close to home with My Cause My Cleats",
+    "byline": "ESPN staff",
+    "published": "2026-12-03T16:27:32Z",
+    "text": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign, coinciding with ESPN's V Week . In its 11th year, My Cause My Cleats is a player-led initiative for players, coaches and staff to rock custom cleats that highlight causes and nonprofits close to their hearts. The league created a creative campaign this year titled: \"Part of Me.\" It celebrates the connections that inspire players to create change. \"My Cause My Cleats is a powerful example of how the NFL can use its platform to elevate causes and organizations making a meaningful difference in communities across the country,\" said Anna Isaacson , NFL senior vice president of social responsibility. \"Behind every pair of cleats is a personal story and a commitment to something bigger than football. By bringing those stories to a national audience, we're helping shine a light on important issues, inspire action and connect fans with opportunities to make an impact.\" Of the 1,135 participating players , 24% of their cleats represent youth empowerment, while health and disease awareness is at 21%. Cancer awareness and prevention (18%), family well-being (13%) and mental health (7%) round out the named categories, with 18% classified as \"other.\" [The chart notes that the figures add up to more than 100% because players can back more than one cause.] This year, Baltimore Ravens running back Derrick Henry's Two All Foundation is honoring former running back Chris Johnson. Johnson revealed in June that he had been diagnosed with ALS in 2025. Henry decided to pay homage to his friend with special cleats in Week 12. Las Vegas Raiders quarterback Fernando Mendoza is raising awareness for MS and support for the Mendoza Family Fund. Mendoza's mother, Elsa, is living with multiple sclerosis. The cleats include special messages from Elsa scattered throughout the design. Here's a look at notable My Cause My Cleats participants from around the league. Arizona Cardinals Atlanta Falcons Baltimore Ravens Cleveland Browns Dallas Cowboys Detroit Lions Green Bay Packers Houston Texans Indianapolis Colts Jacksonville Jaguars Kansas City Chiefs Las Vegas Raiders Los Angeles Chargers Los Angeles Rams Miami Dolphins Minnesota Vikings New England Patriots New York Jets New York Giants Philadelphia Eagles Pittsburgh Steelers San Francisco 49ers Seattle Seahawks Tampa Bay Buccaneers Tennessee Titans",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-03T16:00:17Z",
+   "type": "Story",
+   "headline": "NFL Week 13 odds for every game: Nine road teams favored",
+   "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
+   "story_id": "50645025"
+  },
+  {
+   "published": "2026-12-03T19:52:30Z",
+   "type": "Story",
+   "headline": "Ranking top 2026 NFL rookies: Arvell Reese, Fernando Mendoza, others in top 10",
+   "description": "How does Fernando Mendoza stack up among rookies after his third start? Does Arvell Reese have the edge over David Bailey on defense? Here's our top-10 rookie list.",
+   "byline": "Matt Bowen, Jeff Legwold, Jordan Reid and Ben Solak",
+   "url": "https://www.espn.com/nfl/story/_/id/50664405/2026-rookies-ranking-top-10-reese-bailey-styles-mendoza",
+   "story_id": "50664405"
+  },
+  {
+   "published": "2026-12-03T18:19:28Z",
+   "type": "Story",
+   "headline": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12",
+   "description": "Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
+   "byline": "Bill Barnwell",
+   "url": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12",
+   "story_id": "50664398"
+  },
+  {
+   "published": "2026-12-03T11:00:01Z",
+   "type": "Story",
+   "headline": "The nuance behind Vikings rookie Caleb Banks' tough season",
+   "description": "There's more than meets the eye when a rookie is finding his way in a Brian Flores defense.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50668676/minnesota-vikings-rookie-caleb-banks-brian-flores",
+   "story_id": "50668676"
+  },
+  {
+   "published": "2026-12-03T16:50:22Z",
+   "type": "Story",
+   "headline": "How active NFL players continue to redefine all-time sack list",
+   "description": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+   "byline": "Sarah Barshop",
+   "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+   "story_id": "49545945"
+  },
+  {
+   "published": "2026-12-02T22:14:51Z",
+   "type": "Media",
+   "headline": "Why did the Vikings waive Jauan Jennings?",
+   "description": "Kevin Seifert breaks down the Vikings' decision to waive WR Jauan Jennings this week.",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50667829/why-did-vikings-waive-jauan-jennings",
+   "story_id": "50667829"
+  },
+  {
+   "published": "2026-12-03T19:46:47Z",
+   "type": "Story",
+   "headline": "2027 NFL free agency: Early top 25 list, plus predicting who might re-sign",
+   "description": "We listed the NFL's top 25 pending free agents, including Puka Nacua, Joey Porter Jr. and Sam LaPorta. Plus, we have intel on who might return to their current team.",
+   "byline": "Matt Bowen and Jeremy Fowler",
+   "url": "https://www.espn.com/nfl/story/_/id/50654092/2027-nfl-free-agents-ranking-top-25-predictions-buzz",
+   "story_id": "50654092"
+  },
+  {
+   "published": "2026-12-02T21:20:03Z",
+   "type": "Story",
+   "headline": "NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+   "description": "Here's what we're hearing on Shedeur Sanders' outlook as QB1, Sam Darnold's future in Seattle, Caleb Williams' next contract and Mac Jones' free agent potential.",
+   "byline": "Jeremy Fowler and Dan Graziano",
+   "url": "https://www.espn.com/nfl/story/_/id/50654288/week-13-buzz-fantasy-predictions-graziano-fowler-2026",
+   "story_id": "50654288"
+  }
+ ],
+ "league_news": [
+  {
+   "published": "2026-12-04T11:42:53Z",
+   "type": "Story",
+   "headline": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
+   "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow",
+   "story_id": "50646292"
+  },
+  {
+   "published": "2026-12-04T11:34:31Z",
+   "type": "Story",
+   "headline": "Need fantasy football lineup advice? Join our live Q&A, noon ET",
+   "description": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+   "byline": "Eric Moody",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50675257/fantasy-football-start-sit-lineup-advice-week-13",
+   "story_id": "50675257"
+  },
+  {
+   "published": "2026-12-04T11:23:23Z",
+   "type": "Story",
+   "headline": "Renaming all 60 Super Bowl MVP award winners: Who should have won every year?",
+   "description": "Did Tom Brady deserve to win over Malcolm Butler in Super Bowl XLIX? Was Peyton Manning the real MVP in Super Bowl XLII? What about Kenneth Walker last season?",
+   "byline": "Dan Graziano",
+   "url": "https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year",
+   "story_id": "50676368"
+  },
+  {
+   "published": "2026-12-04T11:14:19Z",
+   "type": "Story",
+   "headline": "Fantasy football last-minute pickups: Lemon, Perine among top candidates",
+   "description": "Matt Bowen provides potential streamers or late fill-ins if injuries or bye weeks are affecting your roster.",
+   "byline": "Matt Bowen",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13",
+   "story_id": "50674973"
+  },
+  {
+   "published": "2026-12-04T11:11:39Z",
+   "type": "Story",
+   "headline": "What to know for Week 13: Trust Darnold, Odunze as fantasy starters",
+   "description": "It's the last week of the fantasy regular season, so here's everything you need to know to set your lineup.",
+   "byline": "Adam Rank",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50675534/fantasy-football-lineup-sit-start-nfl-week-13",
+   "story_id": "50675534"
+  },
+  {
+   "published": "2026-12-04T11:10:15Z",
+   "type": "Story",
+   "headline": "Don't be surprised if Stroud finishes as QB 2, Cousins leads two teams in TD passes",
+   "description": "Keep an eye on these players in Week 13, including Zach Charbonnet's usage and Sam Roush's emergence.",
+   "byline": "Eric Karabell",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50678526/fantasy-football-start-sit-sleepers-breakouts-nfl-week-13",
+   "story_id": "50678526"
+  },
+  {
+   "published": "2026-12-04T11:00:11Z",
+   "type": "Story",
+   "headline": "2027 NFL draft Big Board rankings: Mel Kiper's top 25 prospects, best by position",
+   "description": "Four quarterbacks who could go early? More changes in the rankings? Mel Kiper Jr. stacks the best players on the 2027 draft board as of December.",
+   "byline": "Mel Kiper Jr.",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/50182998/2027-nfl-draft-rankings-kiper-big-board-top-prospects",
+   "story_id": "50182998"
+  },
+  {
+   "published": "2026-12-04T11:38:47Z",
+   "type": "Story",
+   "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+   "description": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
+   "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+   "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026",
+   "story_id": "50664784"
+  },
+  {
+   "published": "2026-12-04T11:00:02Z",
+   "type": "Story",
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
+   "description": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "story_id": "49794361"
+  },
+  {
+   "published": "2026-12-04T11:00:11Z",
+   "type": "Story",
+   "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
+   "description": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
+   "byline": "Nick Wagoner",
+   "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
+   "story_id": "50677030"
+  },
+  {
+   "published": "2026-12-04T11:00:07Z",
+   "type": "Story",
+   "headline": "Is this Josh Jacobs' final chance to fix Packers' run game?",
+   "description": "Set to return Sunday, Jacobs has played in only three games and his Packers future is uncertain after 2026.",
+   "byline": "Rob Demovsky",
+   "url": "https://www.espn.com/nfl/story/_/id/50678745/green-bay-packes-josh-jacobs-fix-rushing-game",
+   "story_id": "50678745"
+  },
+  {
+   "published": "2026-12-04T11:00:00Z",
+   "type": "Story",
+   "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers entering Week 13",
+   "description": "As we enter Week 13, we're looking ahead to how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+   "story_id": "49745176"
+  },
+  {
+   "published": "2026-12-04T08:19:06Z",
+   "type": "HeadlineNews",
+   "headline": "Justin Tucker hopes to win over Chiefs fans after hitting 3 FGs in debut vs. Rams",
+   "description": "In his first game in nearly two years, Justin Tucker made three of four field goal attempts in the Chiefs' 17-10 win over the Rams and said he hoped he could \"do right by Chiefs fans.\"",
+   "byline": "Nate Taylor",
+   "url": "https://www.espn.com/nfl/story/_/id/50682463/justin-tucker-debuts-3-fgs-hopes-win-chiefs-fans",
+   "story_id": "50682463"
+  },
+  {
+   "published": "2026-12-04T06:18:06Z",
+   "type": "HeadlineNews",
+   "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
+   "description": "Myles Garrett and Matthew Stafford downplayed any injury concerns after Thursday night's loss to the Chiefs.",
+   "byline": "Sarah Barshop",
+   "url": "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
+   "story_id": "50682233"
+  },
+  {
+   "published": "2026-12-04T05:04:06Z",
+   "type": "Story",
+   "headline": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
+   "description": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
+   "byline": "Nate Taylor and Sarah Barshop",
+   "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
+   "story_id": "50677152"
+  },
+  {
+   "published": "2026-12-04T04:48:01Z",
+   "type": "Story",
+   "headline": "Who are the winningest NFL coaches of all time?",
+   "description": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
+   "byline": "Alex Kennedy and Keith Jenkins",
+   "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins",
+   "story_id": "39286200"
+  },
+  {
+   "published": "2026-12-04T04:41:29Z",
+   "type": "Story",
+   "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+   "byline": "Anthony Gharib",
+   "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+   "story_id": "50656912"
+  },
+  {
+   "published": "2026-12-04T05:29:22Z",
+   "type": "Media",
+   "headline": "Chiefs outlast Rams on the road in back-and-forth battle",
+   "description": "Chiefs outlast Rams on the road in back-and-forth battle",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
+   "story_id": "50681702"
+  },
+  {
+   "published": "2026-12-04T05:03:02Z",
+   "type": "Story",
+   "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
+   "description": "Despite throwing two interceptions, Patrick Mahomes and the defense pulled off a fourth-quarter win over the Rams.",
+   "byline": "Nate Taylor and Sarah Barshop",
+   "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+   "story_id": "50679770"
+  },
+  {
+   "published": "2026-12-04T05:41:32Z",
+   "type": "Recap",
+   "headline": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
+   "description": "— When the Kansas City Chiefs absolutely needed a fourth-down completion deep in Rams territory in the fourth quarter of a defensive battle, Patrick Mahomes got the ball to Travis Kelce.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873096",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-04T03:09:29Z",
+   "type": "Media",
+   "headline": "Did Mike McCarthy have an ice cream sandwich assistant?",
+   "description": "Brooke Pryor ends the discussion on if Mike McCarthy had a ice cream sandwich assistant",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50680959/did-mike-mccarthy-ice-cream-sandwich-assistant",
+   "story_id": "50680959"
+  },
+  {
+   "published": "2026-12-04T02:09:00Z",
+   "type": "Story",
+   "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
+   "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+   "story_id": "50679596"
+  },
+  {
+   "published": "2026-12-04T00:48:29Z",
+   "type": "Story",
+   "headline": "Bills DB Davison Igbinosun breaks down use of matching glove color",
+   "description": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
+   "byline": "Nick Suss",
+   "url": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
+   "story_id": "50679101"
+  },
+  {
+   "published": "2026-12-04T00:43:33Z",
+   "type": "Preview",
+   "headline": "Packers look to stem a 2-game slide and start a playoff push against the struggling Saints",
+   "description": "— Experience tells Green Bay tight end Tucker Kraft that the Packers have no reason to let a recent two-game skid sow doubt about their playoff prospects.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873099",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-04T01:10:55Z",
+   "type": "HeadlineNews",
+   "headline": "Bears' Jeffery Simmons: Business as usual with communication along D-line",
+   "description": "Jeffery Simmons said he won't change his approach to altering Chicago's defensive calls at the line of scrimmage after he was accused of mimicking the Lions' snap count.",
+   "byline": "Courtney Cronin",
+   "url": "https://www.espn.com/nfl/story/_/id/50679432/bears-jeffery-simmons-change-way-communicates",
+   "story_id": "50679432"
+  },
+  {
+   "published": "2026-12-04T00:07:34Z",
+   "type": "Preview",
+   "headline": "Playoff push time as Commanders visit Titans on a 3-game win streak",
+   "description": "— The Washington Commanders have played their way into contention as the NFL calendar turns to December, and their ability to focus...",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873102",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-03T23:45:14Z",
+   "type": "HeadlineNews",
+   "headline": "Seahawks' Drew Lock might need surgery, likely done for season",
+   "description": "Seahawks coach Mike Macdonald said there's only a \"small chance\" that backup quarterback Drew Lock (elbow) will be able to return this season.",
+   "byline": "Brady Henderson",
+   "url": "https://www.espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season",
+   "story_id": "50679113"
+  },
+  {
+   "published": "2026-12-04T00:03:35Z",
+   "type": "HeadlineNews",
+   "headline": "Illinois lawmakers pass stadium bill in effort to keep Chicago Bears in state",
+   "description": "The Illinois Senate and House passed legislation Thursday that establishes a clearer pathway for the Bears to build a stadium in the state.",
+   "byline": null,
+   "url": "https://www.espn.com/nfl/story/_/id/50679111/illinois-lawmakers-pass-stadium-bill-effort-keep-bears-state",
+   "story_id": "50679111"
+  },
+  {
+   "published": "2026-12-03T23:05:33Z",
+   "type": "Preview",
+   "headline": "Jaxon Smith-Njigba and CeeDee Lamb headline pivotal Cowboys-Seahawks matchup on Monday night",
+   "description": "— Two of the NFL’s premier wide receivers will take center stage Monday night when Jaxson Smith-Njigba and the Seattle Seahawks host CeeDee Lamb and the ",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873108",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-03T23:27:49Z",
+   "type": "HeadlineNews",
+   "headline": "QB Kyler Murray understands Vikings' decision to bring back Kirk Cousins",
+   "description": "Kyler Murray, who recently returned from a hamstring injury, says he understands why the Vikings brought back Kirk Cousins last month during his injury absence.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50678946/qb-murray-understands-vikings-decision-bring-back-cousins",
+   "story_id": "50678946"
+  }
+ ]
+}
