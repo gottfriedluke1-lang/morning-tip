@@ -1,0 +1,417 @@
+{
+ "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html": {
+  "name": "Darian DeVries",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/will-wade-1.html": {
+  "name": "Will Wade",
+  "sub": "Head coach · Louisiana State",
+  "facts": [
+   [
+    "Record",
+    "9-0"
+   ],
+   [
+    "Torvik",
+    "#32 · offense #37 · defense #39"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/christopher-kirkpatrick-1.html": {
+  "name": "Christopher Kirkpatrick",
+  "sub": "Guard · Freshman · Princeton Tigers",
+  "facts": [
+   [
+    "Size",
+    "6' 3\" / 185 lbs"
+   ],
+   [
+    "From",
+    "Winnetka, IL"
+   ],
+   [
+    "2026-27",
+    "13.2 pts · 3.0 reb · 1.2 ast · 47.9 FG% · 50.0 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "12 pts, 1 reb, 3 ast, 4-8 FG, 0-0 3PT in 27 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/bryce-lindsay-1.html": {
+  "name": "Bryce Lindsay",
+  "sub": "Guard · Senior · Indiana Hoosiers",
+  "facts": [
+   [
+    "Size",
+    "6' 4\" / 200 lbs"
+   ],
+   [
+    "From",
+    "Baltimore, MD"
+   ],
+   [
+    "2026-27",
+    "12.9 pts · 2.1 reb · 2.2 ast · 39.6 FG% · 33.3 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "16 pts, 2 reb, 5 ast, 5-9 FG, 3-6 3PT in 21 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/chudi-dioramma-1.html": {
+  "name": "Chudi Dioramma",
+  "sub": "Forward · Senior · Cal State Bakersfield Roadrunners",
+  "facts": [
+   [
+    "Size",
+    "6' 10\" / 240 lbs"
+   ],
+   [
+    "From",
+    "London, England"
+   ],
+   [
+    "2026-27",
+    "7.8 pts · 4.0 reb · 0.6 ast · 77.1 FG% · 0.0 3P% (8 gp)"
+   ],
+   [
+    "Last night",
+    "13 pts, 5 reb, 1 ast, 6-7 FG, 0-0 3PT in 31 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/jackson-hicke-1.html": {
+  "name": "Jackson Hicke",
+  "sub": "Guard · Senior · Princeton Tigers",
+  "facts": [
+   [
+    "Size",
+    "6' 5\" / 210 lbs"
+   ],
+   [
+    "From",
+    "Radnor, PA"
+   ],
+   [
+    "2026-27",
+    "18.5 pts · 6.2 reb · 4.8 ast · 52.2 FG% · 37.5 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "35 pts, 4 reb, 5 ast, 14-19 FG, 5-8 3PT in 36 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/markus-burton-1.html": {
+  "name": "Markus Burton",
+  "sub": "Guard · Senior · Indiana Hoosiers",
+  "facts": [
+   [
+    "Size",
+    "6' 0\" / 180 lbs"
+   ],
+   [
+    "From",
+    "Mishawaka, IN"
+   ],
+   [
+    "2026-27",
+    "13.2 pts · 1.9 reb · 4.3 ast · 52.1 FG% · 56.0 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "13 pts, 1 reb, 2 ast, 6-9 FG, 1-2 3PT in 24 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/aiden-sherrell-1.html": {
+  "name": "Aiden Sherrell",
+  "sub": "Forward · Junior · Indiana Hoosiers",
+  "facts": [
+   [
+    "Size",
+    "7' 0\" / 250 lbs"
+   ],
+   [
+    "From",
+    "Detroit, MI"
+   ],
+   [
+    "2026-27",
+    "12.4 pts · 6.8 reb · 0.8 ast · 50.0 FG% · 37.9 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "15 pts, 9 reb, 0 ast, 5-10 FG, 0-1 3PT in 26 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/tama-isaac-1.html": {
+  "name": "Tama Isaac",
+  "sub": "Guard · Sophomore · UC Irvine Anteaters",
+  "facts": [
+   [
+    "Size",
+    "6' 2\" / 195 lbs"
+   ],
+   [
+    "From",
+    "Christchurch, New Zealand"
+   ],
+   [
+    "2026-27",
+    "12.4 pts · 4.4 reb · 4.8 ast · 47.1 FG% · 44.4 3P% (8 gp)"
+   ],
+   [
+    "Last night",
+    "25 pts, 6 reb, 5 ast, 7-12 FG, 3-7 3PT in 28 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/aidan-mahaney-1.html": {
+  "name": "Aidan Mahaney",
+  "sub": "Guard · Senior · UC Santa Barbara Gauchos",
+  "facts": [
+   [
+    "Size",
+    "6' 3\" / 185 lbs"
+   ],
+   [
+    "From",
+    "Lafayette, CA"
+   ],
+   [
+    "2026-27",
+    "13.3 pts · 1.6 reb · 1.6 ast · 53.2 FG% · 48.6 3P% (7 gp)"
+   ],
+   [
+    "Last night",
+    "15 pts, 3 reb, 0 ast, 5-11 FG, 3-7 3PT in 32 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/cj-shaw-1.html": {
+  "name": "CJ Shaw",
+  "sub": "Guard · Sophomore · UC Santa Barbara Gauchos",
+  "facts": [
+   [
+    "Size",
+    "6' 5\" / 190 lbs"
+   ],
+   [
+    "From",
+    "North Las Vegas, NV"
+   ],
+   [
+    "2026-27",
+    "11.1 pts · 3.0 reb · 1.8 ast · 43.3 FG% · 25.0 3P% (8 gp)"
+   ],
+   [
+    "Last night",
+    "18 pts, 2 reb, 2 ast, 6-16 FG, 1-6 3PT in 28 min"
+   ]
+  ]
+ },
+ "https://www.espn.com/mens-college-basketball/player/_/id/5180837/joshua-ward": {
+  "name": "Joshua Ward",
+  "sub": "Guard · Senior · Cal State Fullerton Titans",
+  "facts": [
+   [
+    "Size",
+    "6' 1\" / 185 lbs"
+   ],
+   [
+    "From",
+    "Memphis, TN"
+   ],
+   [
+    "2026-27",
+    "19.0 pts · 5.7 reb · 6.0 ast · 48.8 FG% · 31.3 3P% (6 gp)"
+   ],
+   [
+    "Last night",
+    "31 pts, 7 reb, 4 ast, 12-16 FG, 2-4 3PT in 39 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html": {
+  "name": "Jerrod Calhoun",
+  "sub": "Head coach · Cincinnati",
+  "facts": [
+   [
+    "Record",
+    "8-1"
+   ],
+   [
+    "Torvik",
+    "#33 · offense #49 · defense #23"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html": {
+  "name": "Kevin Willard",
+  "sub": "Head coach · Villanova",
+  "facts": [
+   [
+    "Record",
+    "6-3"
+   ],
+   [
+    "Torvik",
+    "#53 · offense #79 · defense #40"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/steve-donahue-1.html": {
+  "name": "Steve Donahue",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/mark-pope-1.html": {
+  "name": "Mark Pope",
+  "sub": "Head coach · Kentucky",
+  "facts": [
+   [
+    "Record",
+    "5-3"
+   ],
+   [
+    "Torvik",
+    "#60 · offense #39 · defense #101"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/dan-hurley-1.html": {
+  "name": "Dan Hurley",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/flynn-clayman-2.html": {
+  "name": "Flynn Clayman",
+  "sub": "Head coach · High Point",
+  "facts": [
+   [
+    "Record",
+    "9-0"
+   ],
+   [
+    "Torvik",
+    "#54 · offense #67 · defense #46"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/ilija-milijasevic-1.html": {
+  "name": "Ilija Milijasevic",
+  "sub": "Guard · Junior · Wright State Raiders",
+  "facts": [
+   [
+    "Size",
+    "6' 2\" / 190 lbs"
+   ],
+   [
+    "From",
+    "Belgrade, Serbia"
+   ],
+   [
+    "2026-27",
+    "10.7 pts · 2.0 reb · 2.4 ast · 39.5 FG% · 38.6 3P% (9 gp)"
+   ],
+   [
+    "Last night",
+    "17 pts, 0 reb, 6 ast, 6-7 FG, 4-4 3PT in 32 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/kellen-pickett-1.html": {
+  "name": "Kellen Pickett",
+  "sub": "Forward · Sophomore · Wright State Raiders",
+  "facts": [
+   [
+    "Size",
+    "6' 9\" / 225 lbs"
+   ],
+   [
+    "From",
+    "Fort Wayne, IN"
+   ],
+   [
+    "2026-27",
+    "14.2 pts · 7.4 reb · 2.6 ast · 57.6 FG% · 56.5 3P% (9 gp)"
+   ],
+   [
+    "Last night",
+    "18 pts, 7 reb, 4 ast, 7-10 FG, 0-0 3PT in 30 min"
+   ]
+  ]
+ },
+ "https://www.espn.com/mens-college-basketball/player/_/id/5241920/isaiah-chappell": {
+  "name": "Isaiah Chappell",
+  "sub": "Forward · Junior · UC Davis Aggies",
+  "facts": [
+   [
+    "Size",
+    "6' 9\" / 225 lbs"
+   ],
+   [
+    "From",
+    "Los Angeles, CA"
+   ],
+   [
+    "2026-27",
+    "11.7 pts · 5.0 reb · 1.6 ast · 46.5 FG% · 47.6 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "24 pts, 4 reb, 3 ast, 8-12 FG, 7-11 3PT in 29 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/iker-garmendia-2.html": {
+  "name": "Iker Garmendia",
+  "sub": "Forward · Sophomore · Elon Phoenix",
+  "facts": [
+   [
+    "Size",
+    "6' 9\" / 210 lbs"
+   ],
+   [
+    "From",
+    "Barcelona, Spain"
+   ],
+   [
+    "2026-27",
+    "6.9 pts · 3.3 reb · 0.6 ast · 35.6 FG% · 42.9 3P% (8 gp)"
+   ],
+   [
+    "Last night",
+    "22 pts, 6 reb, 2 ast, 8-17 FG, 2-4 3PT in 33 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/blake-harper-1.html": {
+  "name": "Blake Harper",
+  "sub": "Guard · Junior · VCU Rams",
+  "facts": [
+   [
+    "Size",
+    "6' 7\" / 220 lbs"
+   ],
+   [
+    "From",
+    "Washington, DC"
+   ],
+   [
+    "2026-27",
+    "18.6 pts · 3.9 reb · 2.9 ast · 46.1 FG% · 41.9 3P% (8 gp)"
+   ],
+   [
+    "Last night",
+    "17 pts, 0 reb, 3 ast, 5-9 FG, 3-4 3PT in 20 min"
+   ]
+  ]
+ }
+}
