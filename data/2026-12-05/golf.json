@@ -1,0 +1,127 @@
+{
+ "news": [
+  {
+   "published": "2026-12-05T07:56:23Z",
+   "type": "HeadlineNews",
+   "headline": "Joaquin Niemann stretches Australian Open lead; Rory McIlroy 9 back",
+   "description": "Joaquin Niemann shot a 5-under 66 for a four-stroke lead in the Australian Open, while Rory McIlroy fell nine shots back heading into Sunday's final round.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50690264/joaquin-niemann-stretches-australian-open-lead-rory-mcilroy-9-back",
+   "story_id": "50690264"
+  },
+  {
+   "published": "2026-12-05T02:15:24Z",
+   "type": "HeadlineNews",
+   "headline": "Tiger improves slightly with 3-over 75 but still in last place in the Bahamas",
+   "description": "Tiger Woods shot a 3-over 75 at the Hero World Challenge on Friday, two strokes better than Thursday's round, but he is still in last place in the Bahamas.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50687277/tiger-improves-slightly-last-place-bahamas",
+   "story_id": "50687277"
+  },
+  {
+   "published": "2026-12-04T11:09:39Z",
+   "type": "HeadlineNews",
+   "headline": "McIlroy 6 strokes behind leader Niemann after 2 rounds at Australian Open",
+   "description": "Former Australian Open champion Joaquín Niemann shot an early 3-under 68 on Friday at Kingston Heath Golf Club and set a two-round total which none of the afternoon players, including Rory McIlroy, could match in tougher conditions.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open",
+   "story_id": "50683462"
+  },
+  {
+   "published": "2026-12-03T23:27:10Z",
+   "type": "HeadlineNews",
+   "headline": "Tiger Woods struggles to 77 in long-awaited return at Hero World Challenge",
+   "description": "Tiger Woods returned from the longest layoff of his career and it showed in the Hero World Challenge when he finished with a 5-over 77 that left him in last place.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge",
+   "story_id": "50678962"
+  },
+  {
+   "published": "2026-12-03T21:37:42Z",
+   "type": "Story",
+   "headline": "Highlights from Tiger Wood's first-round struggles at the Hero World Challenge",
+   "description": "Tiger Woods is back in action in the Bahamas. Here's a look back at his first round at the 2026 Hero World Challenge.",
+   "byline": "ESPN.com",
+   "url": "https://www.espn.com/golf/story/_/id/50664053/tiger-woods-tracker-2026-hero-world-challenge",
+   "story_id": "50664053"
+  },
+  {
+   "published": "2026-12-03T21:05:38Z",
+   "type": "Media",
+   "headline": "Tiger Woods finds bunker in first competitive golf shot in 867 days",
+   "description": "Tiger Woods finds bunker in first competitive golf shot in 867 days",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50676412/tiger-woods-finds-bunker-first-competitive-golf-shot-867-days",
+   "story_id": "50676412"
+  }
+ ],
+ "events": [
+  {
+   "name": "Hero World Challenge",
+   "date": "2026-12-03T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Scottie Scheffler",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "Xander Schauffele",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "J.J. Spaun",
+     "score": "-8"
+    },
+    {
+     "pos": null,
+     "name": "Matt Fitzpatrick",
+     "score": "-7"
+    },
+    {
+     "pos": null,
+     "name": "Si Woo Kim",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Hideki Matsuyama",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Sam Burns",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Jacob Bridgeman",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Sepp Straka",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Cameron Young",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Keegan Bradley",
+     "score": "-3"
+    },
+    {
+     "pos": null,
+     "name": "Ryan Gerard",
+     "score": "-3"
+    }
+   ]
+  }
+ ]
+}
