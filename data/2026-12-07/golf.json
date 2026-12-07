@@ -1,0 +1,127 @@
+{
+ "news": [
+  {
+   "published": "2026-12-06T22:47:42Z",
+   "type": "HeadlineNews",
+   "headline": "Tiger Woods closes with 75, finishes in last at Hero but still optimistic",
+   "description": "Tiger Woods closed with a 3-over 75 at the Hero World Challenge.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50706758/tiger-woods-finishes-last-return-hero-world-challenge",
+   "story_id": "50706758"
+  },
+  {
+   "published": "2026-12-06T19:48:15Z",
+   "type": "Media",
+   "headline": "Scottie Scheffler hits his shot from the bushes",
+   "description": "Scottie Scheffler hits his shot from the bushes",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50705264/scottie-scheffler-hits-shot-bushes",
+   "story_id": "50705264"
+  },
+  {
+   "published": "2026-12-06T17:01:02Z",
+   "type": "HeadlineNews",
+   "headline": "David Puig wins Nedbank Challenge as ex-LIV players sweep European tour events",
+   "description": "David Puig held off Justin Rose and closed with a 3-under 69 for a one-shot victory in the Nedbank Golf Challenge.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50702356/david-puig-wins-nedbank-challenge-liv-sweep-euro-tour",
+   "story_id": "50702356"
+  },
+  {
+   "published": "2026-12-06T15:48:37Z",
+   "type": "HeadlineNews",
+   "headline": "Joaquin Niemann holds off Ryo Hisatsune in playoff for 2nd Australian Open title",
+   "description": "Joaquin Niemann won his second Australian Open title after sinking a clutch birdie on the first playoff hole against Ryo Hisatsune at Kingston Heath.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff",
+   "story_id": "50700672"
+  },
+  {
+   "published": "2026-12-05T17:01:53Z",
+   "type": "HeadlineNews",
+   "headline": "Joaquin Niemann stretches Australian Open lead; Rory McIlroy 9 back",
+   "description": "Joaquin Niemann shot a 5-under 66 for a four-stroke lead in the Australian Open, while Rory McIlroy fell nine shots back heading into the final round.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50690264/joaquin-niemann-stretches-australian-open-lead-rory-mcilroy-9-back",
+   "story_id": "50690264"
+  },
+  {
+   "published": "2026-12-05T13:31:30Z",
+   "type": "HeadlineNews",
+   "headline": "Tiger Woods improves slightly with 3-over 75, still in last place in Bahamas",
+   "description": "Tiger Woods shot a 3-over 75 at the Hero World Challenge on Friday, two strokes better than Thursday's round, but he is still in last place in the Bahamas.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50687277/tiger-improves-slightly-last-place-bahamas",
+   "story_id": "50687277"
+  }
+ ],
+ "events": [
+  {
+   "name": "Hero World Challenge",
+   "date": "2026-12-03T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Scottie Scheffler",
+     "score": "-22"
+    },
+    {
+     "pos": null,
+     "name": "Cameron Young",
+     "score": "-20"
+    },
+    {
+     "pos": null,
+     "name": "Si Woo Kim",
+     "score": "-14"
+    },
+    {
+     "pos": null,
+     "name": "Xander Schauffele",
+     "score": "-14"
+    },
+    {
+     "pos": null,
+     "name": "Sam Burns",
+     "score": "-14"
+    },
+    {
+     "pos": null,
+     "name": "J.J. Spaun",
+     "score": "-13"
+    },
+    {
+     "pos": null,
+     "name": "Matt Fitzpatrick",
+     "score": "-13"
+    },
+    {
+     "pos": null,
+     "name": "Jacob Bridgeman",
+     "score": "-12"
+    },
+    {
+     "pos": null,
+     "name": "Michael Brennan",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "Ryan Gerard",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "Sepp Straka",
+     "score": "-7"
+    },
+    {
+     "pos": null,
+     "name": "Keegan Bradley",
+     "score": "-6"
+    }
+   ]
+  }
+ ]
+}
