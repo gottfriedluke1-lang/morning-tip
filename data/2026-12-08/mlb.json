@@ -1,0 +1,50 @@
+{
+ "news": [],
+ "league_news": [
+  {
+   "published": "2026-12-07T20:39:02Z",
+   "type": "Media",
+   "headline": "Luis Ortiz's attorney Paul Flannery after ruling: 'We believe in Luis' innocence'",
+   "description": "Luis Ortiz's attorney Paul Flannery after ruling: 'We believe in Luis' innocence'",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50716190/believe-luis-innocence",
+   "story_id": "50716190"
+  },
+  {
+   "published": "2026-12-07T19:00:25Z",
+   "type": "Story",
+   "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+   "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+   "story_id": "39908218"
+  },
+  {
+   "published": "2026-12-08T03:31:08Z",
+   "type": "HeadlineNews",
+   "headline": "Jury finds Guardians closer Clase guilty in 'rigged pitches' case",
+   "description": "A jury on Monday found Cleveland Guardians pitcher Emmanuel Clase guilty of conspiring with bettors to rig pitches, some in exchange for kickbacks.",
+   "byline": "David Purdum and Willie Weinbaum",
+   "url": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
+   "story_id": "50715063"
+  },
+  {
+   "published": "2026-12-07T16:43:54Z",
+   "type": "HeadlineNews",
+   "headline": "Report: MLB, union suspend drug testing following lapse of agreement",
+   "description": "MLB and the players' association have suspended drug testing following the expiration of their drug program, according to a report.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report",
+   "story_id": "50714680"
+  },
+  {
+   "published": "2026-12-07T12:38:32Z",
+   "type": "Story",
+   "headline": "Why we'll miss winter meetings as MLB lockout continues",
+   "description": "MLB's signature offseason event would have started today. Because of the lockout, all we have are our memories.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/mlb/story/_/id/50686278/winter-meetings-deals-moments-stories-lockout",
+   "story_id": "50686278"
+  }
+ ]
+}

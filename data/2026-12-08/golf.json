@@ -1,0 +1,127 @@
+{
+ "news": [
+  {
+   "published": "2026-12-07T19:00:25Z",
+   "type": "Story",
+   "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+   "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+   "story_id": "39908218"
+  },
+  {
+   "published": "2026-12-07T17:19:32Z",
+   "type": "HeadlineNews",
+   "headline": "Furyk, Harmon, Pepper among 6 elected to the World Golf HOF",
+   "description": "Ryder Cup captain Jim Furyk, swing coach Butch Harmon and LPGA major champion and broadcaster Dottie Pepper were among six people elected for induction into the World Golf Hall of Fame next year at St. Andrews.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50714912/jim-furyk-butch-harmon-dottie-pepper-6-elected-world-golf-hall-fame",
+   "story_id": "50714912"
+  },
+  {
+   "published": "2026-12-06T22:47:42Z",
+   "type": "HeadlineNews",
+   "headline": "Tiger Woods closes with 75, finishes in last at Hero but still optimistic",
+   "description": "Tiger Woods closed with a 3-over 75 at the Hero World Challenge.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50706758/tiger-woods-finishes-last-return-hero-world-challenge",
+   "story_id": "50706758"
+  },
+  {
+   "published": "2026-12-06T19:48:15Z",
+   "type": "Media",
+   "headline": "Scottie Scheffler hits his shot from the bushes",
+   "description": "Scottie Scheffler hits his shot from the bushes",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50705264/scottie-scheffler-hits-shot-bushes",
+   "story_id": "50705264"
+  },
+  {
+   "published": "2026-12-06T17:01:02Z",
+   "type": "HeadlineNews",
+   "headline": "David Puig wins Nedbank Challenge as ex-LIV players sweep European tour events",
+   "description": "David Puig held off Justin Rose and closed with a 3-under 69 for a one-shot victory in the Nedbank Golf Challenge.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50702356/david-puig-wins-nedbank-challenge-liv-sweep-euro-tour",
+   "story_id": "50702356"
+  },
+  {
+   "published": "2026-12-06T15:48:37Z",
+   "type": "HeadlineNews",
+   "headline": "Joaquin Niemann holds off Ryo Hisatsune in playoff for 2nd Australian Open title",
+   "description": "Joaquin Niemann won his second Australian Open title after sinking a clutch birdie on the first playoff hole against Ryo Hisatsune at Kingston Heath.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff",
+   "story_id": "50700672"
+  }
+ ],
+ "events": [
+  {
+   "name": "Hero World Challenge",
+   "date": "2026-12-03T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Scottie Scheffler",
+     "score": "-22"
+    },
+    {
+     "pos": null,
+     "name": "Cameron Young",
+     "score": "-20"
+    },
+    {
+     "pos": null,
+     "name": "Si Woo Kim",
+     "score": "-14"
+    },
+    {
+     "pos": null,
+     "name": "Xander Schauffele",
+     "score": "-14"
+    },
+    {
+     "pos": null,
+     "name": "Sam Burns",
+     "score": "-14"
+    },
+    {
+     "pos": null,
+     "name": "J.J. Spaun",
+     "score": "-13"
+    },
+    {
+     "pos": null,
+     "name": "Matt Fitzpatrick",
+     "score": "-13"
+    },
+    {
+     "pos": null,
+     "name": "Jacob Bridgeman",
+     "score": "-12"
+    },
+    {
+     "pos": null,
+     "name": "Michael Brennan",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "Ryan Gerard",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "Sepp Straka",
+     "score": "-7"
+    },
+    {
+     "pos": null,
+     "name": "Keegan Bradley",
+     "score": "-6"
+    }
+   ]
+  }
+ ]
+}
