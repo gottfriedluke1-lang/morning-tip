@@ -1,0 +1,1568 @@
+{
+ "favorite": {
+  "team": "Villanova Wildcats",
+  "record": "7-3",
+  "games": [
+   {
+    "date": "2026-11-01T14:30Z",
+    "id": "401920982",
+    "completed": true,
+    "home_away": "home",
+    "opponent": "Notre Dame Fighting Irish",
+    "opp_abbr": "ND",
+    "us": "72",
+    "them": "74",
+    "result": "L",
+    "status": "Final",
+    "note": "Eternal City Tip-Off",
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-07T00:00Z",
+    "id": "401921285",
+    "completed": true,
+    "home_away": "home",
+    "opponent": "Holy Cross Crusaders",
+    "opp_abbr": "HC",
+    "us": "95",
+    "them": "66",
+    "result": "W",
+    "status": "Final",
+    "note": "",
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   {
+    "date": "2026-11-11T00:00Z",
+    "id": "401921774",
+    "completed": true,
+    "home_away": "home",
+    "opponent": "La Salle Explorers",
+    "opp_abbr": "LAS",
+    "us": "80",
+    "them": "59",
+    "result": "W",
+    "status": "Final",
+    "note": "Big 5 Classic - Campus Game",
+    "tv": [
+     "truTV"
+    ]
+   },
+   {
+    "date": "2026-11-15T00:00Z",
+    "id": "401921775",
+    "completed": true,
+    "home_away": "home",
+    "opponent": "Rider Broncs",
+    "opp_abbr": "RID",
+    "us": "99",
+    "them": "62",
+    "result": "W",
+    "status": "Final",
+    "note": "",
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   {
+    "date": "2026-11-18T00:00Z",
+    "id": "401909708",
+    "completed": true,
+    "home_away": "away",
+    "opponent": "Pittsburgh Panthers",
+    "opp_abbr": "PITT",
+    "us": "61",
+    "them": "81",
+    "result": "L",
+    "status": "Final",
+    "note": "",
+    "tv": [
+     "ACC Network"
+    ]
+   },
+   {
+    "date": "2026-11-22T00:00Z",
+    "id": "401921776",
+    "completed": true,
+    "home_away": "home",
+    "opponent": "Michigan Wolverines",
+    "opp_abbr": "MICH",
+    "us": "79",
+    "them": "73",
+    "result": "W",
+    "status": "Final",
+    "note": "",
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-25T00:00Z",
+    "id": "401921777",
+    "completed": true,
+    "home_away": "home",
+    "opponent": "Coppin State Eagles",
+    "opp_abbr": "COPP",
+    "us": "70",
+    "them": "52",
+    "result": "W",
+    "status": "Final",
+    "note": "",
+    "tv": [
+     "truTV"
+    ]
+   },
+   {
+    "date": "2026-11-27T22:00Z",
+    "id": "401909789",
+    "completed": true,
+    "home_away": "away",
+    "opponent": "Kansas Jayhawks",
+    "opp_abbr": "KU",
+    "us": "50",
+    "them": "65",
+    "result": "L",
+    "status": "Final",
+    "note": "",
+    "tv": [
+     "ESPN2"
+    ]
+   },
+   {
+    "date": "2026-12-01T23:30Z",
+    "id": "401921778",
+    "completed": true,
+    "home_away": "away",
+    "opponent": "Temple Owls",
+    "opp_abbr": "TEM",
+    "us": "82",
+    "them": "76",
+    "result": "W",
+    "status": "Final",
+    "note": "Big 5 Classic - Campus Game",
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   {
+    "date": "2026-12-06T00:30Z",
+    "id": "401929280",
+    "completed": true,
+    "home_away": "away",
+    "opponent": "Saint Joseph's Hawks",
+    "opp_abbr": "JOES",
+    "us": "74",
+    "them": "68",
+    "result": "W",
+    "status": "Final",
+    "note": "Big 5 Classic - Championship",
+    "tv": [
+     "NBC Sports Phil +"
+    ]
+   },
+   {
+    "date": "2026-12-12T17:00Z",
+    "id": "401920897",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "Wisconsin Badgers",
+    "opp_abbr": "WIS",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "12/12 - 12:00 PM EST",
+    "note": "",
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-12-20T01:00Z",
+    "id": "401920572",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "Creighton Bluejays",
+    "opp_abbr": "CREI",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "12/19 - 8:00 PM EST",
+    "note": "",
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-12-22T23:30Z",
+    "id": "401920575",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "Providence Friars",
+    "opp_abbr": "PROV",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "12/22 - 6:30 PM EST",
+    "note": "",
+    "tv": [
+     "FS1"
+    ]
+   },
+   {
+    "date": "2026-12-30T00:00Z",
+    "id": "401928839",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "Fairleigh Dickinson Knights",
+    "opp_abbr": "FDU",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "12/29 - 7:00 PM EST",
+    "note": "",
+    "tv": [
+     "truTV"
+    ]
+   },
+   {
+    "date": "2027-01-03T17:00Z",
+    "id": "401920588",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "Georgetown Hoyas",
+    "opp_abbr": "GTWN",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "1/3 - 12:00 PM EST",
+    "note": "",
+    "tv": [
+     "Peacock"
+    ]
+   },
+   {
+    "date": "2027-01-07T00:00Z",
+    "id": "401920593",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "Xavier Musketeers",
+    "opp_abbr": "XAV",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "1/6 - 7:00 PM EST",
+    "note": "",
+    "tv": [
+     "truTV"
+    ]
+   },
+   {
+    "date": "2027-01-09T22:00Z",
+    "id": "401920597",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "Marquette Golden Eagles",
+    "opp_abbr": "MARQ",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "1/9 - 5:00 PM EST",
+    "note": "",
+    "tv": [
+     "Peacock"
+    ]
+   },
+   {
+    "date": "2027-01-12T23:00Z",
+    "id": "401920601",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "Seton Hall Pirates",
+    "opp_abbr": "HALL",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "1/12 - 6:00 PM EST",
+    "note": "",
+    "tv": [
+     "Peacock"
+    ]
+   },
+   {
+    "date": "2027-01-15T23:00Z",
+    "id": "401920605",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "Butler Bulldogs",
+    "opp_abbr": "BTLR",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "1/15 - 6:00 PM EST",
+    "note": "",
+    "tv": [
+     "FS1"
+    ]
+   },
+   {
+    "date": "2027-01-19T23:30Z",
+    "id": "401920611",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "Xavier Musketeers",
+    "opp_abbr": "XAV",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "1/19 - 6:30 PM EST",
+    "note": "",
+    "tv": [
+     "FS1"
+    ]
+   },
+   {
+    "date": "2027-01-23T00:00Z",
+    "id": "401920614",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "DePaul Blue Demons",
+    "opp_abbr": "DEP",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "1/22 - 7:00 PM EST",
+    "note": "",
+    "tv": [
+     "FS1"
+    ]
+   },
+   {
+    "date": "2027-01-28T00:00Z",
+    "id": "401920621",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "Creighton Bluejays",
+    "opp_abbr": "CREI",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "1/27 - 7:00 PM EST",
+    "note": "",
+    "tv": [
+     "Peacock"
+    ]
+   },
+   {
+    "date": "2027-02-04T00:00Z",
+    "id": "401920631",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "UConn Huskies",
+    "opp_abbr": "CONN",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "2/3 - 7:00 PM EST",
+    "note": "",
+    "tv": [
+     "Peacock"
+    ]
+   },
+   {
+    "date": "2027-02-06T17:30Z",
+    "id": "401920635",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "St. John's Red Storm",
+    "opp_abbr": "SJU",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "2/6 - 12:30 PM EST",
+    "note": "",
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2027-02-11T01:00Z",
+    "id": "401920643",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "Seton Hall Pirates",
+    "opp_abbr": "HALL",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "2/10 - 8:00 PM EST",
+    "note": "",
+    "tv": [
+     "Peacock"
+    ]
+   },
+   {
+    "date": "2027-02-14T17:00Z",
+    "id": "401920647",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "UConn Huskies",
+    "opp_abbr": "CONN",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "2/14 - 12:00 PM EST",
+    "note": "",
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2027-02-17T23:30Z",
+    "id": "401920653",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "Providence Friars",
+    "opp_abbr": "PROV",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "2/17 - 6:30 PM EST",
+    "note": "",
+    "tv": [
+     "TNT"
+    ]
+   },
+   {
+    "date": "2027-02-20T17:00Z",
+    "id": "401920654",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "Butler Bulldogs",
+    "opp_abbr": "BTLR",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "2/20 - 12:00 PM EST",
+    "note": "",
+    "tv": [
+     "FS1"
+    ]
+   },
+   {
+    "date": "2027-02-24T00:00Z",
+    "id": "401920661",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "St. John's Red Storm",
+    "opp_abbr": "SJU",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "2/23 - 7:00 PM EST",
+    "note": "",
+    "tv": [
+     "TNT"
+    ]
+   },
+   {
+    "date": "2027-02-27T02:00Z",
+    "id": "401920664",
+    "completed": false,
+    "home_away": "away",
+    "opponent": "Marquette Golden Eagles",
+    "opp_abbr": "MARQ",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "2/26 - 9:00 PM EST",
+    "note": "",
+    "tv": [
+     "FS1"
+    ]
+   },
+   {
+    "date": "2027-03-04T00:00Z",
+    "id": "401920672",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "DePaul Blue Demons",
+    "opp_abbr": "DEP",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "3/3 - 7:00 PM EST",
+    "note": "",
+    "tv": [
+     "Peacock"
+    ]
+   },
+   {
+    "date": "2027-03-06T17:30Z",
+    "id": "401920676",
+    "completed": false,
+    "home_away": "home",
+    "opponent": "Georgetown Hoyas",
+    "opp_abbr": "GTWN",
+    "us": null,
+    "them": null,
+    "result": "",
+    "status": "3/6 - 12:30 PM EST",
+    "note": "",
+    "tv": [
+     "TNT"
+    ]
+   }
+  ]
+ },
+ "favorite_news": [
+  {
+   "published": "2026-12-08T14:34:11Z",
+   "type": "Eticket",
+   "headline": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
+   "description": "Kansas is back on the 1-line after three seasons, solidifying its status as the bluest of blue bloods.",
+   "byline": "Joe Lunardi",
+   "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
+   "story_id": null
+  }
+ ],
+ "coaching_watch": {
+  "Cincinnati": {
+   "coach": "Jerrod Calhoun",
+   "note": "first year at Cincinnati after Utah State",
+   "team": "Cincinnati Bearcats",
+   "record": "9-1",
+   "games": [
+    {
+     "date": "2026-11-03T00:00Z",
+     "id": "401912207",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "American University Eagles",
+     "opp_abbr": "AMER",
+     "us": "79",
+     "them": "53",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2026-11-06T00:00Z",
+     "id": "401921747",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Green Bay Phoenix",
+     "opp_abbr": "GB",
+     "us": "81",
+     "them": "64",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2026-11-10T00:00Z",
+     "id": "401916305",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Minnesota Golden Gophers",
+     "opp_abbr": "MINN",
+     "us": "61",
+     "them": "63",
+     "result": "L",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2026-11-15T00:30Z",
+     "id": "401911188",
+     "completed": true,
+     "home_away": "away",
+     "opponent": "Dayton Flyers",
+     "opp_abbr": "DAY",
+     "us": "95",
+     "them": "72",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "ESPN+",
+      "WHIO-TV"
+     ]
+    },
+    {
+     "date": "2026-11-19T00:30Z",
+     "id": "401920751",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Youngstown State Penguins",
+     "opp_abbr": "YSU",
+     "us": "91",
+     "them": "54",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2026-11-22T19:00Z",
+     "id": "401921748",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "UMass Lowell River Hawks",
+     "opp_abbr": "UML",
+     "us": "78",
+     "them": "68",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2026-11-26T16:00Z",
+     "id": "401929281",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Georgia Bulldogs",
+     "opp_abbr": "UGA",
+     "us": "83",
+     "them": "81",
+     "result": "W",
+     "status": "Final",
+     "note": "ESPN Events Invitational - Magic Bracket",
+     "tv": [
+      "ESPN"
+     ]
+    },
+    {
+     "date": "2026-11-27T21:30Z",
+     "id": "401929283",
+     "completed": true,
+     "home_away": "away",
+     "opponent": "Boston College Eagles",
+     "opp_abbr": "BC",
+     "us": "70",
+     "them": "59",
+     "result": "W",
+     "status": "Final",
+     "note": "ESPN Events Invitational - Magic Bracket",
+     "tv": [
+      "ACC Network"
+     ]
+    },
+    {
+     "date": "2026-12-03T00:00Z",
+     "id": "401921749",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Monmouth Hawks",
+     "opp_abbr": "MONM",
+     "us": "75",
+     "them": "53",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2026-12-06T01:00Z",
+     "id": "401909547",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Xavier Musketeers",
+     "opp_abbr": "XAV",
+     "us": "95",
+     "them": "81",
+     "result": "W",
+     "status": "Final",
+     "note": "Crosstown Shootout",
+     "tv": [
+      "ESPN2"
+     ]
+    },
+    {
+     "date": "2026-12-15T00:00Z",
+     "id": "401921750",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Stetson Hatters",
+     "opp_abbr": "STET",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "12/14 - 7:00 PM EST",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2026-12-20T02:00Z",
+     "id": "401918081",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Clemson Tigers",
+     "opp_abbr": "CLEM",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "12/19 - 9:00 PM EST",
+     "note": "Cincinnati Clash",
+     "tv": [
+      "ESPNU"
+     ]
+    },
+    {
+     "date": "2026-12-23T00:00Z",
+     "id": "401921751",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Marist Red Foxes",
+     "opp_abbr": "MRST",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "12/22 - 7:00 PM EST",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2026-12-29T22:00Z",
+     "id": "401921752",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Bethune-Cookman Wildcats",
+     "opp_abbr": "BCU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "12/29 - 5:00 PM EST",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2027-01-02T17:00Z",
+     "id": "401922774",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Texas Tech Red Raiders",
+     "opp_abbr": "TTU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/2 - 12:00 PM EST",
+     "note": "",
+     "tv": [
+      "Fox"
+     ]
+    },
+    {
+     "date": "2027-01-07T03:30Z",
+     "id": "401922783",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "BYU Cougars",
+     "opp_abbr": "BYU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/6 - 10:30 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    },
+    {
+     "date": "2027-01-10T00:00Z",
+     "id": "401922787",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Utah Utes",
+     "opp_abbr": "UTAH",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/9 - 7:00 PM EST",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2027-01-12T23:30Z",
+     "id": "401922796",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "TCU Horned Frogs",
+     "opp_abbr": "TCU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/12 - 6:30 PM EST",
+     "note": "",
+     "tv": [
+      "CBSSN"
+     ]
+    },
+    {
+     "date": "2027-01-16T17:00Z",
+     "id": "401922803",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "West Virginia Mountaineers",
+     "opp_abbr": "WVU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/16 - 12:00 PM EST",
+     "note": "",
+     "tv": [
+      "Peacock"
+     ]
+    },
+    {
+     "date": "2027-01-20T01:30Z",
+     "id": "401922811",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Kansas Jayhawks",
+     "opp_abbr": "KU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/19 - 8:30 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    },
+    {
+     "date": "2027-01-23T20:00Z",
+     "id": "401922817",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Colorado Buffaloes",
+     "opp_abbr": "COLO",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/23 - 3:00 PM EST",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2027-01-31T00:00Z",
+     "id": "401922693",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Arizona State Sun Devils",
+     "opp_abbr": "ASU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/30 - 7:00 PM EST",
+     "note": "",
+     "tv": [
+      "Peacock"
+     ]
+    },
+    {
+     "date": "2027-02-03T00:00Z",
+     "id": "401922700",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Arizona Wildcats",
+     "opp_abbr": "ARIZ",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/2 - 7:00 PM EST",
+     "note": "",
+     "tv": [
+      "Peacock"
+     ]
+    },
+    {
+     "date": "2027-02-06T19:00Z",
+     "id": "401922708",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Oklahoma State Cowboys",
+     "opp_abbr": "OKST",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/6 - 2:00 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    },
+    {
+     "date": "2027-02-10T02:00Z",
+     "id": "401922715",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Baylor Bears",
+     "opp_abbr": "BAY",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/9 - 9:00 PM EST",
+     "note": "",
+     "tv": [
+      "TNT"
+     ]
+    },
+    {
+     "date": "2027-02-13T19:00Z",
+     "id": "401922721",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "UCF Knights",
+     "opp_abbr": "UCF",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/13 - 2:00 PM EST",
+     "note": "",
+     "tv": []
+    },
+    {
+     "date": "2027-02-17T01:00Z",
+     "id": "401922730",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Iowa State Cyclones",
+     "opp_abbr": "ISU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/16 - 8:00 PM EST",
+     "note": "",
+     "tv": [
+      "Peacock"
+     ]
+    },
+    {
+     "date": "2027-02-20T23:30Z",
+     "id": "401922737",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Kansas State Wildcats",
+     "opp_abbr": "KSU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/20 - 6:30 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    },
+    {
+     "date": "2027-02-24T23:30Z",
+     "id": "401922747",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "West Virginia Mountaineers",
+     "opp_abbr": "WVU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/24 - 6:30 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    },
+    {
+     "date": "2027-02-27T05:00Z",
+     "id": "401922752",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Texas Tech Red Raiders",
+     "opp_abbr": "TTU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "TBD",
+     "note": "",
+     "tv": []
+    },
+    {
+     "date": "2027-03-03T00:00Z",
+     "id": "401922756",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Houston Cougars",
+     "opp_abbr": "HOU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "3/2 - 7:00 PM EST",
+     "note": "",
+     "tv": [
+      "Peacock"
+     ]
+    },
+    {
+     "date": "2027-03-06T22:00Z",
+     "id": "401922765",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Kansas State Wildcats",
+     "opp_abbr": "KSU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "3/6 - 5:00 PM EST",
+     "note": "",
+     "tv": []
+    }
+   ]
+  },
+  "Minnesota": {
+   "coach": "Niko Medved",
+   "note": "second year at Minnesota after Colorado State",
+   "team": "Minnesota Golden Gophers",
+   "record": "7-3",
+   "games": [
+    {
+     "date": "2026-11-03T02:00Z",
+     "id": "401916303",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "North Dakota Fighting Hawks",
+     "opp_abbr": "UND",
+     "us": "85",
+     "them": "50",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "B1G+"
+     ]
+    },
+    {
+     "date": "2026-11-07T01:00Z",
+     "id": "401916304",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "St. Thomas Tommies",
+     "opp_abbr": "STMN",
+     "us": "76",
+     "them": "62",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "Peacock"
+     ]
+    },
+    {
+     "date": "2026-11-10T00:00Z",
+     "id": "401916305",
+     "completed": true,
+     "home_away": "away",
+     "opponent": "Cincinnati Bearcats",
+     "opp_abbr": "CIN",
+     "us": "63",
+     "them": "61",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "ESPN+"
+     ]
+    },
+    {
+     "date": "2026-11-13T01:00Z",
+     "id": "401916306",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Southern Jaguars",
+     "opp_abbr": "SOU",
+     "us": "91",
+     "them": "61",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "B1G+"
+     ]
+    },
+    {
+     "date": "2026-11-17T01:00Z",
+     "id": "401916307",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Western Illinois Leathernecks",
+     "opp_abbr": "WIU",
+     "us": "99",
+     "them": "63",
+     "result": "W",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2026-11-20T17:30Z",
+     "id": "401921418",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Oklahoma State Cowboys",
+     "opp_abbr": "OKST",
+     "us": "85",
+     "them": "70",
+     "result": "W",
+     "status": "Final",
+     "note": "Shriners Children's Charleston Classic",
+     "tv": [
+      "ESPN2"
+     ]
+    },
+    {
+     "date": "2026-11-22T23:00Z",
+     "id": "401921420",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Utah Utes",
+     "opp_abbr": "UTAH",
+     "us": "77",
+     "them": "62",
+     "result": "W",
+     "status": "Final",
+     "note": "Shriners Children's Charleston Classic",
+     "tv": [
+      "ESPN2"
+     ]
+    },
+    {
+     "date": "2026-11-29T01:00Z",
+     "id": "401916308",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "California Golden Bears",
+     "opp_abbr": "CAL",
+     "us": "54",
+     "them": "66",
+     "result": "L",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2026-12-02T23:30Z",
+     "id": "401921877",
+     "completed": true,
+     "home_away": "away",
+     "opponent": "Michigan State Spartans",
+     "opp_abbr": "MSU",
+     "us": "67",
+     "them": "81",
+     "result": "L",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2026-12-09T00:00Z",
+     "id": "401921883",
+     "completed": true,
+     "home_away": "home",
+     "opponent": "Illinois Fighting Illini",
+     "opp_abbr": "ILL",
+     "us": "77",
+     "them": "91",
+     "result": "L",
+     "status": "Final",
+     "note": "",
+     "tv": [
+      "Peacock"
+     ]
+    },
+    {
+     "date": "2026-12-12T18:30Z",
+     "id": "401916309",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "SMU Mustangs",
+     "opp_abbr": "SMU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "12/12 - 1:30 PM EST",
+     "note": "",
+     "tv": [
+      "CW"
+     ]
+    },
+    {
+     "date": "2026-12-17T01:30Z",
+     "id": "401916310",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Texas Southern Tigers",
+     "opp_abbr": "TXSO",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "12/16 - 8:30 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2026-12-20T19:00Z",
+     "id": "401916311",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Alcorn State Braves",
+     "opp_abbr": "ALCN",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "12/20 - 2:00 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2026-12-30T01:00Z",
+     "id": "401916312",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "UTSA Roadrunners",
+     "opp_abbr": "UTSA",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "12/29 - 8:00 PM EST",
+     "note": "",
+     "tv": [
+      "B1G+"
+     ]
+    },
+    {
+     "date": "2027-01-04T00:30Z",
+     "id": "401921899",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Northwestern Wildcats",
+     "opp_abbr": "NU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/3 - 7:30 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-01-07T01:30Z",
+     "id": "401921905",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Penn State Nittany Lions",
+     "opp_abbr": "PSU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/6 - 8:30 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-01-09T17:00Z",
+     "id": "401921838",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Wisconsin Badgers",
+     "opp_abbr": "WIS",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/9 - 12:00 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-01-12T23:30Z",
+     "id": "401921914",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Michigan Wolverines",
+     "opp_abbr": "MICH",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/12 - 6:30 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-01-17T19:00Z",
+     "id": "401921925",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Purdue Boilermakers",
+     "opp_abbr": "PUR",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/17 - 2:00 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-01-21T01:30Z",
+     "id": "401921787",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Indiana Hoosiers",
+     "opp_abbr": "IU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/20 - 8:30 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-01-23T17:00Z",
+     "id": "401921937",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Rutgers Scarlet Knights",
+     "opp_abbr": "RUTG",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/23 - 12:00 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-01-27T02:00Z",
+     "id": "401921940",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Washington Huskies",
+     "opp_abbr": "WASH",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/26 - 9:00 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-01-31T18:00Z",
+     "id": "401921864",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Wisconsin Badgers",
+     "opp_abbr": "WIS",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "1/31 - 1:00 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    },
+    {
+     "date": "2027-02-06T21:00Z",
+     "id": "401921960",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "USC Trojans",
+     "opp_abbr": "USC",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/6 - 4:00 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    },
+    {
+     "date": "2027-02-10T03:00Z",
+     "id": "401921964",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "UCLA Bruins",
+     "opp_abbr": "UCLA",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/9 - 10:00 PM EST",
+     "note": "",
+     "tv": [
+      "Peacock"
+     ]
+    },
+    {
+     "date": "2027-02-13T19:00Z",
+     "id": "401921971",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Oregon Ducks",
+     "opp_abbr": "ORE",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/13 - 2:00 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-02-17T01:00Z",
+     "id": "401921977",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Michigan Wolverines",
+     "opp_abbr": "MICH",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/16 - 8:00 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    },
+    {
+     "date": "2027-02-21T19:00Z",
+     "id": "401921988",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Northwestern Wildcats",
+     "opp_abbr": "NU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/21 - 2:00 PM EST",
+     "note": "",
+     "tv": [
+      "Peacock"
+     ]
+    },
+    {
+     "date": "2027-02-24T23:30Z",
+     "id": "401921993",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Maryland Terrapins",
+     "opp_abbr": "MD",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/24 - 6:30 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-02-27T19:00Z",
+     "id": "401921998",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Iowa Hawkeyes",
+     "opp_abbr": "IOWA",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "2/27 - 2:00 PM EST",
+     "note": "",
+     "tv": [
+      "BTN"
+     ]
+    },
+    {
+     "date": "2027-03-05T01:30Z",
+     "id": "401922010",
+     "completed": false,
+     "home_away": "home",
+     "opponent": "Ohio State Buckeyes",
+     "opp_abbr": "OSU",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "3/4 - 8:30 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    },
+    {
+     "date": "2027-03-08T00:00Z",
+     "id": "401922015",
+     "completed": false,
+     "home_away": "away",
+     "opponent": "Nebraska Cornhuskers",
+     "opp_abbr": "NEB",
+     "us": null,
+     "them": null,
+     "result": "",
+     "status": "3/7 - 7:00 PM EST",
+     "note": "",
+     "tv": [
+      "FS1"
+     ]
+    }
+   ]
+  }
+ }
+}

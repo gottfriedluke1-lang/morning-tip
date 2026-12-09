@@ -1,0 +1,91 @@
+{
+ "news": [
+  {
+   "published": "2026-12-07T19:00:25Z",
+   "type": "Story",
+   "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+   "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+   "story_id": "39908218"
+  },
+  {
+   "published": "2026-12-09T11:17:11Z",
+   "type": "HeadlineNews",
+   "headline": "Jim Furyk, Butch Harmon, Dottie Pepper among 6 elected to World Golf HOF",
+   "description": "Ryder Cup captain Jim Furyk, swing coach Butch Harmon and LPGA major champion and broadcaster Dottie Pepper were among six people elected for induction into the World Golf Hall of Fame next year at St. Andrews.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50714912/jim-furyk-butch-harmon-dottie-pepper-6-elected-world-golf-hall-fame",
+   "story_id": "50714912"
+  }
+ ],
+ "events": [
+  {
+   "name": "PGA Tour Q-School presented by Korn Ferry",
+   "date": "2026-12-10T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Kevin Tway",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Peter Malnati",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Tommy Cocha",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Zack Fischer",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Alejandro Tosti",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Joey Savoie",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Quade Cummins",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Nathan Petronzio",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Brandon Berry",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "John Marshall Butler",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Barend Botha",
+     "score": "E"
+    },
+    {
+     "pos": null,
+     "name": "Daniel Svärd",
+     "score": "E"
+    }
+   ]
+  }
+ ]
+}

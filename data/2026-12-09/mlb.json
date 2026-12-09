@@ -1,0 +1,50 @@
+{
+ "news": [],
+ "league_news": [
+  {
+   "published": "2026-12-08T23:57:11Z",
+   "type": "HeadlineNews",
+   "headline": "Major League Baseball, MLBPA set to resume bargaining meetings Thursday",
+   "description": "With a meeting slated to be held at the commissioner's office, Major League Baseball and its players' association plan to resume bargaining Thursday for the first time since owners locked out the union last week, starting the sport's 10th work stoppage.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday",
+   "story_id": "50726030"
+  },
+  {
+   "published": "2026-12-08T18:25:41Z",
+   "type": "HeadlineNews",
+   "headline": "Writer Scott Miller, who died in 2025, wins BBWAA Career Excellence Award",
+   "description": "A year after his death, reporter and author Scott Miller was voted the BBWAA Career Excellence Award winner for his contributions to baseball writing.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award",
+   "story_id": "50723479"
+  },
+  {
+   "published": "2026-12-08T23:06:22Z",
+   "type": "Story",
+   "headline": "What we can learn from last MLB lockout: Timeline, issues, strategy",
+   "description": "Five years ago, baseball shut down for 99 days. Here's how history might repeat itself.",
+   "byline": "Alden Gonzalez",
+   "url": "https://www.espn.com/mlb/story/_/id/50714955/lockout-labor-cba-line-issues-lessons",
+   "story_id": "50714955"
+  },
+  {
+   "published": "2026-12-08T12:06:50Z",
+   "type": "Story",
+   "headline": "Best fits for top remaining MLB free agents",
+   "description": "These six players are still on the board. Here's the case for -- and against -- each of them.",
+   "byline": "David Schoenfield",
+   "url": "https://www.espn.com/mlb/story/_/id/50715816/best-fits-remaining-free-agents-offseason",
+   "story_id": "50715816"
+  },
+  {
+   "published": "2026-12-08T15:38:40Z",
+   "type": "Story",
+   "headline": "MLB labor battle: Latest updates, full coverage on CBA, salary cap, more",
+   "description": "We tackle the toughest questions and burning issues as the owners and players negotiate on a new CBA.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/mlb/story/_/id/49425027/mlb-labor-cba-owners-players-union-salary-cap-draft-proposals-mlbpa-negotiations-latest-updates",
+   "story_id": "49425027"
+  }
+ ]
+}
