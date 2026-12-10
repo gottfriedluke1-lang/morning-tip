@@ -1,0 +1,68 @@
+{
+ "news": [],
+ "league_news": [
+  {
+   "published": "2026-12-10T03:33:33Z",
+   "type": "HeadlineNews",
+   "headline": "Bally's Corp. sues Athletics over Las Vegas stadium funding issues",
+   "description": "Bally's Corp. has filed a lawsuit in Delaware against the Athletics after funding fell through on a $250 million plaza entrance for the club's Las Vegas stadium.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50737578/bally-corp-sues-athletics-las-vegas-stadium-issues",
+   "story_id": "50737578"
+  },
+  {
+   "published": "2026-12-09T21:47:55Z",
+   "type": "Story",
+   "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+   "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+   "story_id": "39908218"
+  },
+  {
+   "published": "2026-12-09T20:05:39Z",
+   "type": "Media",
+   "headline": "Bruce Meyer: MLB work stoppage not a good thing for anybody",
+   "description": "Bruce Meyer: MLB work stoppage not a good thing for anybody",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50733763/mlb-work-stoppage-not-good-thing-anybody",
+   "story_id": "50733763"
+  },
+  {
+   "published": "2026-12-09T17:59:16Z",
+   "type": "HeadlineNews",
+   "headline": "Jack Quinlan, Cubs broadcaster from 1955 to 1965, to receive Hall of Fame honor",
+   "description": "Jack Quinlan, a Cubs play-by-play commentator from 1955 until his death in a car crash during spring training in 1965, has been selected to receive the Hall of Fame's Ford C. Frick Award for excellence in broadcasting.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50733119/former-cubs-broadcaster-jack-quinlan-honored-hall-fame",
+   "story_id": "50733119"
+  },
+  {
+   "published": "2026-12-09T16:52:55Z",
+   "type": "Story",
+   "headline": "What MLB's TV rights deadline could mean for 2027 season",
+   "description": "If the lockout lingers too long, MLB could lose billions. Here's what that means for baseball's labor war.",
+   "byline": "Jorge Castillo",
+   "url": "https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season",
+   "story_id": "50722858"
+  },
+  {
+   "published": "2026-12-09T11:52:41Z",
+   "type": "Story",
+   "headline": "MLB labor battle: Latest updates, full coverage on CBA, salary cap, more",
+   "description": "We tackle the toughest questions and burning issues as the owners and players negotiate on a new CBA.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/mlb/story/_/id/49425027/mlb-labor-cba-owners-players-union-salary-cap-draft-proposals-mlbpa-negotiations-latest-updates",
+   "story_id": "49425027"
+  },
+  {
+   "published": "2026-12-09T11:48:51Z",
+   "type": "HeadlineNews",
+   "headline": "Major League Baseball, MLBPA set to resume bargaining meetings Thursday",
+   "description": "With a meeting slated to be held at the commissioner's office, Major League Baseball and its players' association plan to resume bargaining Thursday for the first time since owners locked out the union last week, starting the sport's 10th work stoppage.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday",
+   "story_id": "50726030"
+  }
+ ]
+}
