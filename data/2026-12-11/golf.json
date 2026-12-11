@@ -1,0 +1,91 @@
+{
+ "news": [
+  {
+   "published": "2026-12-10T21:08:20Z",
+   "type": "Story",
+   "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+   "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+   "story_id": "39908218"
+  },
+  {
+   "published": "2026-12-09T18:43:47Z",
+   "type": "HeadlineNews",
+   "headline": "Justin Thomas withdraws from PNC Championship with back injury",
+   "description": "Justin Thomas has pulled out of the PNC Championship because of a back injury that forced his early withdrawal from the Hero World Challenge last week.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50733430/justin-thomas-back-withdraws-pnc-championship",
+   "story_id": "50733430"
+  }
+ ],
+ "events": [
+  {
+   "name": "PGA Tour Q-School presented by Korn Ferry",
+   "date": "2026-12-10T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Travis Trace",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "John Pak",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Adrien Dumont de Chassart",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Noah Goodwin",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Charlie Crockett",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Luke Potter",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Peter Malnati",
+     "score": "-4"
+    },
+    {
+     "pos": null,
+     "name": "Pontus Nyholm",
+     "score": "-4"
+    },
+    {
+     "pos": null,
+     "name": "Dylan Wu",
+     "score": "-4"
+    },
+    {
+     "pos": null,
+     "name": "Chris Korte",
+     "score": "-4"
+    },
+    {
+     "pos": null,
+     "name": "Chan Kim",
+     "score": "-4"
+    },
+    {
+     "pos": null,
+     "name": "Kensei Hirata",
+     "score": "-4"
+    }
+   ]
+  }
+ ]
+}

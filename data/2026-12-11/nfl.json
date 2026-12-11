@@ -1,0 +1,1280 @@
+{
+ "schedule": {
+  "record": "10-3",
+  "last": [
+   {
+    "date": "2026-09-13T20:25Z",
+    "id": "401872927",
+    "name": "Green Bay Packers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "39",
+      "winner": true
+     },
+     {
+      "abbr": "GB",
+      "home": false,
+      "score": "22",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-09-20T17:00Z",
+    "id": "401872937",
+    "name": "Minnesota Vikings at Chicago Bears",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "CHI",
+      "home": true,
+      "score": "3",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "9",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-09-27T20:05Z",
+    "id": "401872959",
+    "name": "Minnesota Vikings at Tampa Bay Buccaneers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "TB",
+      "home": true,
+      "score": "16",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-04T20:05Z",
+    "id": "401872974",
+    "name": "Miami Dolphins at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "15",
+      "winner": true
+     },
+     {
+      "abbr": "MIA",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-11T17:00Z",
+    "id": "401872987",
+    "name": "Minnesota Vikings at New Orleans Saints",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NO",
+      "home": true,
+      "score": "13",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-25T17:00Z",
+    "id": "401873014",
+    "name": "Indianapolis Colts at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "16",
+      "winner": true
+     },
+     {
+      "abbr": "IND",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-11-01T18:00Z",
+    "id": "401873030",
+    "name": "Minnesota Vikings at Detroit Lions",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "DET",
+      "home": true,
+      "score": "19",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "15",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-10T01:15Z",
+    "id": "401873051",
+    "name": "Buffalo Bills at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "6",
+      "winner": false
+     },
+     {
+      "abbr": "BUF",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   {
+    "date": "2026-11-15T18:00Z",
+    "id": "401873060",
+    "name": "Minnesota Vikings at Green Bay Packers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "GB",
+      "home": true,
+      "score": "10",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "30",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-23T01:20Z",
+    "id": "401873077",
+    "name": "Minnesota Vikings at San Francisco 49ers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "SF",
+      "home": true,
+      "score": "35",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-11-29T18:00Z",
+    "id": "401873084",
+    "name": "Atlanta Falcons at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "28",
+      "winner": true
+     },
+     {
+      "abbr": "ATL",
+      "home": false,
+      "score": "14",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-12-06T21:25Z",
+    "id": "401873106",
+    "name": "Carolina Panthers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "30",
+      "winner": true
+     },
+     {
+      "abbr": "CAR",
+      "home": false,
+      "score": "17",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-12-11T01:15Z",
+    "id": "401873109",
+    "name": "Minnesota Vikings at New England Patriots",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NE",
+      "home": true,
+      "score": "9",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Prime Video"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-21T01:20Z",
+    "id": "401873138",
+    "name": "Detroit Lions at Minnesota Vikings",
+    "status": "12/20 - 8:20 PM EST",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "DET",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-12-27T05:00Z",
+    "id": "401873147",
+    "name": "Washington Commanders at Minnesota Vikings",
+    "status": "TBD",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": []
+   },
+   {
+    "date": "2027-01-03T18:00Z",
+    "id": "401873163",
+    "name": "Minnesota Vikings at New York Jets",
+    "status": "1/3 - 1:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYJ",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   }
+  ]
+ },
+ "recent": [
+  {
+   "game": {
+    "date": "2026-12-11T01:15Z",
+    "id": "401873109",
+    "name": "Minnesota Vikings at New England Patriots",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NE",
+      "home": true,
+      "score": "9",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Prime Video"
+    ]
+   },
+   "headline": "Patriots' offense sputters in 10-9 loss to Vikings",
+   "recap": "FOXBOROUGH, Mass. -- — Having connected from 60 yards early in the fourth, Patriots kicker Andy Borregales was ready to be called upon had New England’s offense managed to cross midfield on the final drive of Thursday’s 10-9 loss to the Minnesota Vikings . “Adrenaline is a heck of a drug,” said Borregales, who went 3 for 3 to account for all of the team’s points. A fourth field-goal try never materialized after Tommy DeVito was intercepted with 47 seconds remaining, a sequence that closed the books on a night when the quarterback was held in check and the Patriots’ run game struggled to get on track with just 54 yards on 23 attempts. “It’s tough. We knew it was going to be a gritty game. We knew it was going to be ugly,” DeVito said. New England has now gone six quarters without reaching the end zone, a stretch that dates to the second half of Sunday’s 26-24 win over Buffalo. Facing a Minnesota defense that came in second in fewest total yards allowed per game (286.7) and first in sacks (44.0), the Patriots managed 11 first downs by rushing or passing and were 5 of 15 on third-down attempts. “Everybody has to be connected when you’re playing a defense like (the Vikings) and there were times where we weren’t connected and convicted and able to end the drives, third and longs, things like that,” Patriots coach Mike Vrabel said. New England did force Kirk Cousins and Minnesota’s offense into three turnovers but largely came up empty when DeVito and the offense went to work. Two of Borregales’ field goals were the result after Christian Gonzalez had an interception in the second quarter and Kevin Byard III recovered a fumble by Cousins in the third quarter. “When there’s plays to be made, we need to make them, and when you play against a good team like that, you cannot make those plays,” said DeVito, who was 16 of 33 for 163 yards. Despite the struggles, the Patriots still had a chance to pull out a win after getting the ball back with 1:18 remaining. The ball was on their 23-yard line but the opportunity to beat an NFL playoff contender for the second time in four days vanished when DeVito couldn’t get on the same page as receiver Efton Chism III and was intercepted. “The challenge is we need to play better on offense to help the team win the game. I mean, that’s simply it. The defense got us turnovers, the offense didn’t score touchdowns. You’re not going to win football games that way,” DeVito said. The Patriots fell to 105-2-1, including playoffs, in franc",
+   "videos": [
+    {
+     "title": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+     "url": "https://www.espn.com/video/clip/_/id/50748887/game-highlights"
+    },
+    {
+     "title": "Kirk Cousins picked off twice in the first half by Pats",
+     "url": "https://www.espn.com/video/clip/_/id/50747353/kirk-cousins-picked-twice-first-half-pats"
+    },
+    {
+     "title": "Vikings deploy trickery to set up a Jordan Mason TD",
+     "url": "https://www.espn.com/video/clip/_/id/50748126/vikings-deploy-trickery-set-jordan-mason-td"
+    }
+   ]
+  }
+ ],
+ "standings": [
+  {
+   "name": "National Football Conference",
+   "rows": [
+    {
+     "team": "Arizona Cardinals",
+     "abbr": "ARI",
+     "clincher": "e",
+     "differential": "-141",
+     "gamesBehind": "7.5",
+     "losses": "9",
+     "playoffSeed": "14",
+     "pointDifferential": "-141",
+     "pointsAgainst": "388",
+     "pointsFor": "247",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".308",
+     "wins": "4",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "4-9",
+     "Home": "1-5",
+     "Road": "3-4",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "3-7"
+    },
+    {
+     "team": "San Francisco 49ers",
+     "abbr": "SF",
+     "differential": "+123",
+     "gamesBehind": "-",
+     "losses": "1",
+     "playoffSeed": "1",
+     "pointDifferential": "+123",
+     "pointsAgainst": "246",
+     "pointsFor": "369",
+     "streak": "W5",
+     "ties": "0",
+     "winPercent": ".917",
+     "wins": "11",
+     "divisionLosses": "0",
+     "divisionRecord": "4-0",
+     "divisionTies": "0.000",
+     "divisionWins": "4.000",
+     "lockedDivRank": "0",
+     "overall": "11-1",
+     "Home": "7-0",
+     "Road": "4-1",
+     "vs. Div.": "4-0",
+     "vs. Conf.": "8-1"
+    },
+    {
+     "team": "Chicago Bears",
+     "abbr": "CHI",
+     "differential": "+87",
+     "gamesBehind": "1",
+     "losses": "2",
+     "playoffSeed": "2",
+     "pointDifferential": "+87",
+     "pointsAgainst": "241",
+     "pointsFor": "328",
+     "streak": "W7",
+     "ties": "0",
+     "winPercent": ".833",
+     "wins": "10",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "10-2",
+     "Home": "6-1",
+     "Road": "4-1",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "7-2"
+    },
+    {
+     "team": "Minnesota Vikings",
+     "abbr": "MIN",
+     "differential": "+53",
+     "gamesBehind": "1.5",
+     "losses": "3",
+     "playoffSeed": "5",
+     "pointDifferential": "+53",
+     "pointsAgainst": "201",
+     "pointsFor": "254",
+     "streak": "W3",
+     "ties": "0",
+     "winPercent": ".769",
+     "wins": "10",
+     "divisionLosses": "1",
+     "divisionRecord": "3-1",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "10-3",
+     "Home": "5-1",
+     "Road": "5-2",
+     "vs. Div.": "3-1",
+     "vs. Conf.": "7-2"
+    },
+    {
+     "team": "Detroit Lions",
+     "abbr": "DET",
+     "differential": "+72",
+     "gamesBehind": "2",
+     "losses": "3",
+     "playoffSeed": "6",
+     "pointDifferential": "+72",
+     "pointsAgainst": "271",
+     "pointsFor": "343",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".750",
+     "wins": "9",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "9-3",
+     "Home": "6-1",
+     "Road": "3-2",
+     "vs. Div.": "2-1",
+     "vs. Conf.": "6-2"
+    },
+    {
+     "team": "New York Giants",
+     "abbr": "NYG",
+     "differential": "+6",
+     "gamesBehind": "3.5",
+     "losses": "4",
+     "playoffSeed": "3",
+     "pointDifferential": "+6",
+     "pointsAgainst": "277",
+     "pointsFor": "283",
+     "streak": "L1",
+     "ties": "1",
+     "winPercent": ".625",
+     "wins": "7",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "7-4-1",
+     "Home": "4-3",
+     "Road": "3-1-1",
+     "vs. Div.": "2-1-1",
+     "vs. Conf.": "3-4-1"
+    },
+    {
+     "team": "Green Bay Packers",
+     "abbr": "GB",
+     "differential": "+5",
+     "gamesBehind": "4",
+     "losses": "5",
+     "playoffSeed": "7",
+     "pointDifferential": "+5",
+     "pointsAgainst": "267",
+     "pointsFor": "272",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".583",
+     "wins": "7",
+     "divisionLosses": "3",
+     "divisionRecord": "1-3",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "7-5",
+     "Home": "3-2",
+     "Road": "4-3",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "5-5"
+    },
+    {
+     "team": "Seattle Seahawks",
+     "abbr": "SEA",
+     "differential": "+71",
+     "gamesBehind": "4",
+     "losses": "5",
+     "playoffSeed": "8",
+     "pointDifferential": "+71",
+     "pointsAgainst": "205",
+     "pointsFor": "276",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".583",
+     "wins": "7",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "7-5",
+     "Home": "5-2",
+     "Road": "2-3",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "3-4"
+    },
+    {
+     "team": "Los Angeles Rams",
+     "abbr": "LAR",
+     "differential": "+67",
+     "gamesBehind": "4",
+     "losses": "5",
+     "playoffSeed": "9",
+     "pointDifferential": "+67",
+     "pointsAgainst": "217",
+     "pointsFor": "284",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".583",
+     "wins": "7",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "7-5",
+     "Home": "3-4",
+     "Road": "4-1",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "5-2"
+    },
+    {
+     "team": "Carolina Panthers",
+     "abbr": "CAR",
+     "differential": "-10",
+     "gamesBehind": "5",
+     "losses": "6",
+     "playoffSeed": "4",
+     "pointDifferential": "-10",
+     "pointsAgainst": "319",
+     "pointsFor": "309",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".500",
+     "wins": "6",
+     "divisionLosses": "1",
+     "divisionRecord": "3-1",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "6-6",
+     "Home": "2-3",
+     "Road": "4-3",
+     "vs. Div.": "3-1",
+     "vs. Conf.": "5-4"
+    },
+    {
+     "team": "Washington Commanders",
+     "abbr": "WSH",
+     "differential": "-22",
+     "gamesBehind": "5.5",
+     "losses": "6",
+     "playoffSeed": "10",
+     "pointDifferential": "-22",
+     "pointsAgainst": "287",
+     "pointsFor": "265",
+     "streak": "L1",
+     "ties": "1",
+     "winPercent": ".458",
+     "wins": "5",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "5-6-1",
+     "Home": "3-2-1",
+     "Road": "2-4",
+     "vs. Div.": "2-2-1",
+     "vs. Conf.": "4-4-1"
+    },
+    {
+     "team": "Dallas Cowboys",
+     "abbr": "DAL",
+     "differential": "-2",
+     "gamesBehind": "6.5",
+     "losses": "8",
+     "playoffSeed": "11",
+     "pointDifferential": "-2",
+     "pointsAgainst": "387",
+     "pointsFor": "385",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".385",
+     "wins": "5",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "5-8",
+     "Home": "2-5",
+     "Road": "3-3",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "2-7"
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "abbr": "TB",
+     "differential": "+4",
+     "gamesBehind": "7",
+     "losses": "8",
+     "playoffSeed": "12",
+     "pointDifferential": "+4",
+     "pointsAgainst": "259",
+     "pointsFor": "263",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".333",
+     "wins": "4",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "4-8",
+     "Home": "2-5",
+     "Road": "2-3",
+     "vs. Div.": "2-1",
+     "vs. Conf.": "3-5"
+    },
+    {
+     "team": "Philadelphia Eagles",
+     "abbr": "PHI",
+     "differential": "-70",
+     "gamesBehind": "7",
+     "losses": "8",
+     "playoffSeed": "13",
+     "pointDifferential": "-70",
+     "pointsAgainst": "314",
+     "pointsFor": "244",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".333",
+     "wins": "4",
+     "divisionLosses": "3",
+     "divisionRecord": "2-3",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "4-8",
+     "Home": "2-4",
+     "Road": "2-4",
+     "vs. Div.": "2-3",
+     "vs. Conf.": "2-7"
+    },
+    {
+     "team": "Atlanta Falcons",
+     "abbr": "ATL",
+     "differential": "-79",
+     "gamesBehind": "8",
+     "losses": "9",
+     "playoffSeed": "15",
+     "pointDifferential": "-79",
+     "pointsAgainst": "306",
+     "pointsFor": "227",
+     "streak": "L5",
+     "ties": "0",
+     "winPercent": ".250",
+     "wins": "3",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "3-9",
+     "Home": "1-6",
+     "Road": "2-3",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "3-5"
+    },
+    {
+     "team": "New Orleans Saints",
+     "abbr": "NO",
+     "differential": "-65",
+     "gamesBehind": "8",
+     "losses": "9",
+     "playoffSeed": "16",
+     "pointDifferential": "-65",
+     "pointsAgainst": "309",
+     "pointsFor": "244",
+     "streak": "L4",
+     "ties": "0",
+     "winPercent": ".250",
+     "wins": "3",
+     "divisionLosses": "2",
+     "divisionRecord": "0-2",
+     "divisionTies": "0.000",
+     "divisionWins": "0.000",
+     "lockedDivRank": "0",
+     "overall": "3-9",
+     "Home": "1-6",
+     "Road": "2-3",
+     "vs. Div.": "0-2",
+     "vs. Conf.": "1-6"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-11T07:35:07Z",
+   "type": "HeadlineNews",
+   "headline": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+   "description": "The Vikings were riding a streak of nine consecutive losses on the road on Thursday night and appeared to be in danger of another one.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
+   "story_id": "50749665",
+   "story": {
+    "headline": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+    "byline": "Kevin Seifert",
+    "published": "2026-12-11T07:35:07Z",
+    "text": "FOXBOROUGH, Mass. -- Kevin O'Connell gathered his players and coaches this week to talk about an unusual slice of franchise history. The Minnesota Vikings hadn't won a Thursday night game on the road since 1978, a streak of nine consecutive losses on the kind of short, physically grueling weeks that NFL teams face every season. \"I told them they had every reason in the world, if they want to find an excuse, if they wanted to seek some comfort, to just look around and you'll find it,\" O'Connell said. \"People will offer it up with genuine sincerity. If you want to take it, take it. But I believe we have everything in this room, at the time when I was talking to them, to find a way.\" And then, the Vikings did just that, squeaking by the New England Patriots 10-9 at Gillette Stadium to end the streak. Minnesota overcame three turnovers by quarterback Kirk Cousins and, as the Vikings have for much of the season, leaned on a suffocating defense and a sharp special teams group to hold off the Patriots. The Vikings are 2-2 this season when they score 10 or fewer points, while the rest of the NFL is 0-51. \"It's not the one that's going to get hung up in the offensive Hall of Fame by any stretch,\" O'Connell said, \"but that's what these games kind of are.\" The Vikings had hoped they turned the offensive corner Sunday, when they rolled for 499 yards in a 30-17 victory over the Carolina Panthers . But Minnesota short-circuited for much of Thursday night's game, as Cousins threw two interceptions in the first half when facing heavy blitzes from the Patriots' defense. Afterward, Cousins said he had a miscommunication with T.J. Hockenson on the first interception and that he misread the coverage against receiver Justin Jefferson on the second. Cousins also tossed a high pitch on a run play to Aaron Jones in the third quarter and was credited with a fumble. \"There's a lot of different ways to win in this league,\" Cousins said, \"and tonight was certainly a unique way, but I'm grateful for it.\" Asked about the quality of the Vikings' defense relative to the defenses he played with during his first tenure with the team from 2018 to 2023, Cousins said: \"My first go-around here, we didn't win many games, 10 to nine. So I think that kind of tells you a lot.\" The defense held the Patriots to 193 total yards and intercepted two passes by quarterback Tommy DeVito . The second came on the Patriots' final offensive play as they were pushing into field goal range for a potential winning kick. Cornerback Byron Murphy Jr . tipped DeVito's pass into the air, and safety Jacob Thomas grabbed it to clinch the victory. Jefferson was among those nursing bruises after the game, having absorbed what he called a \"great hit\" from Patriots safety Kevin Byard on the final pass Cousins threw his way. Jefferson said he was not injured and made it clear that he was among the Vikings players who chose not to accept the excuse that O'Connell referenced. Because there were fewer than 70 hours between the end of their game against the Panthers and their flight to the New England area, O'Connell canceled all practices and held light walk-through sessions in the interim. \"These games are always tough,\" Jefferson said. \"They are always very, very difficult. When you're trying to turn your body over, when you're trying to get your body back to feeling good, you're feeling little aches and pains after the first game, but you never really use those as an excuse. You never really use those as",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-11T06:58:32Z",
+   "type": "Media",
+   "headline": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+   "description": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50748887/game-highlights",
+   "story_id": "50748887"
+  },
+  {
+   "published": "2026-12-11T06:10:32Z",
+   "type": "Recap",
+   "headline": "Patriots' offense sputters in 10-9 loss to Vikings",
+   "description": "— Having connected from 60 yards early in the fourth, Patriots kicker Andy Borregales was ready to be called upon had New England’s offense managed to cross midfield on the final drive of Thursday’s ",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873109",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-11T05:00:07Z",
+   "type": "Story",
+   "headline": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
+   "description": "Check out the biggest touchdowns and highlights from the Vikings versus Patriots at Gillette Stadium.",
+   "byline": "Mike Reiss and Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins",
+   "story_id": "50742425",
+   "story": {
+    "headline": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
+    "byline": "Mike Reiss and Kevin Seifert",
+    "published": "2026-12-11T05:00:07Z",
+    "text": "FOXBOROUGH, Mass. -- The New England Patriots (7-6) lost 10-9 to the Minnesota Vikings (10-3) at Gillette Stadium on Thursday night. Patriots reporter Mike Reiss and Vikings reporter Kevin Seifert provided all of the highlights and key plays from the game.",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-11T04:56:26Z",
+   "type": "Story",
+   "headline": "Vikings prevail over Patriots in tight defensive battle",
+   "description": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
+   "byline": "Mike Reiss and Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf",
+   "story_id": "50742398",
+   "story": {
+    "headline": "Vikings prevail over Patriots in tight defensive battle",
+    "byline": "Mike Reiss and Kevin Seifert",
+    "published": "2026-12-11T04:56:26Z",
+    "text": "FOXBOROUGH, Mass. -- Thursday night games are tough on all NFL players, coaches and staff. That's especially true on the road. And for the Minnesota Vikings ? They've been nightmarish -- until now. The Vikings won their first Thursday night game on the road since 1978 (0-9), a 10-9 victory over the New England Patriots that was as ugly as the score indicated. The Vikings did not practice this week as they attempted to recover from their Week 13 win against the Carolina Panthers four days ago. It was an understandable strategy given the quick turnaround, but it had its own effects. Quarterback Kirk Cousins committed three turnovers, and the Vikings needed a stellar performance from their defense against New England Patriots backup quarterback Tommy DeVito , who completed 16 of 33 passes for 163 yards and two interceptions, to secure the win. With the running game struggling, Vikings coach Kevin O'Connell stuck with the passing game throughout, even late in the fourth quarter as they tried to close out the game. The win gave the Vikings (10-3) their third season of double-digit victories since O'Connell was hired in 2022. The Patriots fell to 7-6. Here are the most important things to know from Thursday night for both teams: Minnesota Vikings (10-3) Trend to watch: The Vikings have been shut out in the first half of five games since O'Connell was hired. They are 4-1 in those games, with wins against the Indianapolis Colts in 2022 and 2024, the Las Vegas Raiders in 2023 and the Patriots on Thursday. Minnesota is the only team with a winning record in such games over that period. Most surprising performance: Linebacker Blake Cashman hasn't practiced in nearly two weeks, and was questionable for Thursday's game, but ultimately returned from a back injury to fly all over the field. He finished with eight tackles and earned half credit on two of the Vikings' sacks. His contribution was sorely needed after the season-ending shoulder injury that linebacker Andrew Van Ginkel suffered last weekend. Stat to know: Each of Cousins' two first-half interceptions came when the Patriots sent safety Kevin Byard on a blitz. Byard blitzed three times in the first half, and Cousins was 0-for-3 on those plays. Cousins has thrown six interceptions since joining the Vikings and leads the NFL with 14 total INTs this season. -- Kevin Seifert Next game: Dec. 20 vs. Detroit Lions New England Patriots (7-6) The Patriots' limited offensive firepower without injured quarterback Drake Maye showed up in a big way against a stingy Vikings defense that entered Thursday ranked second in the NFL for fewest points allowed. Up next, New England plays a Week 15 game at the Kansas City Chiefs on \"Monday Night Football.\" The Patriots, who entered Thursday in the No. 7 and final playoff spot in the AFC, will be keeping a close eye on the Cleveland Browns (7-5) this weekend as they host the Atlanta Falcons . What to make of the QB performance: DeVito was at the controls of a conservative approach that made avoiding negative plays a central part of its plan so the ferocious Vikings' defense was limited in how much pressure it could scheme up. The plan seemed to be to play to the strength of the team at the moment -- the defense -- which helped keep the Patriots in the game into the fourth quarter (2 INTs, one fourth-down stop, one fumble recovery). DeVito finished 16-of-33 for 163 yards with zero TDs and two interceptions. Most surprising performance: Kicker Andy Borregales , the r",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-11T04:21:55Z",
+   "type": "Story",
+   "headline": "What are the longest field goals in NFL history?",
+   "description": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history",
+   "story_id": "40994229",
+   "story": {
+    "headline": "What are the longest field goals in NFL history?",
+    "byline": "ESPN",
+    "published": "2026-12-11T04:21:55Z",
+    "text": "In early November 2025, Jacksonville Jaguars place kicker Cam Little completed a 68-yard field goal versus the Las Vegas Raiders . With the feat, Little claimed the longest field goal in NFL history. His 68-yarder was only the 15th attempt of at least 68 yards since 1960. In January 2026, Little hit a 67-yarder in Week 18 against the Tennessee Titans -- the longest outdoor field goal in history. Check out other top kickers throughout NFL history below: 68 yards Cam Little, Jacksonville Jaguars - 2025 67 yards Cam Little, Jacksonville Jaguars - 2025 66 yards Justin Tucker, Baltimore Ravens - 2021 65 yards Brandon Aubrey, Dallas Cowboys - 2024 Chase McLaughlin, Tampa Bay Buccaneers - 2025 64 yards Tyler Loop, Baltimore Ravens - 2026 Brandon Aubrey, Dallas Cowboys - 2025 Matt Prater, Denver Broncos - 2013 63 yards Evan McPherson, Cincinnati Bengals - 2025 Joey Slye, New England Patriots - 2024 Brett Maher, Dallas Cowboys - 2019 Graham Gano, Carolina Panthers - 2018 David Akers, San Francisco 49ers - 2012 Sebastian Janikowski, Oakland Raiders - 2011 Jason Elam, Denver Broncos - 1998 Tom Dempsey, New Orleans Saints - 1970 62 yards Will Reichard, Minnesota Vikings - 2025 Matt Prater, Arizona Cardinals - 2023 Harrison Butker, Kansas City Chiefs - 2022 Matt Prater, Arizona Cardinals - 2021 Brett Maher, Dallas Cowboys - 2019 Brett Maher, Dallas Cowboys - 2018 Stephen Gostkowski, New England Patriots - 2017 Matt Bryant, Tampa Bay Buccaneers - 2006 61 yards Tyler Bass, Buffalo Bills - 2024 Jake Elliott, Philadelphia Eagles - 2023 Joey Slye, Washington Commanders - 2023 Greg Joseph, Minnesota Vikings - 2022 Ka'imi Fairbairn, Houston Texans - 2021 Brandon McManus, Denver Broncos - 2021 Jason Myers, Seattle Seahawks - 2020 Jake Elliott, Philadelphia Eagles - 2017 Greg Zuerlein, St. Louis Rams - 2015 Justin Tucker, Baltimore Ravens - 2013 Jay Feely, Arizona Cardinals - 2012 Sebastian Janikowski, Oakland Raiders - 2009 60 yards Andy Borregales, New England Patriots - 2026 Cam Little, Jacksonville Jaguars - 2026 Chad Ryland, Arizona Cardinals - 2026 Brandon Aubrey, Dallas Cowboys - 2026 Chris Boswell, Pittsburgh Steelers - 2025 Brandon Aubrey, Dallas Cowboys - 2024 Brandon Aubrey, Dallas Cowboys - 2023 Harrison Butker, Kansas City Chiefs - 2023 Greg Zuerlein, Los Angeles Rams - 2022 Wil Lutz, New Orleans Saints - 2022 Brett Maher, Dallas Cowboys - 2022 Chandler Catanzaro, Arizona Cardinals - 2016 Greg Zuerlein, St. Louis Rams - 2012 Dan Carpenter, Miami Dolphins - 2010 Rob Bironas, Tennessee Titans - 2006 Morten Andersen, New Orleans Saints - 1991 Steve Cox, Cleveland Browns - 1984 What is the longest field goal in NFL playoff history? Carolina Panthers kicker Graham Gano hit a 58-yard field goal against the New Orleans Saints in their 2018 wild-card game, tying Pete Stoyanovich (Miami Dolphins, 1991) for the longest field goal in NFL postseason history. What is the longest field goal in Super Bowl history? Kansas City Chiefs kicker Butker's 57-yard field goal against the San Francisco 49ers in Super Bowl LVIII is the longest field goal in Super Bowl history. Check out the ESPN NFL hub page for standings , stats , scores , schedules and more.",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-11T00:23:45Z",
+   "type": "Story",
+   "headline": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
+   "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+   "byline": "ESPN Staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
+   "story_id": "50744553",
+   "story": {
+    "headline": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
+    "byline": "ESPN Staff",
+    "published": "2026-12-11T00:23:45Z",
+    "text": "The NFL Week 14 dress code depends heavily on where the game is being played. The Minnesota Vikings and New England Patriots open the \"Thursday Night Football\" slate with temperatures expected to be in the 30s in Foxborough, Massachusetts. That's a good excuse to build a look around layers or a statement coat. By Sunday night in the Midwest, the Buffalo Bills and Green Bay Packers could be walking into Lambeau Field in near-freezing temperatures. Cue the puffer jackets and knit caps. A chance of rain in Seattle for New York Giants - Seattle Seahawks could inspire some water-resistant outfits. In South Florida, the Chicago Bears visit the Miami Dolphins with temperatures near 80 and a chance of showers. And when the Pittsburgh Steelers visit the Jacksonville Jaguars on \"Monday Night Football,\" a light jacket should be plenty with temperatures expected to be in the upper 60s. Here's how players dressed for the walk into Week 14. Thursday night fashion With the Patriots wearing their throwback uniforms on \"Thursday Night Football,\" wide receiver Mack Hollins decided to keep it classic for his arrival while paying homage to a Patriots legend. Hollins wore the uniform of Patriots Hall of Fame center Jon Morris, who died in October . Other Patriots repped hometown teams with their fits, including the NBA's Boston Celtics and Major League Soccer's New England Revolution .",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-10T23:04:48Z",
+   "type": "Story",
+   "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+   "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+   "byline": "Anthony Gharib",
+   "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+   "story_id": "50718091"
+  },
+  {
+   "published": "2026-12-10T14:22:52Z",
+   "type": "Media",
+   "headline": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+   "description": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito",
+   "story_id": "50741522"
+  },
+  {
+   "published": "2026-12-10T14:58:20Z",
+   "type": "Story",
+   "headline": "How to bet Vikings-Patriots: Tips, analysis and our top prop plays",
+   "description": "Odds, analysis and recommended plays to help you bet Thursday's Vikings-Patriots game.",
+   "byline": "Matt Bowen",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50444042/nfl-week-14-odds-vikings-patriots-betting-preview-props",
+   "story_id": "50444042"
+  },
+  {
+   "published": "2026-12-10T17:14:49Z",
+   "type": "Story",
+   "headline": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft",
+   "description": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
+   "byline": "Aaron Schatz, Jordan Reid and NFL Nation",
+   "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects",
+   "story_id": "50726494"
+  },
+  {
+   "published": "2026-12-10T11:00:01Z",
+   "type": "Story",
+   "headline": "How Vikings unlocked Hockenson even before Cousins arrived",
+   "description": "Hockenson hadn't been the same since a 2023 knee injury, but he's had a renaissance ahead of 2027 free agency.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency",
+   "story_id": "50731339"
+  },
+  {
+   "published": "2026-12-09T22:29:36Z",
+   "type": "Preview",
+   "headline": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
+   "description": "— Kirk Cousins is about to experience déjà vu for the second time this season.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873109",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-09T15:53:55Z",
+   "type": "Story",
+   "headline": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+   "description": "Could we see retread coaching hires? Is there any concern in Buffalo? Are things back to normal in Pittsburgh? And which QB2s could get QB1 interest in 2027?",
+   "byline": "Jeremy Fowler and Dan Graziano",
+   "url": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026",
+   "story_id": "50722406"
+  },
+  {
+   "published": "2026-12-09T13:40:19Z",
+   "type": "Media",
+   "headline": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
+   "description": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
+   "story_id": "50731341"
+  },
+  {
+   "published": "2026-12-09T15:18:41Z",
+   "type": "Story",
+   "headline": "Adrian \"All Day\" Peterson inducted into ESPN Fantasy Football Hall of Fame",
+   "description": "Adrian Peterson his 15-year career with the fifth-most fantasy points among running backs during the ESPN era",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50684414/fantasy-football-hall-fame-adrian-peterson",
+   "story_id": "50684414"
+  }
+ ],
+ "league_news": [
+  {
+   "published": "2026-12-11T11:42:41Z",
+   "type": "Story",
+   "headline": "Fantasy football last-minute pickups: Mendoza, Allen among top options",
+   "description": "Matt Bowen provides potential streamers or late fill-ins for the final week of the fantasy regular season.",
+   "byline": "Matt Bowen",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50732231/fantasy-football-streamers-last-minute-pickups-week-14",
+   "story_id": "50732231"
+  },
+  {
+   "published": "2026-12-11T11:41:43Z",
+   "type": "Story",
+   "headline": "What to know for Week 14: Start Cam Ward, pick up Luther Burden III",
+   "description": "It's time to make some of your toughest lineup decisions yet. Here's all the insight you need for your best roster.",
+   "byline": "Adam Rank",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50743994/fantasy-football-lineup-sit-start-nfl-week-14",
+   "story_id": "50743994"
+  },
+  {
+   "published": "2026-12-11T11:36:08Z",
+   "type": "Story",
+   "headline": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
+   "description": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
+   "byline": "Ben Solak",
+   "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
+   "story_id": "50742950"
+  },
+  {
+   "published": "2026-12-11T11:00:04Z",
+   "type": "Story",
+   "headline": "Ravens' Mike Green closes in on record sacks streak -- with a little shaving help",
+   "description": "Once the pass rusher started shaving off his beard, he has become a bright spot in a dismal season in Baltimore.",
+   "byline": "Jamison Hensley",
+   "url": "https://www.espn.com/nfl/story/_/id/50741777/baltimore-ravens-mike-green-closes-record-sacks-streak",
+   "story_id": "50741777"
+  },
+  {
+   "published": "2026-12-11T11:00:03Z",
+   "type": "Story",
+   "headline": "As 49ers pursue NFC's No. 1 seed, what could cause them issues down the stretch?",
+   "description": "The 49ers have lost just one game, but there are concerns on defense, on special teams and at right tackle that could hurt them over the next month.",
+   "byline": "Nick Wagoner",
+   "url": "https://www.espn.com/nfl/story/_/id/50732975/san-francisco-49ers-issues-injuries-third-special-teams",
+   "story_id": "50732975"
+  },
+  {
+   "published": "2026-12-11T11:00:14Z",
+   "type": "Story",
+   "headline": "How a disastrous Sunday all but ended the Texans' playoff hopes",
+   "description": "Houston dug itself into an 0-4 hole and has struggled to get out, with Sunday's loss to the Steelers possibly being the dagger to the season.",
+   "byline": "DJ Bien-Aime",
+   "url": "https://www.espn.com/nfl/story/_/id/50743760/texans-playoff-hopes-dwindling-disastrous-sunday",
+   "story_id": "50743760"
+  },
+  {
+   "published": "2026-12-11T11:00:10Z",
+   "type": "Story",
+   "headline": "New guy on the scene: Who is Steelers' Max Hurleman?",
+   "description": "A utility player in every way -- and potentially the wideout who caught Aaron Rodgers' last TD pass -- the second-year pro is \"thankful to be part of it\" all.",
+   "byline": "Brooke Pryor",
+   "url": "https://www.espn.com/nfl/story/_/id/50743740/pittsburgh-steelers-max-hurleman-receiver-colgate-2026",
+   "story_id": "50743740"
+  },
+  {
+   "published": "2026-12-11T11:00:20Z",
+   "type": "Story",
+   "headline": "Why Denzel Ward has stayed true to Browns through the upheaval",
+   "description": "The Ohio native has been through roster turnover and coaching changes, and yet he's thriving for a team that embraces his talents.",
+   "byline": "Daniel Oyefusi",
+   "url": "https://www.espn.com/nfl/story/_/id/50743387/cleveland-browns-denzel-ward-2026-stayed-true-upheaval",
+   "story_id": "50743387"
+  },
+  {
+   "published": "2026-12-11T11:00:10Z",
+   "type": "Story",
+   "headline": "Miami Dolphins eager for return of quarterback Malik Willis",
+   "description": "As Miami prepares to host Chicago, Willis' teammates and coaches aren't thinking about draft positioning.",
+   "byline": "Marcel Louis-Jacques",
+   "url": "https://www.espn.com/nfl/story/_/id/50746403/dolphins-qb-malik-willis-return-2027-draft",
+   "story_id": "50746403"
+  },
+  {
+   "published": "2026-12-11T07:35:07Z",
+   "type": "HeadlineNews",
+   "headline": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+   "description": "The Vikings were riding a streak of nine consecutive losses on the road on Thursday night and appeared to be in danger of another one.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
+   "story_id": "50749665"
+  },
+  {
+   "published": "2026-12-11T06:58:32Z",
+   "type": "Media",
+   "headline": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+   "description": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50748887/game-highlights",
+   "story_id": "50748887"
+  },
+  {
+   "published": "2026-12-11T06:10:32Z",
+   "type": "Recap",
+   "headline": "Patriots' offense sputters in 10-9 loss to Vikings",
+   "description": "— Having connected from 60 yards early in the fourth, Patriots kicker Andy Borregales was ready to be called upon had New England’s offense managed to cross midfield on the final drive of Thursday’s ",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873109",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-11T05:00:07Z",
+   "type": "Story",
+   "headline": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
+   "description": "Check out the biggest touchdowns and highlights from the Vikings versus Patriots at Gillette Stadium.",
+   "byline": "Mike Reiss and Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins",
+   "story_id": "50742425"
+  },
+  {
+   "published": "2026-12-11T04:56:26Z",
+   "type": "Story",
+   "headline": "Vikings prevail over Patriots in tight defensive battle",
+   "description": "There wasn't much in the way of offense Thursday night, but Minnesota got just enough to win.",
+   "byline": "Mike Reiss and Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf",
+   "story_id": "50742398"
+  },
+  {
+   "published": "2026-12-11T04:21:55Z",
+   "type": "Story",
+   "headline": "What are the longest field goals in NFL history?",
+   "description": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history",
+   "story_id": "40994229"
+  },
+  {
+   "published": "2026-12-11T05:25:33Z",
+   "type": "Preview",
+   "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
+   "description": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873119",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-11T00:39:33Z",
+   "type": "Preview",
+   "headline": "The Ravens will try to shake their home woes against Bucky Irving and the Tampa Bay running game",
+   "description": "After seven consecutive losses, the Baltimore Ravens will try to find some way to stay motivated toward the end of a season that fell apart in miserable fashion.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873116",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-11T00:22:34Z",
+   "type": "Preview",
+   "headline": "Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night",
+   "description": "— The Jacksonville Jaguars seemingly have the ideal setup for another bounce-back performance: playing at home and facing the ",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873123",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-11T01:08:49Z",
+   "type": "HeadlineNews",
+   "headline": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
+   "description": "New OC Shane Day said he's letting Justin Herbert experiment with what feels best to him in an effort to recapture the comfort he's shown in the past.",
+   "byline": "Alanis Thames",
+   "url": "https://www.espn.com/nfl/story/_/id/50746416/interim-chargers-oc-shane-day-working-justin-herbert",
+   "story_id": "50746416"
+  },
+  {
+   "published": "2026-12-11T00:41:44Z",
+   "type": "HeadlineNews",
+   "headline": "Truck driver's attorneys say lawsuit vs. Mark Sanchez 'successfully resolved'",
+   "description": "Lawyers for a truck driver who was seriously injured in a fight over a year ago with Mark Sanchez say they have \"successfully resolved\" a lawsuit against the former QB.",
+   "byline": null,
+   "url": "https://www.espn.com/nfl/story/_/id/50746310/truck-driver-attorneys-say-lawsuit-vs-mark-sanchez-resolved",
+   "story_id": "50746310"
+  },
+  {
+   "published": "2026-12-10T23:48:33Z",
+   "type": "Preview",
+   "headline": "Washington still looking to find offensive identity as Texans and Commanders cling to playoff hopes",
+   "description": "— With five games left in the season, the Washington Commanders and Houston Texans are both clinging to playoff hopes by a thread that's thinning each week.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873113",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-11T00:23:45Z",
+   "type": "Story",
+   "headline": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
+   "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+   "byline": "ESPN Staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
+   "story_id": "50744553"
+  },
+  {
+   "published": "2026-12-10T23:18:32Z",
+   "type": "Preview",
+   "headline": "Raiders cling to playoff hopes as 1-11 Chargers head to Las Vegas",
+   "description": "— When the 2026 season kicked off, the idea that Sunday's Chargers -- Raiders game would have potential playoff implications would not...",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873118",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-10T23:04:48Z",
+   "type": "Story",
+   "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+   "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+   "byline": "Anthony Gharib",
+   "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+   "story_id": "50718091"
+  },
+  {
+   "published": "2026-12-11T00:06:02Z",
+   "type": "HeadlineNews",
+   "headline": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
+   "description": "Cornerback Tyrique Stevenson Sr. is signing with the Dolphins, sources told ESPN on Thursday.",
+   "byline": "Marcel Louis-Jacques",
+   "url": "https://www.espn.com/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins",
+   "story_id": "50745907"
+  },
+  {
+   "published": "2026-12-10T22:29:34Z",
+   "type": "Preview",
+   "headline": "Mike Macdonald faces mentor John Harbaugh for first time as Seahawks host Giants",
+   "description": "— Mike Macdonald and John Harbaugh will be on opposite sidelines for the first time in their coaching careers on Sunday when the ",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873121",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-10T23:27:45Z",
+   "type": "HeadlineNews",
+   "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
+   "description": "The Bengals likely will have star receiver Tee Higgins for Sunday's showdown against the Chiefs.",
+   "byline": "Ben Baby",
+   "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
+   "story_id": "50745437"
+  },
+  {
+   "published": "2026-12-10T22:12:33Z",
+   "type": "Preview",
+   "headline": "Former Eagles coordinator Shane Steichen returns to Philly with Colts ready to take down Sirianni",
+   "description": "— Indianapolis and Philadelphia's seasons are lost.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873114",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-11T02:21:56Z",
+   "type": "HeadlineNews",
+   "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
+   "description": "Giants star wide receiver Malik Nabers on Thursday denied mocking or yelling at quarterback J.J. McCarthy on the sideline during Sunday's loss to the 49ers.",
+   "byline": "Jordan Raanan",
+   "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
+   "story_id": "50745368"
+  },
+  {
+   "published": "2026-12-10T21:36:33Z",
+   "type": "Preview",
+   "headline": "Broncos have won 7 of past 8 games and face a refreshed Jets team that has a 2-game winning streak",
+   "description": "— Bo Nix and the Denver Broncos got back on track last week in ",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/preview?gameId=401873112",
+   "story_id": null
+  }
+ ]
+}
