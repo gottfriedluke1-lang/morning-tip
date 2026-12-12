@@ -1,0 +1,1013 @@
+{
+ "schedule": {
+  "record": "14-11-7",
+  "last": [
+   {
+    "date": "2026-11-24T00:30Z",
+    "id": "401892776",
+    "name": "Toronto Maple Leafs at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "TOR",
+      "home": false,
+      "score": "4",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-11-26T00:00Z",
+    "id": "401892785",
+    "name": "St. Louis Blues at New York Islanders",
+    "status": "Final/SO",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "3",
+      "winner": true
+     },
+     {
+      "abbr": "STL",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Blues App",
+     "BN+"
+    ]
+   },
+   {
+    "date": "2026-11-28T00:30Z",
+    "id": "401892807",
+    "name": "Winnipeg Jets at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "1",
+      "winner": false
+     },
+     {
+      "abbr": "WPG",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-11-29T00:30Z",
+    "id": "401892818",
+    "name": "New York Islanders at Philadelphia Flyers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "PHI",
+      "home": true,
+      "score": "1",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG2",
+     "NBC Sports Phil"
+    ]
+   },
+   {
+    "date": "2026-12-02T00:00Z",
+    "id": "401892833",
+    "name": "Florida Panthers at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "3",
+      "winner": false
+     },
+     {
+      "abbr": "FLA",
+      "home": false,
+      "score": "6",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "Scripps Sports",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-04T00:30Z",
+    "id": "401892847",
+    "name": "New York Islanders at Philadelphia Flyers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "PHI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Disney+",
+     "ESPN+",
+     "Hulu"
+    ]
+   },
+   {
+    "date": "2026-12-05T00:00Z",
+    "id": "401892855",
+    "name": "San Jose Sharks at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "SJ",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "NBC Sports BA",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-07T18:00Z",
+    "id": "401892877",
+    "name": "Colorado Avalanche at New York Islanders",
+    "status": "Final/SO",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "1",
+      "winner": false
+     },
+     {
+      "abbr": "COL",
+      "home": false,
+      "score": "2",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "NHL Net"
+    ]
+   },
+   {
+    "date": "2026-12-11T00:00Z",
+    "id": "401892899",
+    "name": "Calgary Flames at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "CGY",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-12T00:00Z",
+    "id": "401892907",
+    "name": "New York Islanders at Carolina Hurricanes",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "CAR",
+      "home": true,
+      "score": "3",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "CARNHL"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-16T02:00Z",
+    "id": "401892940",
+    "name": "New York Islanders at Utah Mammoth",
+    "status": "12/15 - 9:00 PM EST",
+    "teams": [
+     {
+      "abbr": "UTA",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Utah 16",
+     "Mammoth+"
+    ]
+   },
+   {
+    "date": "2026-12-17T02:00Z",
+    "id": "401892943",
+    "name": "New York Islanders at Colorado Avalanche",
+    "status": "12/16 - 9:00 PM EST",
+    "teams": [
+     {
+      "abbr": "COL",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "KTVD-TV (My20)",
+     "KUSA-TV (9NEWS)"
+    ]
+   },
+   {
+    "date": "2026-12-19T03:00Z",
+    "id": "401892960",
+    "name": "New York Islanders at Vegas Golden Knights",
+    "status": "12/18 - 10:00 PM EST",
+    "teams": [
+     {
+      "abbr": "VGK",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Scripps Sports"
+    ]
+   },
+   {
+    "date": "2026-12-21T00:00Z",
+    "id": "401892975",
+    "name": "New York Rangers at New York Islanders",
+    "status": "12/20 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYR",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG",
+     "MSG2"
+    ]
+   }
+  ]
+ },
+ "recent": [
+  {
+   "game": {
+    "date": "2026-12-11T00:00Z",
+    "id": "401892899",
+    "name": "Calgary Flames at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "CGY",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   "headline": "Dustin Wolf makes 38 saves as Flames defeat Islanders 3-2",
+   "recap": "NEW YORK -- — Dustin Wolf made 38 saves and Morgan Frost , Martin Pospisil and Joel Farabee each scored as the Calgary Flames started a six-game road trip with a 3-2 win over the New York Islanders on Thursday. The Flames won their second straight and third in five games since losing 1-0 to the Rangers on Nov. 28. Wolf improved to 7-8-2 and recorded his most saves this season. A seventh-round pick by the Flames in 2019, the 25-year-old netminder lost his shutout bid when Bo Horvat scored shorthanded midway through the third. The inconsistent Islanders – coming off a 2-1 shootout loss to Colorado on Monday – were held to three goals or fewer for the 11th straight game. Frost opened the scoring at 16:56 of the first period, sliding his sixth of the season past Ilya Sorokin . Pospisil made it 2-0 shorthanded at 10:02 of the second. Horvat finally scored for the Islanders at 10:35 of the third, beating Wolf for his 10th goal. Farabee scored at 16:01 to make it 3-1 before Victor Eklund narrowed the deficit at 19:01. The Islanders – who entered the contest with only two goals in their previous 20 chances on the power-play – failed to score on three more attempts. New York is 4-5-2 in their last 11 games. Left wing Quinn Finley made his NHL debut for the Islanders. The 22-year-old forward was drafted in the third round in 2022. He had seven goals and 18 points with AHL Hamilton. Islanders second-year defenseman Matthew Schaefer was held off the score sheet for a ninth straight game, the longest drought of his career. Up next Islanders: visit Carolina on Friday. Flames: visit Philadelphia on Friday. ------ See AP’s full NHL coverage here",
+   "videos": [
+    {
+     "title": "Martin Pospisil notches short-handed goal for Calgary Flames",
+     "url": "https://www.espn.com/video/clip/_/id/50746953/martin-pospisil-notches-short-handed-goal-calgary-flames"
+    },
+    {
+     "title": "Dustin Wolf makes big-time save vs. Islanders",
+     "url": "https://www.espn.com/video/clip/_/id/50747127/dustin-wolf-makes-big-save-vs-islanders"
+    },
+    {
+     "title": "Joel Farabee nets goal for Flames",
+     "url": "https://www.espn.com/video/clip/_/id/50747717/joel-farabee-nets-goal-flames"
+    }
+   ]
+  },
+  {
+   "game": {
+    "date": "2026-12-12T00:00Z",
+    "id": "401892907",
+    "name": "New York Islanders at Carolina Hurricanes",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "CAR",
+      "home": true,
+      "score": "3",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "CARNHL"
+    ]
+   },
+   "headline": "Aho scores 56 seconds into OT to give the Hurricanes a 3-2 win over the Islanders",
+   "recap": "RALEIGH, N.C. -- — Sebastian Aho scored 56 seconds into overtime to give the Carolina Hurricanes a 3-2 victory over the New York Islanders on Friday night. Andrei Svechnikov and Seth Jarvis also scored for the defending champion Hurricanes, who have won eight of nine. Brandon Bussi made 32 saves. Bussi, from Sound Beach, New York, improved to 5-0 in his career against the Islanders. Bo Horvat and Ondrej Palat scored for New York, and Semyon Varlamov stopped 28 shots. The Islanders have lost five of six. Aho finished a pass from Jarvis on a 2-on-1 break in overtime. The Hurricanes, who lead the Eastern Conference with 24 wins, evened their record at 3-3 in overtime this season. New York’s 34 shots in the game were the most the Hurricanes have given up at home this season. It was only the third time this season Carolina had been out-shot in a game. The Islanders carried the play in the second period and took a 2-1 lead with 42.7 seconds left when Palat turned a Mark Jankowski giveaway into a goal. The Hurricanes tied it with Jarvis' short-handed goal 1:28 into the third period. A rare penalty on Carolina defenseman Jaccob Slavin , for holding Mathew Barzal , gave the Islanders the man-advantage but Jarvis was able to finish a 2-on-1 opportunity with Aho. Carolina dominated the first period, and got a power-play goal from Svechnikov just 1:31 into the game, but was unable to create any kind of separation on the scoreboard. New York tied it at 1 on Horvat’s short-handed goal at 8:01. It is the first time in franchise history the Islanders scored and gave up a short-handed goal in back-to-back games. Up next Islanders: At Utah on Tuesday night. Hurricanes: Host Boston on Sunday. ------ See AP’s full NHL coverage here",
+   "videos": [
+    {
+     "title": "Andrei Svechnikov scores power-play goal vs. Islanders",
+     "url": "https://www.espn.com/video/clip/_/id/50755923/andrei-svechnikov-scores-power-play-goal-vs-islanders"
+    },
+    {
+     "title": "Bo Horvat scores short-handed goal vs. Hurricanes",
+     "url": "https://www.espn.com/video/clip/_/id/50755986/bo-horvat-scores-short-handed-goal-vs-hurricanes"
+    },
+    {
+     "title": "Ondrej Palat scores goal vs. Hurricanes",
+     "url": "https://www.espn.com/video/clip/_/id/50756391/ondrej-palat-scores-goal-vs-hurricanes"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-12T03:05:47Z",
+   "type": "Recap",
+   "headline": "Aho scores 56 seconds into OT to give the Hurricanes a 3-2 win over the Islanders",
+   "description": "— Sebastian Aho scored 56 seconds into overtime to give the Carolina Hurricanes a 3-2 victory over the New York Islanders on Friday night.",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/recap?gameId=401892907",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-12T03:03:54Z",
+   "type": "Media",
+   "headline": "New York Islanders vs. Carolina Hurricanes: Game Highlights",
+   "description": "New York Islanders vs. Carolina Hurricanes: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50757000/game-highlights",
+   "story_id": "50757000"
+  },
+  {
+   "published": "2026-12-11T10:58:42Z",
+   "type": "Story",
+   "headline": "NHL Power Rankings: 32 teams, 32 categories in which each leads",
+   "description": "The Hurricanes continue to be No. 1 in our rankings. But we found one stat for all 32 teams in which they rank No. 1.",
+   "byline": "Sach Chandan",
+   "url": "https://www.espn.com/nhl/story/_/id/50742424/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
+   "story_id": "50742424",
+   "story": {
+    "headline": "NHL Power Rankings: 32 teams, 32 categories in which each leads",
+    "byline": "Sach Chandan",
+    "published": "2026-12-11T10:58:42Z",
+    "text": "Another week, another No. 1 spot in the ESPN NHL Power Rankings for the Carolina Hurricanes . But, they're facing some new competition, including within their own division. Speaking of No. 1-ranked teams, there are different stats this season in which different teams are No. 1. Which team wins the most faceoffs? Who has been short-handed and on the power play the most? Who has had the most minutes played by players originally drafted by the team? In addition to the new 1-32 poll, find out the answers to those three questions and 29 more below. How we rank: A panel of ESPN hockey commentators, analysts, reporters and editors sends a 1-32 poll based on the games through Wednesday. Those ballots are combined to come up with the rankings you see below. Note: Previous ranking for each team refers to the previous edition, published Dec. 4 . Points percentages are through the games of Dec. 10. Other stats through games of Dec. 9, and all odds are from DraftKings. 1. Carolina Hurricanes Previous ranking: 1 Points percentage: 81.67% Look, the defending champs lead a number of categories, but many of their high offensive marks are due to spending 45.6% of time in the offensive zone, more than any other team. The Hurricanes have used that offensive zone time to be top-five in power play goals, offensive zone faceoff wins and shots. Sebastian Aho is certainly grateful for this offensive zone presence, as he leads the team with 15 goals. Next seven days: vs. NYI (Dec. 11), vs. BOS (Dec. 13), @ CBJ (Dec. 15), @ UTA (Dec. 17) 2. New Jersey Devils Previous ranking: 3 Points percentage: 75% The Devils are a league-best 19-0 when leading after two periods. New Jersey has not lost a game when leading after two periods since March 20, 2025. Not only is that 631-day streak the longest in the league, it includes goalie starts by Jacob Markstrom , Jake Allen , Nico Daws and now the current starter Connor Hellebuyck . Next seven days: @ BOS (Dec. 12), vs. NYR (Dec. 15), vs. TOR (Dec. 17) 3. Minnesota Wild Previous ranking: 2 Points percentage: 70.59% The Wild have spent 54.3% of their total time on ice in the lead, nearly nine percentage points higher than the second-best team, the Oilers. They are the only team to have spent more than half of their total minutes with a higher number on the scoreboard than their opponents. Next seven days: vs. WPG (Dec. 12), vs. TOR (Dec. 15) 4. Colorado Avalanche Previous ranking: 5 Points percentage: 69.36% The Avalanche lead the Western Conference in all goals, but that's not the focus of this blurb. Instead, it's the fact that 87.8% of Colorado's goals featured two assists handed out, the highest rate in the league. Unsurprisingly, award-winners Nathan MacKinnon and Cale Makar lead the team with 11 primary assists apiece, but it's Devon Toews and Martin Necas who lead the team in secondary assists (eight). Next seven days: vs. WSH (Dec. 12), vs. UTA (Dec. 14), vs. NYI (Dec. 16) 5. Edmonton Oilers Previous ranking: 4 Points percentage: 73.53% Oilers skaters are the odds-on favorites to win four different individual player awards, the most of any team. According to DraftKings, Leon Draisaitl is the -175 favorite to win the Rocket Richard Trophy, Connor McDavid is -1200 for the Art Ross Trophy and -600 for the Hart Trophy, and defenseman Evan Bouchard is -235 to win the Norris Trophy. We'll see how far the playoff run goes, but the regular season could add more hardware to the trophy case for their stars. Next seven days: @ O",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-11T13:42:44Z",
+   "type": "Story",
+   "headline": "NHL Tonight: It's Round 4 of Sharks-Kings, plus three other games on the schedule",
+   "description": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nhl/story/_/id/50742928/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+   "story_id": "50742928",
+   "story": {
+    "headline": "NHL Tonight: It's Round 4 of Sharks-Kings, plus three other games on the schedule",
+    "byline": "ESPN staff",
+    "published": "2026-12-11T13:42:44Z",
+    "text": "An Original Six matchup, two projected playoff teams facing off and another round of the Battle of California highlight the NHL's Friday schedule. Read on for a look at what you need to know for each of the games, including betting info and broadcast details. Odds are provided by DraftKings and subject to change. New York Rangers at Detroit Red Wings 7 p.m. ET (NHL Network) | DET -118, O/U: 5.5 Due in part to some big losses this week, the Rangers have slipped out of a playoff spot and sit two points back of the Islanders for the Metro's No. 3 position heading into Friday. On the other side, the Red Wings are more likely to win the draft lottery than qualify for the playoffs, with 12 points between them and the second wild-card team. New York won the first game of the season series between these teams, 2-0 back on Oct. 2 in Detroit. The scene will be the same for this one, but much has changed since then; the Wings have traded Dylan Larkin and matched an offer sheet for Simon Edvinsson , who made his season debut Wednesday. The Rangers will be without Pavel Dorofeyev and Gabe Perreault , as both wingers are out injured. Calgary Flames at Philadelphia Flyers 7 p.m. ET (ESPN+) | PHI -185, O/U: 5.5 The Flyers are in a similar situation to the Red Wings, where the draft lottery seems more likely than the postseason. One might be tempted to consider the Flames in that boat too, but they are only three points back of third place in the Pacific. Either way, these two met up for an exciting matchup in their prior showdown this season, a 4-3 Flames win in overtime back on Nov. 8. Will this matchup be another tight one? New York Islanders at Carolina Hurricanes 7 p.m. ET (ESPN+) | CAR -395, O/U: 6.5 The Hurricanes have generally been rolling over the competition, and that was true of their first game against the Isles this season, a 5-3 win on Long Island on Nov. 5. The Islanders have made their hay otherwise by playing a defensively sound system in front of elite goaltending from Ilya Sorokin (and steady netminding from Semyon Varlamov on occasion). Carolina enters Friday's schedule first in the Metro with 49 points through 30 games, while the Isles are third with 34 through 30. Although the top-end stars for each team are relatively healthy, keep an eye on the status of Canes winger Nikolaj Ehlers , who is listed as day-to-day. Los Angeles Kings at San Jose Sharks 10 p.m. ET (ESPN+) | LA -125, O/U: 6.5 If it feels like you just witnessed this matchup, you are onto something; the Kings won 6-3 over the Sharks in L.A. on Tuesday. This will, in fact, be the final of four matchups between these Battle of California competitors in 2026-27. The Kings have earned points in all three matchups, with two victories and an overtime loss in San Jose on Oct. 3. The over/under listed by DraftKings is 6.5 goals, but each game in the season series has had nine combined scores. These teams are not the NHL's best when it comes to goal suppression! At stake -- as with any Pacific Division matchups not involving Edmonton, Vegas or Vancouver -- is the No. 3 playoff seed. San Jose is a tiebreaker behind Seattle for that spot, while the Kings are three points back. How will the standings look Saturday morning? Reminder: Fans can catch all the action in the NHL streaming hub and on the ESPN App . Jump ahead: Top NHL stories Last night's scores NHL stats leaders Today in hockey history Top stories around the NHL Here's what you need to know: How are Greg Wyshynski's pre",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-11T09:11:36Z",
+   "type": "Preview",
+   "headline": "Islanders enter matchup with the Hurricanes on losing streak",
+   "description": "New York Islanders (14-11-6, in the Metropolitan Division) vs. Carolina Hurricanes (23-4-3, in the Metropolitan Division)",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/preview?gameId=401892907",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-11T03:03:47Z",
+   "type": "Media",
+   "headline": "Calgary Flames vs. New York Islanders: Game Highlights",
+   "description": "Calgary Flames vs. New York Islanders: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50747944/game-highlights",
+   "story_id": "50747944"
+  },
+  {
+   "published": "2026-12-11T02:55:33Z",
+   "type": "Recap",
+   "headline": "Dustin Wolf makes 38 saves as Flames defeat Islanders 3-2",
+   "description": "— Dustin Wolf made 38 saves and Morgan Frost, Martin Pospisil and Joel Farabee each scored as the Calgary Flames started a six-game road trip with a 3-2 win over the New York Islanders on Thursday.",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/recap?gameId=401892899",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-10T15:34:43Z",
+   "type": "Story",
+   "headline": "Wysh List: Preseason bold predictions heat check for all 32 NHL teams",
+   "description": "Some of these are spot on. Others ... not so much. Here's how each is progressing.",
+   "byline": "Greg Wyshynski",
+   "url": "https://www.espn.com/nhl/story/_/id/50734273/nhl-2026-27-predictions-picks-playoffs-stats-awards-playoffs-stanley-cup-wysh-list",
+   "story_id": "50734273",
+   "story": {
+    "headline": "Wysh List: Preseason bold predictions heat check for all 32 NHL teams",
+    "byline": "Greg Wyshynski",
+    "published": "2026-12-10T15:34:43Z",
+    "text": "Before every NHL season, I make 32 bold predictions for every team, ranging from playoff qualification to statistical achievement to who will lose their jobs. Last season, I went 14-18 in these predictions and was quite close to breaking even. Emboldened by those bold predictions, I decided to get even bolder in this season's collection of prognostications , which, based on the early returns, might not have been my smartest decision. Here's a heat check on my bold predictions for the 2026-27 season. If you like to see ol' Greg Wyshynski get smacked in the face for being wildly incorrect, well, consider this an early Christmas present. Atlantic Division Boston Bruins Pavel Zacha regresses The Bruins center shot the lights out last season with a 22.9% shooting percentage, higher than that of 39-goal scoring teammate Morgan Geekie (21.5%). That earned Zacha 30 goals and 65 points overall. Through 27 games, Zacha's shooting percentage is back to normal (14.9%), if even a little lower than his career average (16.5%). He is projected for a slight regression in goals and points. Bummer for him, good for my prediction. Bold prediction confidence rating: 7 Buffalo Sabres Jarmo swings a deadline blockbuster Jarmo Kekalainen earned his reputation as a bold general manager while running the Blue Jackets, having swung deals for Matt Duchene , Marian Gaborik, Scott Hartnell, Seth Jones , Artemi Panarin , Brandon Saad and others. The Sabres could use one of those impact deals, specifically for a veteran forward. They haven't come close to the heights they scaled last season, going from a .665 winning percentage to .517 through 30 games this season. As long as they're in the postseason hunt, there's a chance Kekalainen goes big again. Frankly, it's one of the reasons you hire him. Bold prediction confidence rating: 6 Detroit Red Wings Dylan Larkin stays in Detroit Despite his trade request, Larkin did end up staying in Detroit ... for 10 games, before leaving the team ahead of his trade to the Canadiens. My bad for thinking Larkin wouldn't expand his list wide enough and that the Red Wings would just keep him around to make them a better team than they are without him. The feelings were just too ill. Bold prediction confidence rating: ZERO Florida Panthers Win the Stanley Cup The Panthers are 5-2-0 since getting Aleksander Barkov back from injury, looking every bit like the dominant team that rolled to the Stanley Cup championship in back-to-back seasons. The new additions are working out just fine. Brady Tkachuk is on pace for his first 40-goal season. Goalie Jacob Markstrom is on the positive side of goals saved above expected while winning some statement games, like when he backstopped the Panthers to a win over Sergei Bobrovsky and the Maple Leafs. At the peak of their powers, I still think the Panthers are the best team in the NHL, or at least the team best equipped to beat the best team in the NHL (Carolina). The competition in the East is going to be more ferocious than anticipated, what with the machinelike efficiency of the Senators and the Devils' dominant play. I still like the Cats' chances to hoist the chalice again. Bold prediction confidence rating: 7 Montreal Canadiens Lane Hutson , Norris finalist It's entirely possible Hutson will be a Norris finalist. Just maybe not the one that plays for the Canadiens. Did Capitals rookie Cole Hutson market correct Lane Hutson? It's a little early to declare that, considering Hutson The Younger was ",
+    "embedded_posts": [
+     "https://x.com/Cmdr_Hadfield/status/2128156012783751375"
+    ]
+   }
+  },
+  {
+   "published": "2026-12-11T11:11:29Z",
+   "type": "Story",
+   "headline": "NHL trade tiers: Could we see another superstar on the move?",
+   "description": "Here's a look at the shocking superstar possibilities, pending free agents and bargain beauties.",
+   "byline": "Greg Wyshynski",
+   "url": "https://www.espn.com/nhl/story/_/id/50716840/nhl-2026-27-trades-rankings-tiers-top-players-free-agents-contracts",
+   "story_id": "50716840",
+   "story": {
+    "headline": "NHL trade tiers: Could we see another superstar on the move?",
+    "byline": "Greg Wyshynski",
+    "published": "2026-12-11T11:11:29Z",
+    "text": "In the past, our first NHL trade tiers of the season carried the subtitle \"way too early.\" But that's obviously not applicable this season. The league has already seen two blockbuster trades involving disgruntled stars. The Winnipeg Jets sent goalie Connor Hellebuyck to the New Jersey Devils , and the Detroit Red Wings traded center Dylan Larkin to the Montreal Canadiens . But the disgruntlement continues for a handful of other big-name players, who also could be on the move this season. The NHL trade deadline is March 1. Here's a look at some of the players who could be moved before that date, from the shocking possibilities to the pending free agents to young rising stars who could be the difference in winning the Stanley Cup. This list was compiled through conversations with league executives and other sources, as well as media reports. ESPN insiders added their input in its creation. Salary figures are from Puck Pedia. Let's start with the players that, if traded, could potentially shift the power balance in the NHL. Shocking possibilities tier Quinn Hughes , D, Minnesota Wild Evgeni Malkin , RW, Pittsburgh Penguins Matvei Michkov , LW, Philadelphia Flyers William Nylander , RW, Toronto Maple Leafs Zach Werenski , D, Columbus Blue Jackets Wild GM Bill Guerin said he's \"confident\" that Hughes will sign an extension with Minnesota. He said that in late August. It's now early December. Guerin said to The Athletic last week: \"He's definitely considering it, so that's good enough for me right now.\" The facts: Hughes is an unrestricted free agent next summer. As of Tuesday morning, the Wild are No. 1 in the NHL standings and a true contender to win the Stanley Cup provided they have Hughes on their blue line. Hence, it's hard to imagine a trade even if he doesn't intend to extend. Plus, the team everyone assumes is next up for Hughes -- the New Jersey Devils , home to his two brothers -- probably isn't going to ante up much for him in a trade with the ability to sign him straightaway in the offseason. From a former Norris Trophy winner to the most recent one: Werenski. The 29-year-old has tried to turn down the temperature on leaving Columbus after last offseason's drama, which included a vetoed trade to Dallas. But he said his commitment to the organization, where he is signed through 2028, is tied to the team's status as a contender . The Blue Jackets are nearly 10 points out of the playoffs. Crucially, his no-movement clause becomes a 10-team trade list next summer. Would he revisit a deal ahead of the deadline before losing a chunk of his leverage? Did Nylander's one goal in 15 games lead to trade rumors or were trade rumors the reason Nylander scored one goal in 15 games? This is what passes for a \"chicken or the egg?\" debate in Toronto. Whatever the case, the Leafs' star winger -- signed through 2030-31 -- had his name spinning in the rumor mill, probably from teams hoping to shake loose the three-time 40-goal scorer during a slump for a retooling team. He has a full no-movement clause. He also has a vow from GM John Chayka that he's not going anywhere. \"John called me or we talked the other day, and he said we're not trading you, and I don't want to be traded, so that's where my mind's at,\" Nylander said last Friday, via NHL.com. All of this naturally leads to headlines like this one from the Toronto Star: \"Why the Maple Leafs' private no-trade promise to slumping William Nylander seems doomed.\" Fun times. Speaking of general manag",
+    "embedded_posts": []
+   }
+  }
+ ],
+ "standings_east": [
+  {
+   "team": "CAR",
+   "div": "M",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 31,
+   "w": 24,
+   "l": 4,
+   "otl": 3,
+   "pts": 51,
+   "pct": 0.823,
+   "rw": 21,
+   "gf": 126,
+   "ga": 66,
+   "l10": "8-1-1",
+   "streak": "W3"
+  },
+  {
+   "team": "NJD",
+   "div": "M",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 32,
+   "w": 24,
+   "l": 8,
+   "otl": 0,
+   "pts": 48,
+   "pct": 0.75,
+   "rw": 18,
+   "gf": 134,
+   "ga": 91,
+   "l10": "9-1-0",
+   "streak": "W9"
+  },
+  {
+   "team": "OTT",
+   "div": "A",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 34,
+   "w": 22,
+   "l": 9,
+   "otl": 3,
+   "pts": 47,
+   "pct": 0.691,
+   "rw": 19,
+   "gf": 113,
+   "ga": 92,
+   "l10": "7-3-0",
+   "streak": "W4"
+  },
+  {
+   "team": "FLA",
+   "div": "A",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 32,
+   "w": 19,
+   "l": 10,
+   "otl": 3,
+   "pts": 41,
+   "pct": 0.641,
+   "rw": 17,
+   "gf": 104,
+   "ga": 89,
+   "l10": "7-3-0",
+   "streak": "W2"
+  },
+  {
+   "team": "TBL",
+   "div": "A",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 30,
+   "w": 17,
+   "l": 10,
+   "otl": 3,
+   "pts": 37,
+   "pct": 0.617,
+   "rw": 15,
+   "gf": 94,
+   "ga": 91,
+   "l10": "4-5-1",
+   "streak": "L1"
+  },
+  {
+   "team": "BOS",
+   "div": "A",
+   "div_seq": 4,
+   "wc_seq": 1,
+   "gp": 30,
+   "w": 18,
+   "l": 11,
+   "otl": 1,
+   "pts": 37,
+   "pct": 0.617,
+   "rw": 14,
+   "gf": 107,
+   "ga": 88,
+   "l10": "5-5-0",
+   "streak": "W1"
+  },
+  {
+   "team": "MTL",
+   "div": "A",
+   "div_seq": 5,
+   "wc_seq": 2,
+   "gp": 33,
+   "w": 15,
+   "l": 12,
+   "otl": 6,
+   "pts": 36,
+   "pct": 0.545,
+   "rw": 10,
+   "gf": 92,
+   "ga": 101,
+   "l10": "1-7-2",
+   "streak": "OT1"
+  },
+  {
+   "team": "NYI",
+   "div": "M",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 32,
+   "w": 14,
+   "l": 11,
+   "otl": 7,
+   "pts": 35,
+   "pct": 0.547,
+   "rw": 11,
+   "gf": 92,
+   "ga": 92,
+   "l10": "3-5-2",
+   "streak": "OT1"
+  },
+  {
+   "team": "NYR",
+   "div": "M",
+   "div_seq": 4,
+   "wc_seq": 3,
+   "gp": 32,
+   "w": 16,
+   "l": 14,
+   "otl": 2,
+   "pts": 34,
+   "pct": 0.531,
+   "rw": 15,
+   "gf": 92,
+   "ga": 101,
+   "l10": "3-6-1",
+   "streak": "W1"
+  },
+  {
+   "team": "WSH",
+   "div": "M",
+   "div_seq": 5,
+   "wc_seq": 4,
+   "gp": 29,
+   "w": 16,
+   "l": 13,
+   "otl": 0,
+   "pts": 32,
+   "pct": 0.552,
+   "rw": 14,
+   "gf": 110,
+   "ga": 102,
+   "l10": "6-4-0",
+   "streak": "W3"
+  },
+  {
+   "team": "BUF",
+   "div": "A",
+   "div_seq": 6,
+   "wc_seq": 5,
+   "gp": 31,
+   "w": 13,
+   "l": 13,
+   "otl": 5,
+   "pts": 31,
+   "pct": 0.5,
+   "rw": 11,
+   "gf": 97,
+   "ga": 105,
+   "l10": "5-4-1",
+   "streak": "L2"
+  },
+  {
+   "team": "CBJ",
+   "div": "M",
+   "div_seq": 6,
+   "wc_seq": 6,
+   "gp": 29,
+   "w": 14,
+   "l": 14,
+   "otl": 1,
+   "pts": 29,
+   "pct": 0.5,
+   "rw": 8,
+   "gf": 78,
+   "ga": 88,
+   "l10": "7-2-1",
+   "streak": "W5"
+  },
+  {
+   "team": "PHI",
+   "div": "M",
+   "div_seq": 7,
+   "wc_seq": 7,
+   "gp": 34,
+   "w": 11,
+   "l": 17,
+   "otl": 6,
+   "pts": 28,
+   "pct": 0.412,
+   "rw": 10,
+   "gf": 88,
+   "ga": 111,
+   "l10": "4-6-0",
+   "streak": "W1"
+  },
+  {
+   "team": "TOR",
+   "div": "A",
+   "div_seq": 7,
+   "wc_seq": 8,
+   "gp": 32,
+   "w": 11,
+   "l": 16,
+   "otl": 5,
+   "pts": 27,
+   "pct": 0.422,
+   "rw": 10,
+   "gf": 94,
+   "ga": 107,
+   "l10": "3-4-3",
+   "streak": "L1"
+  },
+  {
+   "team": "PIT",
+   "div": "M",
+   "div_seq": 8,
+   "wc_seq": 9,
+   "gp": 32,
+   "w": 12,
+   "l": 18,
+   "otl": 2,
+   "pts": 26,
+   "pct": 0.406,
+   "rw": 6,
+   "gf": 97,
+   "ga": 113,
+   "l10": "5-5-0",
+   "streak": "L1"
+  },
+  {
+   "team": "DET",
+   "div": "A",
+   "div_seq": 8,
+   "wc_seq": 10,
+   "gp": 31,
+   "w": 10,
+   "l": 17,
+   "otl": 4,
+   "pts": 24,
+   "pct": 0.387,
+   "rw": 8,
+   "gf": 78,
+   "ga": 100,
+   "l10": "2-7-1",
+   "streak": "OT1"
+  }
+ ],
+ "skaters": [
+  {
+   "name": "Bo Horvat",
+   "gp": 32,
+   "g": 11,
+   "a": 16,
+   "p": 27,
+   "pm": -5,
+   "ppg": 5,
+   "toi_min": 20.8
+  },
+  {
+   "name": "Matthew Schaefer",
+   "gp": 32,
+   "g": 9,
+   "a": 17,
+   "p": 26,
+   "pm": -7,
+   "ppg": 1,
+   "toi_min": 27.0
+  },
+  {
+   "name": "Simon Holmstrom",
+   "gp": 32,
+   "g": 11,
+   "a": 11,
+   "p": 22,
+   "pm": 7,
+   "ppg": 1,
+   "toi_min": 18.2
+  },
+  {
+   "name": "Brayden Schenn",
+   "gp": 32,
+   "g": 7,
+   "a": 13,
+   "p": 20,
+   "pm": -6,
+   "ppg": 1,
+   "toi_min": 16.4
+  },
+  {
+   "name": "Matias Maccelli",
+   "gp": 23,
+   "g": 3,
+   "a": 11,
+   "p": 14,
+   "pm": 2,
+   "ppg": 0,
+   "toi_min": 15.1
+  },
+  {
+   "name": "Victor Eklund",
+   "gp": 32,
+   "g": 9,
+   "a": 5,
+   "p": 14,
+   "pm": -1,
+   "ppg": 2,
+   "toi_min": 14.9
+  },
+  {
+   "name": "Emil Heineman",
+   "gp": 32,
+   "g": 4,
+   "a": 9,
+   "p": 13,
+   "pm": 11,
+   "ppg": 0,
+   "toi_min": 15.3
+  },
+  {
+   "name": "Jean-Gabriel Pageau",
+   "gp": 29,
+   "g": 2,
+   "a": 9,
+   "p": 11,
+   "pm": 0,
+   "ppg": 0,
+   "toi_min": 15.7
+  },
+  {
+   "name": "Anthony Duclair",
+   "gp": 26,
+   "g": 7,
+   "a": 4,
+   "p": 11,
+   "pm": -9,
+   "ppg": 1,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Tony DeAngelo",
+   "gp": 32,
+   "g": 3,
+   "a": 7,
+   "p": 10,
+   "pm": -6,
+   "ppg": 0,
+   "toi_min": 18.5
+  },
+  {
+   "name": "Kyle Palmieri",
+   "gp": 23,
+   "g": 4,
+   "a": 5,
+   "p": 9,
+   "pm": 2,
+   "ppg": 0,
+   "toi_min": 16.1
+  },
+  {
+   "name": "Mathew Barzal",
+   "gp": 14,
+   "g": 3,
+   "a": 6,
+   "p": 9,
+   "pm": 2,
+   "ppg": 1,
+   "toi_min": 17.8
+  },
+  {
+   "name": "Logan Stanley",
+   "gp": 29,
+   "g": 1,
+   "a": 8,
+   "p": 9,
+   "pm": 6,
+   "ppg": 0,
+   "toi_min": 20.7
+  },
+  {
+   "name": "Ondrej Palat",
+   "gp": 32,
+   "g": 5,
+   "a": 3,
+   "p": 8,
+   "pm": -3,
+   "ppg": 0,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Casey Cizikas",
+   "gp": 32,
+   "g": 2,
+   "a": 4,
+   "p": 6,
+   "pm": 5,
+   "ppg": 0,
+   "toi_min": 12.1
+  },
+  {
+   "name": "Ben Hutton",
+   "gp": 17,
+   "g": 2,
+   "a": 4,
+   "p": 6,
+   "pm": 9,
+   "ppg": 0,
+   "toi_min": 15.7
+  }
+ ],
+ "goalies": [
+  {
+   "name": "Semyon Varlamov",
+   "gp": 11,
+   "rec": "2-4-4",
+   "sv": 0.895,
+   "gaa": 2.87
+  },
+  {
+   "name": "Ilya Sorokin",
+   "gp": 22,
+   "rec": "12-7-3",
+   "sv": 0.917,
+   "gaa": 2.43
+  }
+ ]
+}

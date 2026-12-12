@@ -1,0 +1,91 @@
+{
+ "news": [
+  {
+   "published": "2026-12-11T22:07:24Z",
+   "type": "HeadlineNews",
+   "headline": "Jackson Koivun-Kiara Romero team share Grant Thornton lead",
+   "description": "Childhood friends Jackson Koivun and Kiara Romero share the lead in the Grant Thornton Invitational, an event that pairs PGA and LPGA pros in two-person teams.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50754917/jackson-koivun-kiara-romero-team-share-grant-thornton-lead",
+   "story_id": "50754917"
+  },
+  {
+   "published": "2026-12-10T21:08:20Z",
+   "type": "Story",
+   "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+   "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+   "story_id": "39908218"
+  }
+ ],
+ "events": [
+  {
+   "name": "PGA Tour Q-School presented by Korn Ferry",
+   "date": "2026-12-10T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Davis Riley",
+     "score": "-8"
+    },
+    {
+     "pos": null,
+     "name": "Travis Trace",
+     "score": "-8"
+    },
+    {
+     "pos": null,
+     "name": "Rico Hoey",
+     "score": "-7"
+    },
+    {
+     "pos": null,
+     "name": "John Marshall Butler",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Thomas Ponder",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Bryan Lee",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Luke Potter",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Adrien Dumont de Chassart",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "John Pak",
+     "score": "-6"
+    },
+    {
+     "pos": null,
+     "name": "Bronson Burgoon",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Matthew Watkins",
+     "score": "-5"
+    },
+    {
+     "pos": null,
+     "name": "Justin Biwer",
+     "score": "-5"
+    }
+   ]
+  }
+ ]
+}
