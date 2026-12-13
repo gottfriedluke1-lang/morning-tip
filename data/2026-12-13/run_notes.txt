@@ -1,0 +1,1 @@
+NET wasn't confirmed in today's sources, so mid-major context uses Torvik only. Tottenham team news was inconsistent across previews and is left out.
