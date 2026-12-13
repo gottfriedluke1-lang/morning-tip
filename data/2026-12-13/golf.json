@@ -1,0 +1,82 @@
+{
+ "news": [
+  {
+   "published": "2026-12-11T22:07:24Z",
+   "type": "HeadlineNews",
+   "headline": "Jackson Koivun-Kiara Romero team share Grant Thornton lead",
+   "description": "Childhood friends Jackson Koivun and Kiara Romero share the lead in the Grant Thornton Invitational, an event that pairs PGA and LPGA pros in two-person teams.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50754917/jackson-koivun-kiara-romero-team-share-grant-thornton-lead",
+   "story_id": "50754917"
+  }
+ ],
+ "events": [
+  {
+   "name": "PGA Tour Q-School presented by Korn Ferry",
+   "date": "2026-12-10T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Rico Hoey",
+     "score": "-13"
+    },
+    {
+     "pos": null,
+     "name": "Cole Hammer",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "Greyson Sigg",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Adam Svensson",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "John Pak",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Adrien Dumont de Chassart",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Travis Trace",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Thomas Ponder",
+     "score": "-8"
+    },
+    {
+     "pos": null,
+     "name": "Vince Whaley",
+     "score": "-7"
+    },
+    {
+     "pos": null,
+     "name": "Brandon Hoelzer",
+     "score": "-7"
+    },
+    {
+     "pos": null,
+     "name": "Noah Goodwin",
+     "score": "-7"
+    },
+    {
+     "pos": null,
+     "name": "Luke Potter",
+     "score": "-7"
+    }
+   ]
+  }
+ ]
+}
