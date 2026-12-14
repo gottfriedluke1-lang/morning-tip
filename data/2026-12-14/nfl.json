@@ -1,0 +1,1167 @@
+{
+ "schedule": {
+  "record": "10-3",
+  "last": [
+   {
+    "date": "2026-09-13T20:25Z",
+    "id": "401872927",
+    "name": "Green Bay Packers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "39",
+      "winner": true
+     },
+     {
+      "abbr": "GB",
+      "home": false,
+      "score": "22",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-09-20T17:00Z",
+    "id": "401872937",
+    "name": "Minnesota Vikings at Chicago Bears",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "CHI",
+      "home": true,
+      "score": "3",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "9",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-09-27T20:05Z",
+    "id": "401872959",
+    "name": "Minnesota Vikings at Tampa Bay Buccaneers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "TB",
+      "home": true,
+      "score": "16",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-04T20:05Z",
+    "id": "401872974",
+    "name": "Miami Dolphins at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "15",
+      "winner": true
+     },
+     {
+      "abbr": "MIA",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-11T17:00Z",
+    "id": "401872987",
+    "name": "Minnesota Vikings at New Orleans Saints",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NO",
+      "home": true,
+      "score": "13",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-25T17:00Z",
+    "id": "401873014",
+    "name": "Indianapolis Colts at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "16",
+      "winner": true
+     },
+     {
+      "abbr": "IND",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-11-01T18:00Z",
+    "id": "401873030",
+    "name": "Minnesota Vikings at Detroit Lions",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "DET",
+      "home": true,
+      "score": "19",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "15",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-10T01:15Z",
+    "id": "401873051",
+    "name": "Buffalo Bills at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "6",
+      "winner": false
+     },
+     {
+      "abbr": "BUF",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   {
+    "date": "2026-11-15T18:00Z",
+    "id": "401873060",
+    "name": "Minnesota Vikings at Green Bay Packers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "GB",
+      "home": true,
+      "score": "10",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "30",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-23T01:20Z",
+    "id": "401873077",
+    "name": "Minnesota Vikings at San Francisco 49ers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "SF",
+      "home": true,
+      "score": "35",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-11-29T18:00Z",
+    "id": "401873084",
+    "name": "Atlanta Falcons at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "28",
+      "winner": true
+     },
+     {
+      "abbr": "ATL",
+      "home": false,
+      "score": "14",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-12-06T21:25Z",
+    "id": "401873106",
+    "name": "Carolina Panthers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "30",
+      "winner": true
+     },
+     {
+      "abbr": "CAR",
+      "home": false,
+      "score": "17",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-12-11T01:15Z",
+    "id": "401873109",
+    "name": "Minnesota Vikings at New England Patriots",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NE",
+      "home": true,
+      "score": "9",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Prime Video"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-21T01:20Z",
+    "id": "401873138",
+    "name": "Detroit Lions at Minnesota Vikings",
+    "status": "12/20 - 8:20 PM EST",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "DET",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-12-27T05:00Z",
+    "id": "401873147",
+    "name": "Washington Commanders at Minnesota Vikings",
+    "status": "TBD",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": []
+   },
+   {
+    "date": "2027-01-03T18:00Z",
+    "id": "401873163",
+    "name": "Minnesota Vikings at New York Jets",
+    "status": "1/3 - 1:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYJ",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   }
+  ]
+ },
+ "recent": [],
+ "standings": [
+  {
+   "name": "National Football Conference",
+   "rows": [
+    {
+     "team": "San Francisco 49ers",
+     "abbr": "SF",
+     "clincher": "z",
+     "differential": "+138",
+     "gamesBehind": "-",
+     "losses": "1",
+     "playoffSeed": "1",
+     "pointDifferential": "+138",
+     "pointsAgainst": "258",
+     "pointsFor": "396",
+     "streak": "W6",
+     "ties": "0",
+     "winPercent": ".923",
+     "wins": "12",
+     "clinchDivisionDate": "2026-12-13",
+     "clinchPlayoffDate": "2026-12-13",
+     "divisionLosses": "0",
+     "divisionRecord": "5-0",
+     "divisionTies": "0.000",
+     "divisionWins": "5.000",
+     "lockedDivRank": "1",
+     "overall": "12-1",
+     "Home": "8-0",
+     "Road": "4-1",
+     "vs. Div.": "5-0",
+     "vs. Conf.": "9-1"
+    },
+    {
+     "team": "Arizona Cardinals",
+     "abbr": "ARI",
+     "clincher": "e",
+     "differential": "-141",
+     "gamesBehind": "8",
+     "losses": "9",
+     "playoffSeed": "13",
+     "pointDifferential": "-141",
+     "pointsAgainst": "388",
+     "pointsFor": "247",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".308",
+     "wins": "4",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-07",
+     "lockedDivRank": "0",
+     "overall": "4-9",
+     "Home": "1-5",
+     "Road": "3-4",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "3-7"
+    },
+    {
+     "team": "Atlanta Falcons",
+     "abbr": "ATL",
+     "clincher": "e",
+     "differential": "-93",
+     "gamesBehind": "9",
+     "losses": "10",
+     "playoffSeed": "15",
+     "pointDifferential": "-93",
+     "pointsAgainst": "333",
+     "pointsFor": "240",
+     "streak": "L6",
+     "ties": "0",
+     "winPercent": ".231",
+     "wins": "3",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-13",
+     "lockedDivRank": "0",
+     "overall": "3-10",
+     "Home": "1-6",
+     "Road": "2-4",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "3-5"
+    },
+    {
+     "team": "New Orleans Saints",
+     "abbr": "NO",
+     "clincher": "e",
+     "differential": "-82",
+     "gamesBehind": "9",
+     "losses": "10",
+     "playoffSeed": "16",
+     "pointDifferential": "-82",
+     "pointsAgainst": "361",
+     "pointsFor": "279",
+     "streak": "L5",
+     "ties": "0",
+     "winPercent": ".231",
+     "wins": "3",
+     "divisionLosses": "3",
+     "divisionRecord": "0-3",
+     "divisionTies": "0.000",
+     "divisionWins": "0.000",
+     "eliminatedDate": "2026-12-13",
+     "lockedDivRank": "0",
+     "overall": "3-10",
+     "Home": "1-6",
+     "Road": "2-4",
+     "vs. Div.": "0-3",
+     "vs. Conf.": "1-7"
+    },
+    {
+     "team": "Chicago Bears",
+     "abbr": "CHI",
+     "differential": "+93",
+     "gamesBehind": "1",
+     "losses": "2",
+     "playoffSeed": "2",
+     "pointDifferential": "+93",
+     "pointsAgainst": "264",
+     "pointsFor": "357",
+     "streak": "W8",
+     "ties": "0",
+     "winPercent": ".846",
+     "wins": "11",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "11-2",
+     "Home": "6-1",
+     "Road": "5-1",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "7-2"
+    },
+    {
+     "team": "Detroit Lions",
+     "abbr": "DET",
+     "differential": "+79",
+     "gamesBehind": "2",
+     "losses": "3",
+     "playoffSeed": "5",
+     "pointDifferential": "+79",
+     "pointsAgainst": "295",
+     "pointsFor": "374",
+     "streak": "W2",
+     "ties": "0",
+     "winPercent": ".769",
+     "wins": "10",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "10-3",
+     "Home": "7-1",
+     "Road": "3-2",
+     "vs. Div.": "2-1",
+     "vs. Conf.": "6-2"
+    },
+    {
+     "team": "Minnesota Vikings",
+     "abbr": "MIN",
+     "differential": "+53",
+     "gamesBehind": "2",
+     "losses": "3",
+     "playoffSeed": "6",
+     "pointDifferential": "+53",
+     "pointsAgainst": "201",
+     "pointsFor": "254",
+     "streak": "W3",
+     "ties": "0",
+     "winPercent": ".769",
+     "wins": "10",
+     "divisionLosses": "1",
+     "divisionRecord": "3-1",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "10-3",
+     "Home": "5-1",
+     "Road": "5-2",
+     "vs. Div.": "3-1",
+     "vs. Conf.": "7-2"
+    },
+    {
+     "team": "Seattle Seahawks",
+     "abbr": "SEA",
+     "differential": "+99",
+     "gamesBehind": "4",
+     "losses": "5",
+     "playoffSeed": "7",
+     "pointDifferential": "+99",
+     "pointsAgainst": "215",
+     "pointsFor": "314",
+     "streak": "W2",
+     "ties": "0",
+     "winPercent": ".615",
+     "wins": "8",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "8-5",
+     "Home": "6-2",
+     "Road": "2-3",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "4-4"
+    },
+    {
+     "team": "New York Giants",
+     "abbr": "NYG",
+     "differential": "-22",
+     "gamesBehind": "4.5",
+     "losses": "5",
+     "playoffSeed": "3",
+     "pointDifferential": "-22",
+     "pointsAgainst": "315",
+     "pointsFor": "293",
+     "streak": "L2",
+     "ties": "1",
+     "winPercent": ".577",
+     "wins": "7",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "7-5-1",
+     "Home": "4-3",
+     "Road": "3-2-1",
+     "vs. Div.": "2-1-1",
+     "vs. Conf.": "3-5-1"
+    },
+    {
+     "team": "Carolina Panthers",
+     "abbr": "CAR",
+     "differential": "+7",
+     "gamesBehind": "5",
+     "losses": "6",
+     "playoffSeed": "4",
+     "pointDifferential": "+7",
+     "pointsAgainst": "354",
+     "pointsFor": "361",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".538",
+     "wins": "7",
+     "divisionLosses": "1",
+     "divisionRecord": "4-1",
+     "divisionTies": "0.000",
+     "divisionWins": "4.000",
+     "lockedDivRank": "0",
+     "overall": "7-6",
+     "Home": "3-3",
+     "Road": "4-3",
+     "vs. Div.": "4-1",
+     "vs. Conf.": "6-4"
+    },
+    {
+     "team": "Los Angeles Rams",
+     "abbr": "LAR",
+     "differential": "+52",
+     "gamesBehind": "5",
+     "losses": "6",
+     "playoffSeed": "8",
+     "pointDifferential": "+52",
+     "pointsAgainst": "244",
+     "pointsFor": "296",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".538",
+     "wins": "7",
+     "divisionLosses": "3",
+     "divisionRecord": "1-3",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "7-6",
+     "Home": "3-4",
+     "Road": "4-2",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "5-3"
+    },
+    {
+     "team": "Green Bay Packers",
+     "abbr": "GB",
+     "differential": "+2",
+     "gamesBehind": "5",
+     "losses": "6",
+     "playoffSeed": "9",
+     "pointDifferential": "+2",
+     "pointsAgainst": "307",
+     "pointsFor": "309",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".538",
+     "wins": "7",
+     "divisionLosses": "3",
+     "divisionRecord": "1-3",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "7-6",
+     "Home": "3-3",
+     "Road": "4-3",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "5-5"
+    },
+    {
+     "team": "Washington Commanders",
+     "abbr": "WSH",
+     "differential": "-19",
+     "gamesBehind": "5.5",
+     "losses": "6",
+     "playoffSeed": "10",
+     "pointDifferential": "-19",
+     "pointsAgainst": "306",
+     "pointsFor": "287",
+     "streak": "W1",
+     "ties": "1",
+     "winPercent": ".500",
+     "wins": "6",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "6-6-1",
+     "Home": "4-2-1",
+     "Road": "2-4",
+     "vs. Div.": "2-2-1",
+     "vs. Conf.": "4-4-1"
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "abbr": "TB",
+     "differential": "+5",
+     "gamesBehind": "7",
+     "losses": "8",
+     "playoffSeed": "11",
+     "pointDifferential": "+5",
+     "pointsAgainst": "291",
+     "pointsFor": "296",
+     "streak": "W2",
+     "ties": "0",
+     "winPercent": ".385",
+     "wins": "5",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "5-8",
+     "Home": "2-5",
+     "Road": "3-3",
+     "vs. Div.": "2-1",
+     "vs. Conf.": "3-5"
+    },
+    {
+     "team": "Dallas Cowboys",
+     "abbr": "DAL",
+     "differential": "-2",
+     "gamesBehind": "7",
+     "losses": "8",
+     "playoffSeed": "12",
+     "pointDifferential": "-2",
+     "pointsAgainst": "387",
+     "pointsFor": "385",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".385",
+     "wins": "5",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "5-8",
+     "Home": "2-5",
+     "Road": "3-3",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "2-7"
+    },
+    {
+     "team": "Philadelphia Eagles",
+     "abbr": "PHI",
+     "differential": "-97",
+     "gamesBehind": "8",
+     "losses": "9",
+     "playoffSeed": "14",
+     "pointDifferential": "-97",
+     "pointsAgainst": "341",
+     "pointsFor": "244",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".308",
+     "wins": "4",
+     "divisionLosses": "3",
+     "divisionRecord": "2-3",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "4-9",
+     "Home": "2-5",
+     "Road": "2-4",
+     "vs. Div.": "2-3",
+     "vs. Conf.": "2-7"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-14T06:04:16Z",
+   "type": "Story",
+   "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+   "description": "Here are Week 14's leading fantasy scorers through \"Sunday Night Football.\"",
+   "byline": "ESPN Fantasy",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+   "story_id": "40699880",
+   "story": {
+    "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+    "byline": "ESPN Fantasy",
+    "published": "2026-12-14T06:04:16Z",
+    "text": "Three of the top-10 scorers from Sunday's games came from one game -- the Carolina Panthers ' 52-35 win over the New Orleans Saints . That's what happens in an 87-point game. Panthers running back Chuba Hubbard led the way and paced all players through the morning games. Nobody else was closer than eight points. That changed in the next round of games, as Seattle's Jaxon Smith-Njigba scored three times and overtook Hubbard for the weekly leader in points. Saints QB Spencer Rattler and WR Chris Olave finished among the top six, and Carolina QB Bryce Young joined his teammate Hubbard on the list. Here are the top-10 scorers from Week 14. 1. Jaxon Smith-Njigba, WR, Seattle Seahawks - 42.1 2. Chuba Hubbard, RB, Carolina Panthers -- 39.5 3. Josh Allen , QB, Buffalo Bills -- 35.14 4. Justin Herbert , QB, Los Angeles Chargers -- 32.58 5. Jameson Williams , WR, Detroit Lions -- 31.5 6. Spencer Rattler , QB, New Orleans Saints -- 30.88 7. Sam Darnold , QB, Seattle Seahawks -- 29.36 8. Jordan Love , QB, Green Bay Packers -- 29.28 9. Baker Mayfield , QB, Tampa Bay Buccaneers -- 28.24 10. Bryce Young , QB, Carolina Panthers -- 28.18 Click here for the full list of leading scorers from Week 14. Dec. 10: Should fantasy managers be concerned about the Vikings? There are times when I feel like these Thursday night games are a lot like those holiday parties you're forced to attend where you don't really want to be there, but you have no other choice. The good news with last night's game is that Justin Jefferson of the Minnesota Vikings delivered... sort of. Jefferson scored just over 15 fantasy points against the New England Patriots , and that was fine. Like, you're not expecting U2 tickets during the white elephant gift exchange. But, it's still better than a gift card to Home Goods. Wait, Home Goods is kind of dope. In any event, Jefferson was fine. Kirk Cousins wasn't great. Jordan Mason did score a touchdown to salvage his evening. Otherwise, it wasn't great. The Vikings currently control their destiny for the playoffs -- win out and they're NFC North champions. However, their schedule isn't all that inviting. First, you have the Detroit Lions . Jefferson has done well historically in his career against the Lions, especially early in his career. It's not great for the running backs. But overall, up next it's the Lions, Washington Commanders and New York Jets . Your confidence should be high in Jefferson. What about the Patriots? Yeah, I'm not sure it's going to get much better than what we saw on Thursday night. Now obviously, it's going to be better with Drake Maye , when (if?) he returns -- just like any holiday party is better when \"Christmas Wrapping\" from the Waitresses plays. Still, I don't like the schedule. Two of the three games in the fantasy playoffs are the Kansas City Chiefs and Denver Broncos . It's going to be tough to trust guys like Rhamondre Stevenson moving forward. At least next Thursday night's game should be a little better with the Los Angeles Chargers and the San Francisco 49ers . Well, at least on one side of the field. -- Adam Rank Dec. 8: Seattle runs all over downtrodden Dallas defense The Dallas Cowboys are who we thought they were -- a team against which you should start any and all running backs. On Monday night, Zach Charbonnet played on 60% of snaps for the Seattle Seahawks , with 25 touches for 125 yards and two touchdowns. He finished with a season-high 26.5 fantasy points. Don't fall for the \"season-best game\" ag",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-14T00:35:54Z",
+   "type": "Story",
+   "headline": "NFL Week 14 arrivals: Christian Watson arrives to Bills-Packers in style",
+   "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
+   "byline": "ESPN Staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
+   "story_id": "50744553",
+   "story": {
+    "headline": "NFL Week 14 arrivals: Christian Watson arrives to Bills-Packers in style",
+    "byline": "ESPN Staff",
+    "published": "2026-12-14T00:35:54Z",
+    "text": "The NFL Week 14 dress code depends heavily on where the game is being played. The Minnesota Vikings and New England Patriots opened the \"Thursday Night Football\" slate with temperatures hovered in the 30s in Foxborough, Massachusetts. That gave a good excuse to build a look around layers or a statement coat. A chance of rain in Seattle for New York Giants - Seattle Seahawks inspired some water-resistant outfits. In South Florida, the Chicago Bears visited the Miami Dolphins with temperatures near 80 and a chance of showers. By Sunday night in the Midwest, the Buffalo Bills and Green Bay Packers could be walking into Lambeau Field in near-freezing temperatures. Cue the puffer jackets and knit caps. And when the Pittsburgh Steelers visit the Jacksonville Jaguars on \"Monday Night Football,\" a light jacket should be plenty with temperatures expected to be in the upper 60s. Here's how players dressed for the walk into Week 14. Sunday's best Christian Watson matched the red trim on his black cardigan to his sneakers and layered silver chains. The Green Bay Packers wide receiver finished the look with clear-frame glasses, stud earrings and distressed light-wash jeans with black cross patches before Green Bay hosts the Buffalo Bills on \"Sunday Night Football.\" After his suit before \"Sunday Night Football\" two weeks ago made headlines, Las Vegas Raiders quarterback Fernando Mendoza wore another one after seemingly receiving help from his teammate, Maxx Crosby . Mendoza's first look didn't seem properly tailored, and Crosby said that he would \"take care of him\" and get him a proper suit. Crosby connected Mendoza with a Las Vegas tailer to get the quarterback suits for Christmas. The Raiders star helped his rookie get a clean look, which he wore ahead of Las Vegas' game on Sunday. Baltimore Ravens running back Derrick Henry went all-denim in his pregame fit. Henry rocked an exclusive Louis Vuitton denim workwear blouson and shorts with Timberland boots on. He completed the look with a backwards tan hat and matching colored shirt. Elsewhere around the league, Kansas City Chiefs stars Patrick Mahomes and Travis Kelce were suited and booted ahead of facing the Cincinnati Bengals . Thursday night fashion With the Patriots wearing their throwback uniforms on \"Thursday Night Football,\" wide receiver Mack Hollins decided to keep it classic for his arrival while paying homage to a Patriots legend. Hollins wore the uniform of Patriots Hall of Fame center Jon Morris, who died in October . Other Patriots repped hometown teams with their fits, including the NBA's Boston Celtics and Major League Soccer's New England Revolution .",
+    "embedded_posts": [
+     "https://x.com/ryanmcfadden_/status/2131154113807454606"
+    ]
+   }
+  },
+  {
+   "published": "2026-12-13T16:36:27Z",
+   "type": "Story",
+   "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
+   "description": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings",
+   "story_id": "50119009",
+   "story": {
+    "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
+    "byline": "ESPN staff",
+    "published": "2026-12-13T16:36:27Z",
+    "text": "On Feb. 14, 2027, ESPN will televise the Super Bowl for the first time. To celebrate, we are counting down with stories featuring all-time Super Bowl lists, predictions and unforgettable moments. We will be ranking the top 10 Super Bowl upsets, trick plays, halftime performances and more every other Sunday until February. Plus, we have projections for who could make future Super Bowls, who's all-in for a Lombardi Trophy at the end of this season and more. Here is a complete rundown of our coverage ahead of Super Bowl LXI. More NFL coverage | Updated playoff picture Our Top 10 rankings | Title game features 59 Super Bowl rings, 59 stories Super Bowl Top 10s Top 10 Super Bowl catches Dec. 13 : Nick Wagoner and John Keim found the most acrobatic and game-defining catches in Super Bowl history -- from the 'Helmet Catch' to the \"Kangaroo Catch\" Top 10 Super Bowl offensive performances by a non-QB Nov. 29: Sarah Barshop stacks the most impressive individual offensive performances by a non-quarterback. Who makes the list three times? Top 10 Super Bowl performances by a defender Nov. 15: Courtney Cronin finds the best individual defensive performances in Super Bowl history -- starting with a standout performance in Super Bowl 50. Top 10 trick plays in Super Bowl history Nov. 1: Turron Davenport and Nate Taylor find the best trick plays to happen on NFL's biggest stage -- from the 'Philly Special' to 'Ambush'. Top 10 rookie performances in Super Bowl history Oct. 18: Michael DiRocco ranks the best performances by a first-year player. For some, it was the height of their careers and for others it was just the start. Top 10 upsets in Super Bowl history Oct. 4: Marcel Louis-Jacques stacks the most improbable wins, including by the Patriots, Jets, Giants, Eagles and Seahawks. Top 10 players without a Super Bowl ring Sept. 20: Katherine Terrell looks at the best players in NFL history to finish their careers without a Super Bowl win. More Super Bowl stories ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor Dec. 12: In an ESPN survey, fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of Super Bowl disappointment. Renaming all 60 Super Bowl MVP award winners: Who should have won every year? Dec. 4: Dan Graziano revisits every Super Bowl to find who was the real MVP. Did voters get it right the first time? Or should someone else have gotten the honor? All-time rosters for 23 teams with multiple Super Bowls Oct. 3: Our NFL Nation reporters created 13-player rosters for the teams that have played in multiple Super Bowls. Predicting the next five Super Bowl champions Sept. 25: NFL analyst Ben Solak had some fun and picked Super Bowl winners for the 2026 to 2030 seasons. Which teams are most invested in the 2026 season? Sept. 6: NFL analyst Aaron Schatz stacked the top five teams that need to win this season because of aging rosters, contracts or future draft capital. Best teams ever to fall short Aug. 18: Schatz used DVOA to rank the top teams that didn't quite make the big game, including the 2023 Ravens. History of the Super Bowl in Los Angeles July 30: Our NFL Nation reporters looked back at the previous eight Super Bowls in the L.A. market ahead of the 2027 return to Southern California. Emmitt Smith manifested rushing record long before first SB TD July 5: Cowboys reporter Todd Archer talked to Smith about his Super Bowl performances, which included a record five rushing touchdowns ov",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-13T19:11:38Z",
+   "type": "Story",
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
+   "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 14.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "story_id": "49794361",
+   "story": {
+    "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
+    "byline": "ESPN staff",
+    "published": "2026-12-14T11:00:07Z",
+    "text": "The 2027 NFL draft is still months away, but with the 2026 season nearing an end, we're tracking pick order in Round 1. Which teams are in position to add elite prospects in the top 10 next April? What about the top five ... or even at No. 1? What follows is not the current draft order based on records. It is a projection of what ESPN's Football Power Index thinks the order ultimately will be by the end of the season. Each week during the season, the FPI projects the draft order by simulating the remainder of the season 10,000 times. Game probabilities are based primarily on the model's team ratings and game locations. The draft order is determined by the records the model projects for each team after 17 games, as well as each team's average draft position across the simulations. So where do things stand? Here are the full sortable projections, complete with each team's chances to pick in the top five, in the top 10 and at No. 1. See more on the NFL draft Which first-round draft picks have already been traded? The Jacksonville Jaguars ' selection was dealt to the Philadelphia Eagles in the Jordan Davis trade . The Chicago Bears ' selection was dealt to the Tennessee Titans in the Jeffery Simmons trade . The Green Bay Packers ' selection was dealt to the Dallas Cowboys in the Micah Parsons trade . The Indianapolis Colts ' selection was dealt to the New York Jets in the Sauce Gardner trade . The Los Angeles Rams ' selection was dealt to the Cleveland Browns in the Myles Garrett trade . The better of Dallas' two selections (either its own pick or the Packers' original pick) was dealt to the Jets in the Quinnen Williams trade . When will the draft order be final? The order for the first 18 picks will lock in when the regular season concludes on Jan. 10. The rest of the order will lock in over the course of the playoffs as teams are eliminated. Picks can still be traded, though. When and where is the 2027 NFL draft? The NFL draft will begin on April 29 with Round 1. The second and third rounds will be April 30, and the three-day event will conclude May 1 with Rounds 4-7. The draft will be held in Washington D.C. Who are the top prospects in the 2027 NFL draft? Ohio State wide receiver Jeremiah Smith is the top prospect on most draft boards, including those of ESPN's Mel Kiper Jr. and Jordan Reid. Oklahoma State quarterback Drew Mestemaker , Notre Dame cornerback Leonard Moore and Texas edge rusher Colin Simmons are also expected to be very early picks. See Mel Kiper Jr.'s draft rankings See Jordan Reid's draft rankings",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-13T18:03:44Z",
+   "type": "Story",
+   "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+   "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+   "byline": "Anthony Gharib",
+   "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+   "story_id": "50718091",
+   "story": {
+    "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+    "byline": "Anthony Gharib",
+    "published": "2026-12-13T18:03:44Z",
+    "text": "Many things from the Roaring '20s have been left in the past -- except the uniforms. The Green Bay Packers enter Week 14 wearing classic threads from that era. The Packers will wear their 1923 throwbacks against the Buffalo Bills on \"Sunday Night Football.\" Unveiled in July 2025, the combination is directly inspired by the uniforms worn in 1923, the franchise's first season as a publicly owned corporation. It includes navy blue jerseys with dark gold stripes and numbers and tan pants. The hand-painted helmet emulates the leather look of the NFL's earliest lids, featuring realistic distressing plus a hand-decorated leather strap and stitching effects. In the alternate space, the San Francisco 49ers are rocking their all-black \"Rivalries\" combination against the Los Angeles Rams . The look includes a first-of-its-kind 49ers helmet with midnight black accented by red, black and gold stripes and a gold face mask. The red numbers boast a gold drop shadow and the font recalls a printing style of the 19th-century Old West. Above the numbers is \"Faithful\" in a cursive script. Green Bay isn't the only team with throwbacks this week, or in a primetime game. The New England Patriots donned their \"Patriot Pat\" threads on \"Thursday Night Football\" versus the Minnesota Vikings . The white helmet features the fan-favorite \"Patriot Pat\" logo with red and blue stripes down the middle. The red uniforms include white numbers with a blue outline, plus white and blue stripes on the sleeves. A tricolored stripe of red, white and blue runs down the white pants. \"Monday Night Football\" will see the Jacksonville Jaguars wear their \"Prowler\" uniforms against the Pittsburgh Steelers . Jacksonville's teal jerseys include a prowling jaguar on the sleeves plus white numbers with black and gold trim. A triple color accent of black, gold and teal runs down the white pants. The black lid boasts the original primary Jaguars logo from their inaugural 1995 season and used until 2013. It's a classic look for the Miami Dolphins , too, with their all-white threads against the Chicago Bears . The uniforms include aqua and orange stripes down the pants, on the sleeve and down the helmet, and the aqua numbers feature orange trimming around them. Here's a look at the Week 14 uniforms for all NFL teams, excluding the Arizona Cardinals and Dallas Cowboys , who are on a bye week. Atlanta Falcons Helmet: Black Jersey: White Pants: Black Baltimore Ravens Helmet: Black Jersey: Purple Pants: White Buffalo Bills Helmet: White Jersey: White Pants: White Carolina Panthers Helmet: Black Jersey: Blue Pants: Blue Chicago Bears Helmet: Navy Jersey: Navy Pants: White Cincinnati Bengals Helmet: Orange Jersey: Orange Pants: Black Cleveland Browns Helmet: Orange Jersey: Brown Pants: White Denver Broncos Helmet: Midnight navy Jersey: Summit white Pants: Midnight navy Detroit Lions Helmet: Silver Jersey: Honolulu blue Pants: Honolulu blue Green Bay Packers Helmet: Brown Jersey: Navy blue Pants: Tan Houston Texans Helmet: Deep steel blue Jersey: Liberty white Pants: Deep steel blue Indianapolis Colts Helmet: White Jersey: White Pants: White Jacksonville Jaguars Helmet: Black Jersey: Teal Pants: White Kansas City Chiefs Helmet: Red Jersey: White Pants: Red Las Vegas Raiders Helmet: Silver Jersey: Black Pants: Silver Los Angeles Chargers Helmet: White Jersey: White Pants: White Los Angeles Rams Helmet: Royal/sol Jersey: White Pants: Royal Miami Dolphins Helmet: White Jersey: White Pants: White Minneso",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-13T11:31:30Z",
+   "type": "Story",
+   "headline": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
+   "description": "In an ESPN survey, fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of Super Bowl disappointment.",
+   "byline": "Mike Kaye",
+   "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
+   "story_id": "50744251"
+  },
+  {
+   "published": "2026-12-12T11:52:10Z",
+   "type": "Media",
+   "headline": "How fans handle Super Bowl losses",
+   "description": "Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
+   "story_id": "50753798"
+  }
+ ],
+ "league_news": [
+  {
+   "published": "2026-12-14T11:00:07Z",
+   "type": "Story",
+   "headline": "Is Jaguars QB Trevor Lawrence living up to his predraft hype under Liam Coen?",
+   "description": "Lawrence has arguably played the best football of his NFL career over the past 29 games. Is he finally considered an elite QB?",
+   "byline": "Michael DiRocco",
+   "url": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
+   "story_id": "50771422"
+  },
+  {
+   "published": "2026-12-14T11:00:07Z",
+   "type": "Story",
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
+   "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 14.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "story_id": "49794361"
+  },
+  {
+   "published": "2026-12-14T11:00:03Z",
+   "type": "Story",
+   "headline": "Quiet by nature, loud in impact: How Patrick Graham is energizing Steelers' defense",
+   "description": "Entering Monday's showdown with the Jaguars (8:15 p.m. ET, ESPN), Pittsburgh's D-coordinator is \"a really good leader of men.\"",
+   "byline": "Brooke Pryor",
+   "url": "https://www.espn.com/nfl/story/_/id/50776574/pittsburgh-steelers-patrick-graham-energizing-defense",
+   "story_id": "50776574"
+  },
+  {
+   "published": "2026-12-14T11:00:13Z",
+   "type": "Story",
+   "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 14",
+   "description": "With Week 14 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+   "story_id": "49745176"
+  },
+  {
+   "published": "2026-12-14T08:18:34Z",
+   "type": "HeadlineNews",
+   "headline": "Matt LaFleur regrets 59-yard field goal try that swung momentum from Packers",
+   "description": "Matt LaFleur said a conversation on the headset led him to call for a 59-yard field goal attempt that ended up swinging momentum away from the Packers in their collapse against the Bills. \"Hindsight's 20/20. Wish we would've punted the football,\" he said.",
+   "byline": "Rob Demovsky",
+   "url": "https://www.espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
+   "story_id": "50777989"
+  },
+  {
+   "published": "2026-12-14T07:35:02Z",
+   "type": "HeadlineNews",
+   "headline": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
+   "description": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify last week's loss to the Patriots.",
+   "byline": "Nick Suss",
+   "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
+   "story_id": "50777875"
+  },
+  {
+   "published": "2026-12-14T06:04:16Z",
+   "type": "Story",
+   "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+   "description": "Here are Week 14's leading fantasy scorers through \"Sunday Night Football.\"",
+   "byline": "ESPN Fantasy",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+   "story_id": "40699880"
+  },
+  {
+   "published": "2026-12-14T05:29:59Z",
+   "type": "Story",
+   "headline": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
+   "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+   "byline": "NFL Nation",
+   "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+   "story_id": "50770979"
+  },
+  {
+   "published": "2026-12-14T06:18:58Z",
+   "type": "Story",
+   "headline": "Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop",
+   "description": "Jaxon Smith-Njigba, Chuba Hubbard and Josh Allen propelled fantasy teams in Week 14, while Kenneth Walker III and DeVonta Smith were among the biggest disappointments.",
+   "byline": "Matt Bowen and Tristan H. Cockcroft",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-14T05:20:39Z",
+   "type": "Story",
+   "headline": "From Philly to Lambeau: Colts and Bills lead NFL Week 14's best trolls",
+   "description": "The Colts went full Philly on the Eagles, and the Panthers went into the archives after scoring 52 points.",
+   "byline": "ESPN Staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50773100/week-14-nfl-trolls",
+   "story_id": "50773100"
+  },
+  {
+   "published": "2026-12-14T05:01:46Z",
+   "type": "Story",
+   "headline": "Week 14 NFL highlights: Best plays, moments, touchdowns, more",
+   "description": "Check here for Sunday's top moments and TDs as Josh Allen and Jordan Love take the field.",
+   "byline": "NFL Nation",
+   "url": "https://www.espn.com/nfl/story/_/id/50769294/week-14-sunday-highlights-best-plays-touchdowns-2026",
+   "story_id": "50769294"
+  },
+  {
+   "published": "2026-12-14T06:27:33Z",
+   "type": "Recap",
+   "headline": "Josh Allen, Bills overcome 17-point deficit to beat Packers 40-37",
+   "description": "— Josh Allen made sure he didn't get stopped just shy of the goal line with the game on on the line for a second straight week.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873122",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-14T04:57:23Z",
+   "type": "Media",
+   "headline": "Josh Allen, Bills erase 17-point deficit to stun Packers",
+   "description": "Josh Allen, Bills erase 17-point deficit to stun Packers ",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50777511/josh-allen-bills-erase-17-point-deficit-stun-packers",
+   "story_id": "50777511"
+  },
+  {
+   "published": "2026-12-14T05:41:33Z",
+   "type": "Story",
+   "headline": "Bills overcome 17-point deficit to shock Packers at Lambeau, maintain AFC lead",
+   "description": "The Bills came back from the brink, using five consecutive touchdown drives to erase a three-score deficit in Green Bay.",
+   "byline": "Nick Suss and Rob Demovsky",
+   "url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
+   "story_id": "50736856"
+  },
+  {
+   "published": "2026-12-14T05:00:22Z",
+   "type": "HeadlineNews",
+   "headline": "Sam Darnold breaks out with 5 TDs as Seahawks tout 'remarkable' display by QB",
+   "description": "After injuries and interceptions defined Sam Darnold's first three months, his teammates were happy to revel in his five-touchdown performance Sunday.",
+   "byline": "Brady Henderson",
+   "url": "https://www.espn.com/nfl/story/_/id/50777334/seahawks-sam-darnold-breaks-5-tds-vs-giants",
+   "story_id": "50777334"
+  },
+  {
+   "published": "2026-12-14T03:44:50Z",
+   "type": "HeadlineNews",
+   "headline": "QB Justin Herbert has best game of season in Chargers' rout of Raiders",
+   "description": "Quarterback Justin Herbert threw for a season-high 272 yards and accounted for four touchdowns in the Chargers' first game since firing offensive coordinator Mike McDaniel, a 41-18 win over the Raiders.",
+   "byline": "Alanis Thames",
+   "url": "https://www.espn.com/nfl/story/_/id/50777048/justin-herbert-best-game-season-chargers-rout-raiders",
+   "story_id": "50777048"
+  },
+  {
+   "published": "2026-12-14T03:19:36Z",
+   "type": "HeadlineNews",
+   "headline": "49ers clinch NFC West, earliest they've wrapped up division since 2011",
+   "description": "The 49ers clinched the NFC West with their win Sunday against the Rams, the earliest they've wrapped up the division since 2011.",
+   "byline": "Nick Wagoner",
+   "url": "https://www.espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left",
+   "story_id": "50776812"
+  },
+  {
+   "published": "2026-12-14T06:19:17Z",
+   "type": "HeadlineNews",
+   "headline": "Bears vow to be better after sloppy victory vs. 1-win Dolphins",
+   "description": "The Bears admitted they were far from their best in a narrow 29-23 victory over the one-win Dolphins but were ultimately satisfied to extend their league-best winning streak.",
+   "byline": "Courtney Cronin",
+   "url": "https://www.espn.com/nfl/story/_/id/50776778/bears-vow-better-sloppy-win-vs-one-win-dolphins",
+   "story_id": "50776778"
+  },
+  {
+   "published": "2026-12-14T07:35:37Z",
+   "type": "HeadlineNews",
+   "headline": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
+   "description": "Packers TE Tucker Kraft was carted off with a knee injury Sunday night.",
+   "byline": "Rob Demovsky",
+   "url": "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
+   "story_id": "50776745"
+  },
+  {
+   "published": "2026-12-14T02:17:40Z",
+   "type": "Media",
+   "headline": "Can Bryce Young be trusted for the fantasy playoffs?",
+   "description": "Can Bryce Young be trusted for the fantasy playoffs?",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50776655/can-bryce-young-trusted-fantasy-playoffs",
+   "story_id": "50776655"
+  },
+  {
+   "published": "2026-12-14T03:17:50Z",
+   "type": "HeadlineNews",
+   "headline": "Rams' Matthew Stafford: Elbow fine, able to make throws all over field",
+   "description": "Rams QB Matthew Stafford said his ailing elbow isn't affecting his ability to make throws to all parts of the field.",
+   "byline": "Sarah Barshop",
+   "url": "https://www.espn.com/nfl/story/_/id/50776564/rams-matthew-stafford-eases-worries-ailing-elbow",
+   "story_id": "50776564"
+  },
+  {
+   "published": "2026-12-14T02:12:21Z",
+   "type": "Media",
+   "headline": "Anthony Richardson is QB1 material for his Week 15 matchup",
+   "description": "Anthony Richardson is QB1 material for his Week 15 matchup",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50776537/anthony-richardson-qb1-material-week-15-matchup",
+   "story_id": "50776537"
+  },
+  {
+   "published": "2026-12-14T02:00:58Z",
+   "type": "Media",
+   "headline": "Why Kyle Monangai is set up for a strong finish to the season",
+   "description": "Why Kyle Monangai is set up for a strong finish to the season",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50776469/why-kyle-monangai-set-strong-finish-season",
+   "story_id": "50776469"
+  },
+  {
+   "published": "2026-12-14T01:53:44Z",
+   "type": "Media",
+   "headline": "Nico Collins rounding into form for the fantasy playoffs",
+   "description": "Nico Collins rounding into form for the fantasy playoffs",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50776398/nico-collins-rounding-form-fantasy-playoffs",
+   "story_id": "50776398"
+  },
+  {
+   "published": "2026-12-14T01:39:56Z",
+   "type": "Story",
+   "headline": "Saints' Cameron Jordan on playoff drought: 'Feels like we failed the city'",
+   "description": "The veteran is at the end of his storied career, saying \"it's bigger than just not being in the playoffs. It's realizing that we did not capture potential.\"",
+   "byline": "Katherine Terrell",
+   "url": "https://www.espn.com/nfl/story/_/id/50775831/cameron-jordan-new-orleans-saints-playoff-drought",
+   "story_id": "50775831"
+  },
+  {
+   "published": "2026-12-14T01:49:34Z",
+   "type": "HeadlineNews",
+   "headline": "Patrick Mahomes takes blame for end zone INT, recent fourth-quarter woes",
+   "description": "Patrick Mahomes took the blame for a late-game INT at the 2-yard line while acknowledging the Chiefs' recent struggles in the fourth quarter of close games.",
+   "byline": "Nate Taylor",
+   "url": "https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes",
+   "story_id": "50775959"
+  },
+  {
+   "published": "2026-12-14T01:16:09Z",
+   "type": "Story",
+   "headline": "Dolphins blame themselves for Bears fans' Hard Rock Stadium takeover in Miami",
+   "description": "Bears fans took up an overwhelming majority of the seats at Hard Rock Stadium during the team's 29-23 win.",
+   "byline": "Marcel Louis-Jacques",
+   "url": "https://www.espn.com/nfl/story/_/id/50775268/bears-fans-hard-rock-stadium-dolphins-fans",
+   "story_id": "50775268"
+  },
+  {
+   "published": "2026-12-14T02:47:32Z",
+   "type": "Recap",
+   "headline": "Jaxon Smith-Njigba catches 3 of Sam Darnold's 5 TD passes as Seahawks rout Giants 38-10",
+   "description": "— Jaxon Smith-Njigba caught three of Sam Darnold's five touchdown passes, and the Seattle Seahawks rolled to a 38-10 win over the New York Giants on Sunday.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873121",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-14T01:32:18Z",
+   "type": "Story",
+   "headline": "Judging overreactions to NFL Week 14: Mahomes-Burrow rematch, Anthony Richardson",
+   "description": "Is a Joe Burrow-Patrick Mahomes AFC title game rematch coming? Are the Commanders playoff-bound after all? We're overreacting to Week 14.",
+   "byline": "Dan Graziano",
+   "url": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch",
+   "story_id": "50770748"
+  },
+  {
+   "published": "2026-12-14T01:23:45Z",
+   "type": "HeadlineNews",
+   "headline": "Broncos stun Jets late, win 17th straight one-score game in regular season",
+   "description": "Sunday was the 17th consecutive time the Broncos have won a one-score game in the regular season, something Sean Payton said isn't an accident.",
+   "byline": "Jeff Legwold",
+   "url": "https://www.espn.com/nfl/story/_/id/50775781/broncos-win-17th-straight-one-score-game-regular-season",
+   "story_id": "50775781"
+  }
+ ]
+}

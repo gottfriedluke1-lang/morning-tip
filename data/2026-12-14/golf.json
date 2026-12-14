@@ -1,0 +1,82 @@
+{
+ "news": [
+  {
+   "published": "2026-12-13T22:06:22Z",
+   "type": "HeadlineNews",
+   "headline": "Sigg, Hoey, Dumont de Chassart, Watkins, Ponder get PGA Tour cards at Q-school",
+   "description": "Greyson Sigg, Rico Hoey, Adrien Dumont de Chassart, Matthew Watkins and Thomas Ponder secured the five PGA Tour spots available at Q-school on Sunday.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50773417/greyson-sigg-5-secure-pga-tour-cards-q-school",
+   "story_id": "50773417"
+  }
+ ],
+ "events": [
+  {
+   "name": "PGA Tour Q-School presented by Korn Ferry",
+   "date": "2026-12-10T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Rico Hoey",
+     "score": "-14"
+    },
+    {
+     "pos": null,
+     "name": "Adrien Dumont de Chassart",
+     "score": "-13"
+    },
+    {
+     "pos": null,
+     "name": "Matthew Watkins",
+     "score": "-11"
+    },
+    {
+     "pos": null,
+     "name": "Thomas Ponder",
+     "score": "-11"
+    },
+    {
+     "pos": null,
+     "name": "Greyson Sigg",
+     "score": "-11"
+    },
+    {
+     "pos": null,
+     "name": "Adam Svensson",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "John Pak",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "Filip Jakubcik",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "A.J. Ewart",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Danny Walker",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Luke Potter",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Chandler Blanchet",
+     "score": "-8"
+    }
+   ]
+  }
+ ]
+}
