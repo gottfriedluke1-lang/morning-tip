@@ -1,0 +1,4082 @@
+{
+ "schedule": {
+  "record": "19-7",
+  "last": [
+   {
+    "date": "2026-11-21T03:00Z",
+    "id": "401909312",
+    "name": "Houston Rockets at Denver Nuggets",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "DEN",
+      "home": true,
+      "score": "133",
+      "winner": true
+     },
+     {
+      "abbr": "HOU",
+      "home": false,
+      "score": "124",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Prime Video",
+     "ERADM"
+    ]
+   },
+   {
+    "date": "2026-11-24T01:30Z",
+    "id": "401910043",
+    "name": "LA Clippers at Houston Rockets",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "HOU",
+      "home": true,
+      "score": "116",
+      "winner": true
+     },
+     {
+      "abbr": "LAC",
+      "home": false,
+      "score": "104",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ClipperVision"
+    ]
+   },
+   {
+    "date": "2026-11-26T01:30Z",
+    "id": "401909323",
+    "name": "Phoenix Suns at Houston Rockets",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "HOU",
+      "home": true,
+      "score": "116",
+      "winner": true
+     },
+     {
+      "abbr": "PHX",
+      "home": false,
+      "score": "104",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Suns Live",
+     "Arizona's Family 3TV"
+    ]
+   },
+   {
+    "date": "2026-11-29T01:30Z",
+    "id": "401910050",
+    "name": "Philadelphia 76ers at Houston Rockets",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "HOU",
+      "home": true,
+      "score": "131",
+      "winner": true
+     },
+     {
+      "abbr": "PHI",
+      "home": false,
+      "score": "93",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "NBA TV"
+    ]
+   },
+   {
+    "date": "2026-12-01T00:30Z",
+    "id": "401910064",
+    "name": "Los Angeles Lakers at Houston Rockets",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "HOU",
+      "home": true,
+      "score": "110",
+      "winner": true
+     },
+     {
+      "abbr": "LAL",
+      "home": false,
+      "score": "105",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "NBCSN"
+    ]
+   },
+   {
+    "date": "2026-12-02T01:30Z",
+    "id": "401910072",
+    "name": "Toronto Raptors at Houston Rockets",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "HOU",
+      "home": true,
+      "score": "119",
+      "winner": true
+     },
+     {
+      "abbr": "TOR",
+      "home": false,
+      "score": "114",
+      "winner": false
+     }
+    ],
+    "tv": []
+   },
+   {
+    "date": "2026-12-06T20:30Z",
+    "id": "401937096",
+    "name": "Phoenix Suns at Houston Rockets",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "HOU",
+      "home": true,
+      "score": "121",
+      "winner": true
+     },
+     {
+      "abbr": "PHX",
+      "home": false,
+      "score": "110",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Arizona's Family 3TV",
+     "Suns Live"
+    ]
+   },
+   {
+    "date": "2026-12-11T03:30Z",
+    "id": "401937117",
+    "name": "Houston Rockets at LA Clippers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "LAC",
+      "home": true,
+      "score": "113",
+      "winner": false
+     },
+     {
+      "abbr": "HOU",
+      "home": false,
+      "score": "127",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ClipperVision"
+    ]
+   },
+   {
+    "date": "2026-12-13T23:00Z",
+    "id": "401910101",
+    "name": "Houston Rockets at Chicago Bulls",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "CHI",
+      "home": true,
+      "score": "115",
+      "winner": true
+     },
+     {
+      "abbr": "HOU",
+      "home": false,
+      "score": "107",
+      "winner": false
+     }
+    ],
+    "tv": []
+   },
+   {
+    "date": "2026-12-15T01:30Z",
+    "id": "401910111",
+    "name": "New York Knicks at Houston Rockets",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "HOU",
+      "home": true,
+      "score": "107",
+      "winner": false
+     },
+     {
+      "abbr": "NY",
+      "home": false,
+      "score": "113",
+      "winner": true
+     }
+    ],
+    "tv": []
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-17T01:30Z",
+    "id": "401910128",
+    "name": "Milwaukee Bucks at Houston Rockets",
+    "status": "12/16 - 8:30 PM EST",
+    "teams": [
+     {
+      "abbr": "HOU",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "MIL",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "MyMi",
+     "Bucks App"
+    ]
+   },
+   {
+    "date": "2026-12-19T01:00Z",
+    "id": "401910140",
+    "name": "Houston Rockets at Memphis Grizzlies",
+    "status": "12/18 - 8:00 PM EST",
+    "teams": [
+     {
+      "abbr": "MEM",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "HOU",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "DAZN MEM"
+    ]
+   },
+   {
+    "date": "2026-12-20T20:30Z",
+    "id": "401910150",
+    "name": "Houston Rockets at Toronto Raptors",
+    "status": "12/20 - 3:30 PM EST",
+    "teams": [
+     {
+      "abbr": "TOR",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "HOU",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": []
+   },
+   {
+    "date": "2026-12-24T00:30Z",
+    "id": "401910179",
+    "name": "Houston Rockets at Philadelphia 76ers",
+    "status": "12/23 - 7:30 PM EST",
+    "teams": [
+     {
+      "abbr": "PHI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "HOU",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "Prime Video"
+    ]
+   }
+  ]
+ },
+ "recent": [
+  {
+   "game": {
+    "date": "2026-12-13T23:00Z",
+    "id": "401910101",
+    "name": "Houston Rockets at Chicago Bulls",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "CHI",
+      "home": true,
+      "score": "115",
+      "winner": true
+     },
+     {
+      "abbr": "HOU",
+      "home": false,
+      "score": "107",
+      "winner": false
+     }
+    ],
+    "tv": []
+   },
+   "headline": "Hawkins and Buzelis help the Bulls cool off the Rockets with a 115-107 win",
+   "recap": "CHICAGO -- — Jordan Hawkins scored 19 points, Matas Buzelis had 18 and the Chicago Bulls stopped Houston's seven-game win streak with a 115-107 victory over the Rockets on Sunday night. Isaac Okoro also scored 18 points for Chicago, which shot 53% from the field while improving to 6-2 in its last eight games. Nic Claxton added 15 points, and Josh Giddey had 11 assists. The Bulls went 15 for 40 from 3-point range. The Rockets, who were second in the NBA in 3-point shooting at 38.5% coming into the day, were 5 for 29 from long range. Amen Thompson scored 31 points for Houston, and Kevin Durant had 26. Alperen Sengun finished with 18 points, 11 assists and eight rebounds. Houston grabbed an 85-80 lead on Durant's basket with 2:14 left in the third quarter. But Chicago responded with a 10-2 run, capped by Claxton's three-point play off a slick lob from Tre Jones . The Bulls went ahead for good with a 9-0 run early in the fourth. Buddy Hield converted a layup and made a 3-pointer to make it 99-91 with 8:31 left. Buzelis helped close it out with a 3 with 3:31 remaining, capping another 9-0 spurt and staking the Bulls to a 110-97 lead. Led Hawkins, Claxton and Jones, the Bulls enjoyed a 52-20 advantage in bench scoring. Chicago played without Norman Powell , who rested as part of his recovery from a right hamstring injury. Powell was sidelined for seven games before he scored 14 points in Thursday night’s 106-101 win at Orlando. Up next Rockets: Host the New York Knicks on Monday night. Bulls: Host the Miami Heat on Monday night. ------ See AP’s full NBA coverage here",
+   "videos": [
+    {
+     "title": "Jalen Smith throws down big dunk vs. Houston Rockets",
+     "url": "https://www.espn.com/video/clip/_/id/50775007/jalen-smith-throws-big-dunk-vs-houston-rockets"
+    },
+    {
+     "title": "Nic Claxton with the and-1 bucket",
+     "url": "https://www.espn.com/video/clip/_/id/50775147/nic-claxton-1-bucket"
+    },
+    {
+     "title": "Marcus Smart somehow gets the and-1 to fall",
+     "url": "https://www.espn.com/video/clip/_/id/50775152/marcus-smart-somehow-gets-1-fall"
+    }
+   ]
+  },
+  {
+   "game": {
+    "date": "2026-12-15T01:30Z",
+    "id": "401910111",
+    "name": "New York Knicks at Houston Rockets",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "HOU",
+      "home": true,
+      "score": "107",
+      "winner": false
+     },
+     {
+      "abbr": "NY",
+      "home": false,
+      "score": "113",
+      "winner": true
+     }
+    ],
+    "tv": []
+   },
+   "headline": "Mikal Bridges scores season-best 30 points as the Knicks beat the Rockets 113-107",
+   "recap": "HOUSTON -- — Mikal Bridges scored a season-high 30 points and the New York Knicks held on for a 113-107 win over the Houston Rockets on Monday night. Landry Shamet added 19 points off the bench for New York, including five 3-pointers. Karl-Anthony Towns had 17 points and 13 rebounds. It was just the second victory in eight games for the Knicks after the defending NBA champions opened 12-6. Kevin Durant had 27 points and nine rebounds as the Rockets lost their second straight game after winning seven in a row. Amen Thompson finished with 26 points and 17 boards. Houston shot just 10 of 46 (22%) on 3-pointers, with Jabari Smith Jr. going 1 for 11. The Rockets played without Alperen Sengun , who leads the team with 22.4 points and nine rebounds per game, because of a stomach illness. They also didn’t have point guard Fred VanVleet because he doesn’t play on consecutive days this season in his return from knee surgery. Houston coach Ime Udoka was ejected early in the second quarter after receiving two technical fouls for yelling at officials. A 3-pointer by Jalen Brunson extended New York’s lead to eight with less than 2 1/2 minutes to play. Smith hit a 3 for Houston a few seconds later but missed one on the next possession. A turnover by the Knicks gave the Rockets another chance to trim the deficit, but Marcus Smart missed a 3-pointer and Bridges' breakaway dunk made it 109-102 with less than a minute left. Bridges, who went 6 for 10 from 3-point range, had another uncontested dunk a few seconds later to pad the lead and send fans toward the exits. Consecutive baskets by Tari Eason got the Rockets within five with about four minutes to go. But a bad pass by Steven Adams led to a layup by Bridges that put the Knicks up 104-97. New York led by five in the third before using an 8-0 run, capped by a three-point play from Brunson, to make it 74-61 with about 7 1/2 minutes left in the quarter. Houston got within seven later in the third but a 3 by Bridges powered an 8-2 run that left New York up 87-74 late in the period. The Knicks led 92-79 entering the fourth. Up next Knicks: Visit the New Orleans Pelicans on Wednesday night. Rockets: Host the Milwaukee Bucks on Wednesday night. ------ See AP’s full NBA coverage here",
+   "videos": [
+    {
+     "title": "Amen Thompson rocks the rim with slam",
+     "url": "https://www.espn.com/video/clip/_/id/50784920/amen-thompson-rocks-rim-slam"
+    },
+    {
+     "title": "Amen Thompson gets up for the rejection",
+     "url": "https://www.espn.com/video/clip/_/id/50784948/amen-thompson-gets-rejection"
+    },
+    {
+     "title": "Amen Thompson with the and-1 bucket",
+     "url": "https://www.espn.com/video/clip/_/id/50785031/amen-thompson-1-bucket"
+    }
+   ]
+  }
+ ],
+ "standings": [
+  {
+   "name": "Western Conference",
+   "rows": [
+    {
+     "team": "Sacramento Kings",
+     "abbr": "SAC",
+     "avgPointsAgainst": "118.6",
+     "avgPointsFor": "106.3",
+     "differential": "-12.3",
+     "divisionWinPercent": "0.000",
+     "gamesBehind": "17",
+     "leagueWinPercent": "0.095",
+     "losses": "21",
+     "playoffSeed": "15",
+     "pointDifferential": "-295",
+     "points": "-9.0",
+     "pointsAgainst": "2846",
+     "pointsFor": "2551",
+     "streak": "L1",
+     "winPercent": ".125",
+     "wins": "3",
+     "gamesAhead": "-",
+     "overall": "3-21",
+     "Home": "2-13",
+     "Road": "1-8",
+     "vs. Div.": "0-6",
+     "vs. Conf.": "2-19",
+     "Last Ten Games": "2-8"
+    },
+    {
+     "team": "LA Clippers",
+     "abbr": "LAC",
+     "avgPointsAgainst": "115.3",
+     "avgPointsFor": "109.3",
+     "differential": "-6.0",
+     "divisionWinPercent": "0.286",
+     "gamesBehind": "15",
+     "leagueWinPercent": "0.190",
+     "losses": "19",
+     "playoffSeed": "14",
+     "pointDifferential": "-142",
+     "points": "-7.0",
+     "pointsAgainst": "2766",
+     "pointsFor": "2624",
+     "streak": "L4",
+     "winPercent": ".208",
+     "wins": "5",
+     "gamesAhead": "2",
+     "overall": "5-19",
+     "Home": "4-7",
+     "Road": "1-12",
+     "vs. Div.": "2-5",
+     "vs. Conf.": "4-17",
+     "Last Ten Games": "1-9"
+    },
+    {
+     "team": "Utah Jazz",
+     "abbr": "UTAH",
+     "avgPointsAgainst": "115.9",
+     "avgPointsFor": "110.6",
+     "differential": "-5.3",
+     "divisionWinPercent": "0.000",
+     "gamesBehind": "14.5",
+     "leagueWinPercent": "0.250",
+     "losses": "20",
+     "playoffSeed": "13",
+     "pointDifferential": "-144",
+     "points": "-6.5",
+     "pointsAgainst": "3129",
+     "pointsFor": "2985",
+     "streak": "L2",
+     "winPercent": ".259",
+     "wins": "7",
+     "gamesAhead": "2.5",
+     "overall": "7-20",
+     "Home": "3-12",
+     "Road": "4-8",
+     "vs. Div.": "0-6",
+     "vs. Conf.": "6-18",
+     "Last Ten Games": "4-6"
+    },
+    {
+     "team": "New Orleans Pelicans",
+     "abbr": "NO",
+     "avgPointsAgainst": "120.0",
+     "avgPointsFor": "114.3",
+     "differential": "-5.7",
+     "divisionWinPercent": "0.333",
+     "gamesBehind": "13.5",
+     "leagueWinPercent": "0.318",
+     "losses": "19",
+     "playoffSeed": "12",
+     "pointDifferential": "-154",
+     "points": "-5.5",
+     "pointsAgainst": "3240",
+     "pointsFor": "3086",
+     "streak": "L1",
+     "winPercent": ".296",
+     "wins": "8",
+     "gamesAhead": "3.5",
+     "overall": "8-19",
+     "Home": "4-10",
+     "Road": "4-9",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "7-15",
+     "Last Ten Games": "3-7"
+    },
+    {
+     "team": "Phoenix Suns",
+     "abbr": "PHX",
+     "avgPointsAgainst": "114.7",
+     "avgPointsFor": "112.6",
+     "differential": "-2.1",
+     "divisionWinPercent": "0.571",
+     "gamesBehind": "9.5",
+     "leagueWinPercent": "0.364",
+     "losses": "14",
+     "playoffSeed": "11",
+     "pointDifferential": "-51",
+     "points": "-1.5",
+     "pointsAgainst": "2867",
+     "pointsFor": "2816",
+     "streak": "W1",
+     "winPercent": ".440",
+     "wins": "11",
+     "gamesAhead": "7.5",
+     "overall": "11-14",
+     "Home": "7-8",
+     "Road": "4-6",
+     "vs. Div.": "4-3",
+     "vs. Conf.": "8-14",
+     "Last Ten Games": "3-7"
+    },
+    {
+     "team": "Oklahoma City Thunder",
+     "abbr": "OKC",
+     "avgPointsAgainst": "110.7",
+     "avgPointsFor": "113.2",
+     "differential": "+2.5",
+     "divisionWinPercent": "0.250",
+     "gamesBehind": "7.5",
+     "leagueWinPercent": "0.533",
+     "losses": "12",
+     "playoffSeed": "10",
+     "pointDifferential": "+63",
+     "points": "0.5",
+     "pointsAgainst": "2767",
+     "pointsFor": "2830",
+     "streak": "W2",
+     "winPercent": ".520",
+     "wins": "13",
+     "gamesAhead": "9.5",
+     "overall": "13-12",
+     "Home": "7-4",
+     "Road": "6-8",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "8-7",
+     "Last Ten Games": "4-6"
+    },
+    {
+     "team": "Denver Nuggets",
+     "abbr": "DEN",
+     "avgPointsAgainst": "116.1",
+     "avgPointsFor": "115.3",
+     "differential": "-0.8",
+     "divisionWinPercent": "0.500",
+     "gamesBehind": "6.5",
+     "leagueWinPercent": "0.563",
+     "losses": "10",
+     "playoffSeed": "8",
+     "pointDifferential": "-19",
+     "points": "1.5",
+     "pointsAgainst": "2671",
+     "pointsFor": "2652",
+     "streak": "W1",
+     "winPercent": ".565",
+     "wins": "13",
+     "gamesAhead": "10.5",
+     "overall": "13-10",
+     "Home": "5-4",
+     "Road": "7-6",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "9-7",
+     "Last Ten Games": "5-5"
+    },
+    {
+     "team": "Golden State Warriors",
+     "abbr": "GS",
+     "avgPointsAgainst": "113.0",
+     "avgPointsFor": "113.4",
+     "differential": "+0.4",
+     "divisionWinPercent": "0.714",
+     "gamesBehind": "6.5",
+     "leagueWinPercent": "0.476",
+     "losses": "11",
+     "playoffSeed": "9",
+     "pointDifferential": "+11",
+     "points": "1.5",
+     "pointsAgainst": "2825",
+     "pointsFor": "2836",
+     "streak": "L1",
+     "winPercent": ".560",
+     "wins": "14",
+     "gamesAhead": "10.5",
+     "overall": "14-11",
+     "Home": "10-2",
+     "Road": "4-9",
+     "vs. Div.": "5-2",
+     "vs. Conf.": "10-11",
+     "Last Ten Games": "6-4"
+    },
+    {
+     "team": "Dallas Mavericks",
+     "abbr": "DAL",
+     "avgPointsAgainst": "111.6",
+     "avgPointsFor": "113.0",
+     "differential": "+1.4",
+     "divisionWinPercent": "0.200",
+     "gamesBehind": "6",
+     "leagueWinPercent": "0.600",
+     "losses": "10",
+     "playoffSeed": "7",
+     "pointDifferential": "+32",
+     "points": "2.0",
+     "pointsAgainst": "2679",
+     "pointsFor": "2711",
+     "streak": "W2",
+     "winPercent": ".583",
+     "wins": "14",
+     "gamesAhead": "11",
+     "overall": "14-10",
+     "Home": "9-5",
+     "Road": "5-5",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "9-6",
+     "Last Ten Games": "7-3"
+    },
+    {
+     "team": "Portland Trail Blazers",
+     "abbr": "POR",
+     "avgPointsAgainst": "110.6",
+     "avgPointsFor": "114.0",
+     "differential": "+3.4",
+     "divisionWinPercent": "0.625",
+     "gamesBehind": "5.5",
+     "leagueWinPercent": "0.619",
+     "losses": "10",
+     "playoffSeed": "6",
+     "pointDifferential": "+85",
+     "points": "2.5",
+     "pointsAgainst": "2764",
+     "pointsFor": "2849",
+     "streak": "L3",
+     "winPercent": ".600",
+     "wins": "15",
+     "gamesAhead": "11.5",
+     "overall": "15-10",
+     "Home": "7-5",
+     "Road": "8-5",
+     "vs. Div.": "5-3",
+     "vs. Conf.": "13-8",
+     "Last Ten Games": "5-5"
+    },
+    {
+     "team": "Memphis Grizzlies",
+     "abbr": "MEM",
+     "avgPointsAgainst": "109.0",
+     "avgPointsFor": "116.3",
+     "differential": "+7.3",
+     "divisionWinPercent": "0.333",
+     "gamesBehind": "3.5",
+     "leagueWinPercent": "0.667",
+     "losses": "9",
+     "playoffSeed": "5",
+     "pointDifferential": "+196",
+     "points": "4.5",
+     "pointsAgainst": "2944",
+     "pointsFor": "3140",
+     "streak": "W2",
+     "winPercent": ".667",
+     "wins": "18",
+     "gamesAhead": "13.5",
+     "overall": "18-9",
+     "Home": "7-6",
+     "Road": "11-3",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "12-6",
+     "Last Ten Games": "6-4"
+    },
+    {
+     "team": "Houston Rockets",
+     "abbr": "HOU",
+     "avgPointsAgainst": "109.7",
+     "avgPointsFor": "117.8",
+     "differential": "+8.1",
+     "divisionWinPercent": "0.667",
+     "gamesBehind": "2",
+     "leagueWinPercent": "0.733",
+     "losses": "7",
+     "playoffSeed": "4",
+     "pointDifferential": "+213",
+     "points": "6.0",
+     "pointsAgainst": "2851",
+     "pointsFor": "3064",
+     "streak": "L2",
+     "winPercent": ".731",
+     "wins": "19",
+     "gamesAhead": "15",
+     "overall": "19-7",
+     "Home": "13-2",
+     "Road": "6-5",
+     "vs. Div.": "2-1",
+     "vs. Conf.": "11-4",
+     "Last Ten Games": "7-3"
+    },
+    {
+     "team": "Los Angeles Lakers",
+     "abbr": "LAL",
+     "avgPointsAgainst": "111.7",
+     "avgPointsFor": "117.2",
+     "differential": "+5.5",
+     "divisionWinPercent": "0.857",
+     "gamesBehind": "1.5",
+     "leagueWinPercent": "0.684",
+     "losses": "6",
+     "playoffSeed": "2",
+     "pointDifferential": "+137",
+     "points": "6.5",
+     "pointsAgainst": "2792",
+     "pointsFor": "2929",
+     "streak": "W1",
+     "winPercent": ".760",
+     "wins": "19",
+     "gamesAhead": "15.5",
+     "overall": "19-6",
+     "Home": "9-3",
+     "Road": "10-3",
+     "vs. Div.": "6-1",
+     "vs. Conf.": "13-6",
+     "Last Ten Games": "6-4"
+    },
+    {
+     "team": "Minnesota Timberwolves",
+     "abbr": "MIN",
+     "avgPointsAgainst": "107.2",
+     "avgPointsFor": "116.0",
+     "differential": "+8.8",
+     "divisionWinPercent": "1.000",
+     "gamesBehind": "1.5",
+     "leagueWinPercent": "0.789",
+     "losses": "7",
+     "playoffSeed": "3",
+     "pointDifferential": "+236",
+     "points": "6.5",
+     "pointsAgainst": "2895",
+     "pointsFor": "3131",
+     "streak": "W2",
+     "winPercent": ".741",
+     "wins": "20",
+     "gamesAhead": "15.5",
+     "overall": "20-7",
+     "Home": "10-4",
+     "Road": "10-3",
+     "vs. Div.": "6-0",
+     "vs. Conf.": "15-4",
+     "Last Ten Games": "8-2"
+    },
+    {
+     "team": "San Antonio Spurs",
+     "abbr": "SA",
+     "avgPointsAgainst": "106.7",
+     "avgPointsFor": "117.2",
+     "differential": "+10.5",
+     "divisionWinPercent": "0.833",
+     "gamesBehind": "-",
+     "leagueWinPercent": "0.857",
+     "losses": "5",
+     "playoffSeed": "1",
+     "pointDifferential": "+272",
+     "points": "8.0",
+     "pointsAgainst": "2775",
+     "pointsFor": "3047",
+     "streak": "W4",
+     "winPercent": ".808",
+     "wins": "21",
+     "gamesAhead": "17",
+     "overall": "21-5",
+     "Home": "11-3",
+     "Road": "10-2",
+     "vs. Div.": "5-1",
+     "vs. Conf.": "18-3",
+     "Last Ten Games": "8-2"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-15T07:03:35Z",
+   "type": "Preview",
+   "headline": "Milwaukee faces Houston, aims to break 4-game skid",
+   "description": "Milwaukee Bucks (5-22, 15th in the Eastern Conference) vs. Houston Rockets (19-7, fourth in the Western Conference)",
+   "byline": null,
+   "url": "http://www.espn.com/nba/preview?gameId=401910128",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-15T04:56:32Z",
+   "type": "Recap",
+   "headline": "Mikal Bridges scores season-best 30 points as the Knicks beat the Rockets 113-107",
+   "description": "— Mikal Bridges scored a season-high 30 points and the New York Knicks held on for a 113-107 win over the Houston Rockets on Monday night.",
+   "byline": null,
+   "url": "http://www.espn.com/nba/recap?gameId=401910111",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-15T04:17:52Z",
+   "type": "Media",
+   "headline": "New York Knicks vs. Houston Rockets: Game Highlights",
+   "description": "New York Knicks vs. Houston Rockets: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50786118/game-highlights",
+   "story_id": "50786118"
+  },
+  {
+   "published": "2026-12-15T06:19:26Z",
+   "type": "HeadlineNews",
+   "headline": "Rockets coach Ime Udoka ejected after yelling at officials",
+   "description": "Houston coach Ime Udoka was ejected Monday in the second quarter of the club's loss to the New York Knicks.",
+   "byline": "Michael C. Wright",
+   "url": "https://www.espn.com/nba/story/_/id/50785573/rockets-coach-ime-udoka-ejected-yelling-officials",
+   "story_id": "50785573",
+   "story": {
+    "headline": "Rockets coach Ime Udoka ejected after yelling at officials",
+    "byline": "Michael C. Wright",
+    "published": "2026-12-15T06:19:26Z",
+    "text": "HOUSTON -- Rockets coach Ime Udoka was ejected Monday in the second quarter of Houston's 113-107 loss to the New York Knicks after yelling at the officials. Referee Scott Foster said in a postgame pool report that the incident began when Udoka wanted a three-second violation called on Knicks center Karl-Anthony Towns . After a heated exchange, Udoka was whistled by referees Mousa Dagher and Foster for two technical fouls in rapid succession and tossed. \"It wasn't just [Foster that called the techs],\" Udoka said. \"I think Mousa was the first one, but there's a lot of missed calls and inconsistency at the start. [Foster] came to save the day.\" Udoka began yelling at the officials and gesturing toward them after OG Anunoby made a 3-pointer to put the Knicks up 36-29 with 10:23 left in the second quarter. Foster said Udoka was complaining that a three-second violation should have been called on Towns. Udoka was given a technical foul but continued yelling at the officials and moving toward them as players and staff tried to push him away. He was then assessed the second technical foul and ejected with 10:15 left in the period. \"He took exception of the no-call of three seconds and used extreme profanity to get a technical foul from Mousa Dagher,\" Foster said. \"Then, he entered the court and continued with extreme and excessive profanity.\" A member of the Rockets' security escorted Udoka off the floor, with fourth-year guard Amen Thompson patting the coach on the shoulder as he walked past. Assistant coach Ben Sullivan took over for Udoka. It was Udoka's first ejection of the 2026-27 season. He was last ejected after receiving two technical fouls in a 132-124 loss to the Chicago Bulls on March 23 last season. Rockets guard Marcus Smart and Knicks guard Josh Hart were also T'd up in the second quarter. Udoka praised his team's effort after his ejection. \"It seemed like they competed harder after I got tossed,\" Udoka said. \"If we played that hard last night, we probably get a win in Chicago. But another rough shooting night. Didn't play the smartest at times and just a little too sloppy.\" Houston shot 36.4% from the floor and 21.7% from deep and committed 12 turnovers that the Knicks converted into 19 points. Kevin Durant scored a team-high 27 points, shooting 9 of 29 from the field. \"When I start missing, I feel like my teammates look at that, and it's contagious,\" Durant said. \"So, [I] missed 20 shots, [which] was extremely tough, man. [We] lose by six points. That's the game right there.\" Information from The Associated Press was used in this report.",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-14T07:03:36Z",
+   "type": "Preview",
+   "headline": "Houston takes home win streak into matchup with New York",
+   "description": "New York Knicks (13-12, seventh in the Eastern Conference) vs. Houston Rockets (19-6, second in the Western Conference)",
+   "byline": null,
+   "url": "http://www.espn.com/nba/preview?gameId=401910111",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-14T01:33:33Z",
+   "type": "Recap",
+   "headline": "Hawkins and Buzelis help the Bulls cool off the Rockets with a 115-107 win",
+   "description": "— Jordan Hawkins scored 19 points, Matas Buzelis had 18 and the Chicago Bulls stopped Houston's seven-game win streak with a 115-107 victory over the Rockets on Sunday night.",
+   "byline": null,
+   "url": "http://www.espn.com/nba/recap?gameId=401910101",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-14T01:38:40Z",
+   "type": "Media",
+   "headline": "Houston Rockets vs. Chicago Bulls: Game Highlights",
+   "description": "Houston Rockets vs. Chicago Bulls: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50776150/game-highlights",
+   "story_id": "50776150"
+  }
+ ],
+ "player_overview": {
+  "stats": {
+   "displayName": "Stats",
+   "labels": [
+    "GP",
+    "MIN",
+    "FG%",
+    "3P%",
+    "FT%",
+    "REB",
+    "AST",
+    "BLK",
+    "STL",
+    "PF",
+    "TO",
+    "PTS"
+   ],
+   "names": [
+    "gamesPlayed",
+    "avgMinutes",
+    "fieldGoalPct",
+    "threePointPct",
+    "freeThrowPct",
+    "avgRebounds",
+    "avgAssists",
+    "avgBlocks",
+    "avgSteals",
+    "avgFouls",
+    "avgTurnovers",
+    "avgPoints"
+   ],
+   "displayNames": [
+    "Games Played",
+    "Minutes Per Game",
+    "Field Goal Percentage",
+    "3-Point Field Goal Percentage",
+    "Free Throw Percentage",
+    "Rebounds Per Game",
+    "Assists Per Game",
+    "Blocks Per Game",
+    "Steals Per Game",
+    "Fouls Per Game",
+    "Turnovers Per Game",
+    "Points Per Game"
+   ],
+   "splits": [
+    {
+     "displayName": "Regular Season",
+     "stats": [
+      "23",
+      "33.6",
+      "40.5",
+      "39.2",
+      "88.8",
+      "4.6",
+      "6.3",
+      "0.4",
+      "0.9",
+      "1.9",
+      "3.0",
+      "18.7"
+     ]
+    },
+    {
+     "displayName": "Career",
+     "stats": [
+      "1244",
+      "34.7",
+      "43.8",
+      "36.4",
+      "86.3",
+      "5.6",
+      "7.3",
+      "0.6",
+      "1.5",
+      "2.4",
+      "3.7",
+      "23.9"
+     ]
+    }
+   ]
+  },
+  "news": [
+   {
+    "headline": "Which NBA players have the most triple-doubles of all time?",
+    "published": "2026-12-15T05:04:39.000+00:00",
+    "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
+   },
+   {
+    "headline": "Cavaliers shrug off boos, have 'no doubt' they will overcome slump",
+    "published": "2026-12-13T16:59:21.000+00:00",
+    "url": "https://www.espn.com/nba/story/_/id/50767516/cavs-shrug-boos-no-doubt-overcome-slump"
+   },
+   {
+    "headline": "Perk: Cavs 'are not serious about winning'",
+    "published": "2026-12-11T21:20:59.000+00:00",
+    "url": "https://www.espn.com/video/clip/_/id/50754528/cavs-not-serious-winning"
+   },
+   {
+    "headline": "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action",
+    "published": "2026-12-11T05:30:21.000+00:00",
+    "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat"
+   },
+   {
+    "headline": "Cleveland Cavaliers vs. Miami Heat: Game Highlights",
+    "published": "2026-12-11T03:06:21.000+00:00",
+    "url": "https://www.espn.com/video/clip/_/id/50747922/game-highlights"
+   },
+   {
+    "headline": "James Harden drains 3-pointer vs. Miami Heat",
+    "published": "2026-12-11T01:29:47.000+00:00",
+    "url": "https://www.espn.com/video/clip/_/id/50746981/james-harden-drains-3-pointer-vs-miami-heat"
+   }
+  ],
+  "gamelog": {
+   "displayName": "Recent Games",
+   "statistics": [
+    {
+     "displayName": "totals",
+     "labels": [
+      "MIN",
+      "FG%",
+      "3P%",
+      "FT%",
+      "REB",
+      "AST",
+      "BLK",
+      "STL",
+      "PF",
+      "TO",
+      "PTS"
+     ],
+     "names": [
+      "minutes",
+      "fieldGoalPct",
+      "threePointPct",
+      "freeThrowPct",
+      "totalRebounds",
+      "assists",
+      "blocks",
+      "steals",
+      "fouls",
+      "turnovers",
+      "points"
+     ],
+     "displayNames": [
+      "Minutes",
+      "Field Goal Percentage",
+      "3-Point Field Goal Percentage",
+      "Free Throw Percentage",
+      "Rebounds",
+      "Assists",
+      "Blocks",
+      "Steals",
+      "Fouls",
+      "Turnovers",
+      "Points"
+     ],
+     "events": [
+      {
+       "eventId": "401910093",
+       "stats": [
+        "37",
+        "40.0",
+        "37.5",
+        "100.0",
+        "3",
+        "9",
+        "0",
+        "2",
+        "1",
+        "2",
+        "16"
+       ]
+      },
+      {
+       "eventId": "401937111",
+       "stats": [
+        "26",
+        "57.1",
+        "66.7",
+        "100.0",
+        "5",
+        "4",
+        "0",
+        "2",
+        "2",
+        "5",
+        "20"
+       ]
+      },
+      {
+       "eventId": "401937098",
+       "stats": [
+        "35",
+        "23.5",
+        "36.4",
+        "0.0",
+        "5",
+        "5",
+        "0",
+        "0",
+        "0",
+        "1",
+        "12"
+       ]
+      },
+      {
+       "eventId": "401910087",
+       "stats": [
+        "32",
+        "50.0",
+        "57.1",
+        "71.4",
+        "5",
+        "9",
+        "0",
+        "1",
+        "1",
+        "5",
+        "19"
+       ]
+      },
+      {
+       "eventId": "401910054",
+       "stats": [
+        "34",
+        "40.0",
+        "33.3",
+        "85.7",
+        "4",
+        "9",
+        "0",
+        "0",
+        "3",
+        "2",
+        "20"
+       ]
+      }
+     ]
+    }
+   ],
+   "events": {
+    "401910087": {
+     "id": "401910087",
+     "links": [
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401910087/cavaliers-bulls",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910087",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "now",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401910087",
+       "text": "Now",
+       "shortText": "Now",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "teamstats",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/matchup?gameId=401910087",
+       "text": "Team Stats",
+       "shortText": "Team Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/boxscore/_/gameId/401910087",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910087",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401910087",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "mobile",
+        "event"
+       ],
+       "href": "http://m.espn.com/nba/gamecast?gameId=401910087&action=summary",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910087",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "recap",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/recap?gameId=401910087",
+       "text": "Recap",
+       "shortText": "Recap",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "pbp",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/playbyplay/_/gameId/401910087",
+       "text": "Play-by-Play",
+       "shortText": "Play-by-Play",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "videos",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/video?gameId=401910087",
+       "text": "Videos",
+       "shortText": "Videos",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/odds/_/gameId/401910087",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/nba/odds/_/gameId/401910087",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-12-04T01:00:00.000+00:00",
+     "score": "116-104",
+     "homeTeamId": "4",
+     "awayTeamId": "5",
+     "homeTeamScore": "104",
+     "awayTeamScore": "116",
+     "gameResult": "W",
+     "opponent": {
+      "id": "4",
+      "uid": "s:40~l:46~t:4",
+      "displayName": "Chicago Bulls",
+      "abbreviation": "CHI",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/chi/chicago-bulls",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:4&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/chi/chicago-bulls",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:4&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/chi",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:4&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/chi",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/chicago-bulls-tickets--sports-nba-basketball/performer/161?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/chi/chicago-bulls",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/chi",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/chi",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/chi",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:4&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+      "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/chi.png"
+     },
+     "leagueName": "National Basketball Association",
+     "leagueAbbreviation": "NBA",
+     "leagueShortName": "NBA",
+     "team": {
+      "id": "5",
+      "uid": "s:40~l:46~t:5",
+      "abbreviation": "CLE",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/cle/cleveland-cavaliers",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/cle/cleveland-cavaliers",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/cle",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/cle",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/cleveland-cavaliers-tickets--sports-nba-basketball/performer/182?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/cle/cleveland-cavaliers",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/cle",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/cle",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/cle",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "isAllStar": false
+     }
+    },
+    "401910054": {
+     "id": "401910054",
+     "links": [
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401910054/heat-cavaliers",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910054",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "now",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401910054",
+       "text": "Now",
+       "shortText": "Now",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "teamstats",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/matchup?gameId=401910054",
+       "text": "Team Stats",
+       "shortText": "Team Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/boxscore/_/gameId/401910054",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910054",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401910054",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "mobile",
+        "event"
+       ],
+       "href": "http://m.espn.com/nba/gamecast?gameId=401910054&action=summary",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910054",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "recap",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/recap?gameId=401910054",
+       "text": "Recap",
+       "shortText": "Recap",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "pbp",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/playbyplay/_/gameId/401910054",
+       "text": "Play-by-Play",
+       "shortText": "Play-by-Play",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "videos",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/video?gameId=401910054",
+       "text": "Videos",
+       "shortText": "Videos",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/odds/_/gameId/401910054",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/nba/odds/_/gameId/401910054",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "atVs": "vs",
+     "gameDate": "2026-11-29T20:30:00.000+00:00",
+     "score": "124-119",
+     "homeTeamId": "5",
+     "awayTeamId": "14",
+     "homeTeamScore": "119",
+     "awayTeamScore": "124",
+     "gameResult": "L",
+     "opponent": {
+      "id": "14",
+      "uid": "s:40~l:46~t:14",
+      "displayName": "Miami Heat",
+      "abbreviation": "MIA",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/mia/miami-heat",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/mia/miami-heat",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:14&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/mia/miami-heat",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:14&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/mia",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:14&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/mia",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/miami-heat-tickets--sports-nba-basketball/performer/533?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/mia/miami-heat",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/mia",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/mia",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/mia",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:14&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mia.png"
+     },
+     "leagueName": "National Basketball Association",
+     "leagueAbbreviation": "NBA",
+     "leagueShortName": "NBA",
+     "team": {
+      "id": "5",
+      "uid": "s:40~l:46~t:5",
+      "abbreviation": "CLE",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/cle/cleveland-cavaliers",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/cle/cleveland-cavaliers",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/cle",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/cle",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/cleveland-cavaliers-tickets--sports-nba-basketball/performer/182?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/cle/cleveland-cavaliers",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/cle",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/cle",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/cle",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "isAllStar": false
+     }
+    },
+    "401937111": {
+     "id": "401937111",
+     "links": [
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401937111/cavaliers-heat",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937111",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "now",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401937111",
+       "text": "Now",
+       "shortText": "Now",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "teamstats",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/matchup?gameId=401937111",
+       "text": "Team Stats",
+       "shortText": "Team Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/boxscore/_/gameId/401937111",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937111",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401937111",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "mobile",
+        "event"
+       ],
+       "href": "http://m.espn.com/nba/gamecast?gameId=401937111&action=summary",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937111",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "recap",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/recap?gameId=401937111",
+       "text": "Recap",
+       "shortText": "Recap",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "pbp",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/playbyplay/_/gameId/401937111",
+       "text": "Play-by-Play",
+       "shortText": "Play-by-Play",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "videos",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/video?gameId=401937111",
+       "text": "Videos",
+       "shortText": "Videos",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/odds/_/gameId/401937111",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/nba/odds/_/gameId/401937111",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-12-11T00:30:00.000+00:00",
+     "score": "139-89",
+     "homeTeamId": "14",
+     "awayTeamId": "5",
+     "homeTeamScore": "139",
+     "awayTeamScore": "89",
+     "gameResult": "L",
+     "opponent": {
+      "id": "14",
+      "uid": "s:40~l:46~t:14",
+      "displayName": "Miami Heat",
+      "abbreviation": "MIA",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/mia/miami-heat",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/mia/miami-heat",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:14&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/mia/miami-heat",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:14&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/mia",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:14&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/mia",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/miami-heat-tickets--sports-nba-basketball/performer/533?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/mia/miami-heat",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/mia",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/mia",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/mia",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:14&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mia.png"
+     },
+     "leagueName": "National Basketball Association",
+     "leagueAbbreviation": "NBA",
+     "leagueShortName": "NBA",
+     "team": {
+      "id": "5",
+      "uid": "s:40~l:46~t:5",
+      "abbreviation": "CLE",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/cle/cleveland-cavaliers",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/cle/cleveland-cavaliers",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/cle",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/cle",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/cleveland-cavaliers-tickets--sports-nba-basketball/performer/182?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/cle/cleveland-cavaliers",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/cle",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/cle",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/cle",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "isAllStar": false
+     }
+    },
+    "401910093": {
+     "id": "401910093",
+     "links": [
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401910093/warriors-cavaliers",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910093",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "now",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401910093",
+       "text": "Now",
+       "shortText": "Now",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "teamstats",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/matchup?gameId=401910093",
+       "text": "Team Stats",
+       "shortText": "Team Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/boxscore/_/gameId/401910093",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910093",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401910093",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "mobile",
+        "event"
+       ],
+       "href": "http://m.espn.com/nba/gamecast?gameId=401910093&action=summary",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910093",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "recap",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/recap?gameId=401910093",
+       "text": "Recap",
+       "shortText": "Recap",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "pbp",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/playbyplay/_/gameId/401910093",
+       "text": "Play-by-Play",
+       "shortText": "Play-by-Play",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "videos",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/video?gameId=401910093",
+       "text": "Videos",
+       "shortText": "Videos",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/odds/_/gameId/401910093",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/nba/odds/_/gameId/401910093",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "atVs": "vs",
+     "gameDate": "2026-12-13T01:00:00.000+00:00",
+     "score": "116-106",
+     "homeTeamId": "5",
+     "awayTeamId": "9",
+     "homeTeamScore": "106",
+     "awayTeamScore": "116",
+     "gameResult": "L",
+     "opponent": {
+      "id": "9",
+      "uid": "s:40~l:46~t:9",
+      "displayName": "Golden State Warriors",
+      "abbreviation": "GS",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/gs/golden-state-warriors",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:9&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/gs/golden-state-warriors",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:9&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/gs",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:9&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/gs",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/golden-state-warriors-tickets--sports-nba-basketball/performer/328?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/gs/golden-state-warriors",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/gs",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/gs",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/gs",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:9&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/gs.png"
+     },
+     "leagueName": "National Basketball Association",
+     "leagueAbbreviation": "NBA",
+     "leagueShortName": "NBA",
+     "team": {
+      "id": "5",
+      "uid": "s:40~l:46~t:5",
+      "abbreviation": "CLE",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/cle/cleveland-cavaliers",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/cle/cleveland-cavaliers",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/cle",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/cle",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/cleveland-cavaliers-tickets--sports-nba-basketball/performer/182?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/cle/cleveland-cavaliers",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/cle",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/cle",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/cle",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "isAllStar": false
+     }
+    },
+    "401937098": {
+     "id": "401937098",
+     "links": [
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937098",
+       "text": "Gamecast",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "now",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401937098",
+       "text": "Now",
+       "shortText": "Now",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "teamstats",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/matchup?gameId=401937098",
+       "text": "Team Stats",
+       "shortText": "Team Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/boxscore/_/gameId/401937098",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "boxscore",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937098",
+       "text": "Box Score",
+       "shortText": "Box Score",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/game/_/gameId/401937098",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "mobile",
+        "event"
+       ],
+       "href": "http://m.espn.com/nba/gamecast?gameId=401937098&action=summary",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "gamecast",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937098",
+       "text": "Gamecast",
+       "shortText": "Gamecast",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "recap",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/recap?gameId=401937098",
+       "text": "Recap",
+       "shortText": "Recap",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "pbp",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/playbyplay/_/gameId/401937098",
+       "text": "Play-by-Play",
+       "shortText": "Play-by-Play",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "videos",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/video?gameId=401937098",
+       "text": "Videos",
+       "shortText": "Videos",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/nba/odds/_/gameId/401937098",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en",
+       "rel": [
+        "odds",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/nba/odds/_/gameId/401937098",
+       "text": "Odds",
+       "shortText": "Odds",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "atVs": "vs",
+     "gameDate": "2026-12-06T23:00:00.000+00:00",
+     "score": "118-105",
+     "homeTeamId": "5",
+     "awayTeamId": "19",
+     "homeTeamScore": "105",
+     "awayTeamScore": "118",
+     "gameResult": "L",
+     "opponent": {
+      "id": "19",
+      "uid": "s:40~l:46~t:19",
+      "displayName": "Orlando Magic",
+      "abbreviation": "ORL",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/orl/orlando-magic",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:19&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/orl/orlando-magic",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:19&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/orl",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:19&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/orl",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/orlando-magic-tickets--sports-nba-basketball/performer/636?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/orl/orlando-magic",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/orl",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/orl",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/orl",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:19&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+      "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/orl.png"
+     },
+     "leagueName": "National Basketball Association",
+     "leagueAbbreviation": "NBA",
+     "leagueShortName": "NBA",
+     "team": {
+      "id": "5",
+      "uid": "s:40~l:46~t:5",
+      "abbreviation": "CLE",
+      "links": [
+       {
+        "language": "en",
+        "rel": [
+         "clubhouse",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers",
+        "text": "Clubhouse",
+        "shortText": "Clubhouse",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/roster/_/name/cle/cleveland-cavaliers",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "roster",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=roster",
+        "text": "Roster",
+        "shortText": "Roster",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/stats/_/name/cle/cleveland-cavaliers",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=stats",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/schedule/_/name/cle",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "schedule",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=scores",
+        "text": "Schedule",
+        "shortText": "Schedule",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "photos",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/photos/_/name/cle",
+        "text": "photos",
+        "shortText": "photos",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "tickets",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.vividseats.com/cleveland-cavaliers-tickets--sports-nba-basketball/performer/182?wsUser=717",
+        "text": "Tickets",
+        "shortText": "Tickets",
+        "isExternal": true,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "draftpicks",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/draft/teams/_/name/cle/cleveland-cavaliers",
+        "text": "Draft Picks",
+        "shortText": "Draft Picks",
+        "isExternal": false,
+        "isPremium": true
+       },
+       {
+        "language": "en",
+        "rel": [
+         "transactions",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/transactions/_/name/cle",
+        "text": "Transactions",
+        "shortText": "Transactions",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "injuries",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/injuries/_/name/cle",
+        "text": "Injuries",
+        "shortText": "Injuries",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "desktop",
+         "team"
+        ],
+        "href": "https://www.espn.com/nba/team/depth/_/name/cle",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en",
+        "rel": [
+         "depthchart",
+         "sportscenter",
+         "app",
+         "team"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:5&section=depthchart",
+        "text": "Depth Chart",
+        "shortText": "Depth Chart",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "isAllStar": false
+     }
+    }
+   }
+  }
+ }
+}

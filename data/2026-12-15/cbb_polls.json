@@ -1,0 +1,652 @@
+[
+ {
+  "name": "AP Top 25",
+  "headline": "2027 NCAA Basketball Rankings - AP Top 25 Week 7",
+  "date": "2026-12-14T08:00Z",
+  "ranks": [
+   {
+    "rank": 1,
+    "prev": 2,
+    "trend": "+1",
+    "team": "Illinois",
+    "team_id": "356",
+    "record": "10-1",
+    "points": 1486.0,
+    "fpv": 49
+   },
+   {
+    "rank": 2,
+    "prev": 3,
+    "trend": "+1",
+    "team": "Texas",
+    "team_id": "251",
+    "record": "11-0",
+    "points": 1438.0,
+    "fpv": 8
+   },
+   {
+    "rank": 3,
+    "prev": 1,
+    "trend": "-2",
+    "team": "Houston",
+    "team_id": "248",
+    "record": "11-1",
+    "points": 1290.0,
+    "fpv": 0
+   },
+   {
+    "rank": 4,
+    "prev": 4,
+    "trend": "-",
+    "team": "Michigan State",
+    "team_id": "127",
+    "record": "10-1",
+    "points": 1283.0,
+    "fpv": 0
+   },
+   {
+    "rank": 5,
+    "prev": 14,
+    "trend": "+9",
+    "team": "LSU",
+    "team_id": "99",
+    "record": "11-0",
+    "points": 1215.0,
+    "fpv": 3
+   },
+   {
+    "rank": 6,
+    "prev": 6,
+    "trend": "-",
+    "team": "Duke",
+    "team_id": "150",
+    "record": "8-2",
+    "points": 1199.0,
+    "fpv": 0
+   },
+   {
+    "rank": 7,
+    "prev": 9,
+    "trend": "+2",
+    "team": "Florida",
+    "team_id": "57",
+    "record": "9-2",
+    "points": 1082.0,
+    "fpv": 0
+   },
+   {
+    "rank": 8,
+    "prev": 10,
+    "trend": "+2",
+    "team": "Vanderbilt",
+    "team_id": "238",
+    "record": "11-0",
+    "points": 1076.0,
+    "fpv": 0
+   },
+   {
+    "rank": 9,
+    "prev": 12,
+    "trend": "+3",
+    "team": "UCLA",
+    "team_id": "26",
+    "record": "10-1",
+    "points": 979.0,
+    "fpv": 0
+   },
+   {
+    "rank": 10,
+    "prev": 11,
+    "trend": "+1",
+    "team": "Virginia",
+    "team_id": "258",
+    "record": "11-1",
+    "points": 971.0,
+    "fpv": 0
+   },
+   {
+    "rank": 11,
+    "prev": 13,
+    "trend": "+2",
+    "team": "Arizona",
+    "team_id": "12",
+    "record": "9-2",
+    "points": 893.0,
+    "fpv": 0
+   },
+   {
+    "rank": 12,
+    "prev": 5,
+    "trend": "-7",
+    "team": "Kansas",
+    "team_id": "2305",
+    "record": "9-2",
+    "points": 845.0,
+    "fpv": 0
+   },
+   {
+    "rank": 13,
+    "prev": 15,
+    "trend": "+2",
+    "team": "Indiana",
+    "team_id": "84",
+    "record": "12-0",
+    "points": 777.0,
+    "fpv": 0
+   },
+   {
+    "rank": 14,
+    "prev": 7,
+    "trend": "-7",
+    "team": "St. John's",
+    "team_id": "2599",
+    "record": "10-2",
+    "points": 686.0,
+    "fpv": 0
+   },
+   {
+    "rank": 15,
+    "prev": 22,
+    "trend": "+7",
+    "team": "USC",
+    "team_id": "30",
+    "record": "11-1",
+    "points": 662.0,
+    "fpv": 0
+   },
+   {
+    "rank": 16,
+    "prev": 20,
+    "trend": "+4",
+    "team": "UConn",
+    "team_id": "41",
+    "record": "7-3",
+    "points": 656.0,
+    "fpv": 0
+   },
+   {
+    "rank": 17,
+    "prev": 8,
+    "trend": "-9",
+    "team": "Texas Tech",
+    "team_id": "2641",
+    "record": "8-2",
+    "points": 583.0,
+    "fpv": 0
+   },
+   {
+    "rank": 18,
+    "prev": 25,
+    "trend": "+7",
+    "team": "Utah State",
+    "team_id": "328",
+    "record": "10-1",
+    "points": 463.0,
+    "fpv": 0
+   },
+   {
+    "rank": 19,
+    "prev": 16,
+    "trend": "-3",
+    "team": "Miami",
+    "team_id": "2390",
+    "record": "9-3",
+    "points": 402.0,
+    "fpv": 0
+   },
+   {
+    "rank": 20,
+    "prev": 21,
+    "trend": "+1",
+    "team": "Ole Miss",
+    "team_id": "145",
+    "record": "9-1",
+    "points": 366.0,
+    "fpv": 0
+   },
+   {
+    "rank": 21,
+    "prev": 24,
+    "trend": "+3",
+    "team": "Nebraska",
+    "team_id": "158",
+    "record": "10-1",
+    "points": 344.0,
+    "fpv": 0
+   },
+   {
+    "rank": 22,
+    "prev": 0,
+    "trend": "+4",
+    "team": "West Virginia",
+    "team_id": "277",
+    "record": "9-2",
+    "points": 188.0,
+    "fpv": 0
+   },
+   {
+    "rank": 23,
+    "prev": 0,
+    "trend": "+3",
+    "team": "Texas A&M",
+    "team_id": "245",
+    "record": "10-1",
+    "points": 182.0,
+    "fpv": 0
+   },
+   {
+    "rank": 24,
+    "prev": 19,
+    "trend": "-5",
+    "team": "BYU",
+    "team_id": "252",
+    "record": "9-2",
+    "points": 97.0,
+    "fpv": 0
+   },
+   {
+    "rank": 25,
+    "prev": 17,
+    "trend": "-8",
+    "team": "Tennessee",
+    "team_id": "2633",
+    "record": "8-3",
+    "points": 57.0,
+    "fpv": 0
+   }
+  ],
+  "others": [
+   {
+    "team": "TCU",
+    "points": 48.0
+   },
+   {
+    "team": "Louisville",
+    "points": 48.0
+   },
+   {
+    "team": "High Point",
+    "points": 47.0
+   },
+   {
+    "team": "Cincinnati",
+    "points": 26.0
+   },
+   {
+    "team": "Kentucky",
+    "points": 26.0
+   },
+   {
+    "team": "Creighton",
+    "points": 24.0
+   },
+   {
+    "team": "Iowa State",
+    "points": 18.0
+   },
+   {
+    "team": "Pittsburgh",
+    "points": 14.0
+   },
+   {
+    "team": "Seton Hall",
+    "points": 8.0
+   },
+   {
+    "team": "Oregon State",
+    "points": 6.0
+   },
+   {
+    "team": "Gonzaga",
+    "points": 5.0
+   },
+   {
+    "team": "Grand Canyon",
+    "points": 4.0
+   },
+   {
+    "team": "Alabama",
+    "points": 3.0
+   },
+   {
+    "team": "South Carolina",
+    "points": 1.0
+   },
+   {
+    "team": "Arkansas",
+    "points": 1.0
+   },
+   {
+    "team": "Auburn",
+    "points": 1.0
+   }
+  ],
+  "dropped": [
+   "Louisville",
+   "Pittsburgh"
+  ]
+ },
+ {
+  "name": "Coaches Poll",
+  "headline": "2027 NCAA Basketball Rankings - Coaches Poll Week 7",
+  "date": "2026-12-14T08:00Z",
+  "ranks": [
+   {
+    "rank": 1,
+    "prev": 2,
+    "trend": "+1",
+    "team": "Illinois",
+    "team_id": "356",
+    "record": "10-1",
+    "points": 792.0,
+    "fpv": 26
+   },
+   {
+    "rank": 2,
+    "prev": 3,
+    "trend": "+1",
+    "team": "Texas",
+    "team_id": "251",
+    "record": "11-0",
+    "points": 766.0,
+    "fpv": 6
+   },
+   {
+    "rank": 3,
+    "prev": 1,
+    "trend": "-2",
+    "team": "Houston",
+    "team_id": "248",
+    "record": "11-1",
+    "points": 698.0,
+    "fpv": 0
+   },
+   {
+    "rank": 4,
+    "prev": 4,
+    "trend": "-",
+    "team": "Michigan State",
+    "team_id": "127",
+    "record": "10-1",
+    "points": 677.0,
+    "fpv": 0
+   },
+   {
+    "rank": 5,
+    "prev": 7,
+    "trend": "+2",
+    "team": "Vanderbilt",
+    "team_id": "238",
+    "record": "11-0",
+    "points": 639.0,
+    "fpv": 0
+   },
+   {
+    "rank": 6,
+    "prev": 6,
+    "trend": "-",
+    "team": "Florida",
+    "team_id": "57",
+    "record": "9-2",
+    "points": 608.0,
+    "fpv": 0
+   },
+   {
+    "rank": 7,
+    "prev": 8,
+    "trend": "+1",
+    "team": "Duke",
+    "team_id": "150",
+    "record": "8-2",
+    "points": 595.0,
+    "fpv": 0
+   },
+   {
+    "rank": 8,
+    "prev": 16,
+    "trend": "+8",
+    "team": "LSU",
+    "team_id": "99",
+    "record": "11-0",
+    "points": 540.0,
+    "fpv": 0
+   },
+   {
+    "rank": 9,
+    "prev": 10,
+    "trend": "+1",
+    "team": "Virginia",
+    "team_id": "258",
+    "record": "11-1",
+    "points": 519.0,
+    "fpv": 0
+   },
+   {
+    "rank": 10,
+    "prev": 12,
+    "trend": "+2",
+    "team": "Arizona",
+    "team_id": "12",
+    "record": "9-2",
+    "points": 500.0,
+    "fpv": 0
+   },
+   {
+    "rank": 11,
+    "prev": 5,
+    "trend": "-6",
+    "team": "Kansas",
+    "team_id": "2305",
+    "record": "9-2",
+    "points": 471.0,
+    "fpv": 0
+   },
+   {
+    "rank": 12,
+    "prev": 13,
+    "trend": "+1",
+    "team": "UCLA",
+    "team_id": "26",
+    "record": "10-1",
+    "points": 449.0,
+    "fpv": 0
+   },
+   {
+    "rank": 13,
+    "prev": 14,
+    "trend": "+1",
+    "team": "Indiana",
+    "team_id": "84",
+    "record": "12-0",
+    "points": 430.0,
+    "fpv": 0
+   },
+   {
+    "rank": 14,
+    "prev": 18,
+    "trend": "+4",
+    "team": "UConn",
+    "team_id": "41",
+    "record": "7-3",
+    "points": 397.0,
+    "fpv": 0
+   },
+   {
+    "rank": 15,
+    "prev": 9,
+    "trend": "-6",
+    "team": "St. John's",
+    "team_id": "2599",
+    "record": "10-2",
+    "points": 374.0,
+    "fpv": 0
+   },
+   {
+    "rank": 16,
+    "prev": 11,
+    "trend": "-5",
+    "team": "Texas Tech",
+    "team_id": "2641",
+    "record": "8-2",
+    "points": 343.0,
+    "fpv": 0
+   },
+   {
+    "rank": 17,
+    "prev": 22,
+    "trend": "+5",
+    "team": "USC",
+    "team_id": "30",
+    "record": "11-1",
+    "points": 299.0,
+    "fpv": 0
+   },
+   {
+    "rank": 18,
+    "prev": 20,
+    "trend": "+2",
+    "team": "Nebraska",
+    "team_id": "158",
+    "record": "10-1",
+    "points": 238.0,
+    "fpv": 0
+   },
+   {
+    "rank": 19,
+    "prev": 15,
+    "trend": "-4",
+    "team": "Miami",
+    "team_id": "2390",
+    "record": "9-3",
+    "points": 205.0,
+    "fpv": 0
+   },
+   {
+    "rank": 20,
+    "prev": 23,
+    "trend": "+3",
+    "team": "Ole Miss",
+    "team_id": "145",
+    "record": "9-1",
+    "points": 199.0,
+    "fpv": 0
+   },
+   {
+    "rank": 21,
+    "prev": 25,
+    "trend": "+4",
+    "team": "Utah State",
+    "team_id": "328",
+    "record": "10-1",
+    "points": 197.0,
+    "fpv": 0
+   },
+   {
+    "rank": 22,
+    "prev": 25,
+    "trend": "+3",
+    "team": "Texas A&M",
+    "team_id": "245",
+    "record": "10-1",
+    "points": 108.0,
+    "fpv": 0
+   },
+   {
+    "rank": 23,
+    "prev": 21,
+    "trend": "-2",
+    "team": "BYU",
+    "team_id": "252",
+    "record": "9-2",
+    "points": 73.0,
+    "fpv": 0
+   },
+   {
+    "rank": 24,
+    "prev": 0,
+    "trend": "+2",
+    "team": "West Virginia",
+    "team_id": "277",
+    "record": "9-2",
+    "points": 53.0,
+    "fpv": 0
+   },
+   {
+    "rank": 25,
+    "prev": 19,
+    "trend": "-6",
+    "team": "Louisville",
+    "team_id": "97",
+    "record": "7-4",
+    "points": 52.0,
+    "fpv": 0
+   }
+  ],
+  "others": [
+   {
+    "team": "Tennessee",
+    "points": 40.0
+   },
+   {
+    "team": "Alabama",
+    "points": 31.0
+   },
+   {
+    "team": "Iowa State",
+    "points": 21.0
+   },
+   {
+    "team": "Cincinnati",
+    "points": 17.0
+   },
+   {
+    "team": "High Point",
+    "points": 14.0
+   },
+   {
+    "team": "Kentucky",
+    "points": 13.0
+   },
+   {
+    "team": "Pittsburgh",
+    "points": 10.0
+   },
+   {
+    "team": "Oregon State",
+    "points": 10.0
+   },
+   {
+    "team": "TCU",
+    "points": 7.0
+   },
+   {
+    "team": "Creighton",
+    "points": 6.0
+   },
+   {
+    "team": "NC State",
+    "points": 3.0
+   },
+   {
+    "team": "Grand Canyon",
+    "points": 2.0
+   },
+   {
+    "team": "Gonzaga",
+    "points": 2.0
+   },
+   {
+    "team": "South Carolina",
+    "points": 1.0
+   },
+   {
+    "team": "Seton Hall",
+    "points": 1.0
+   }
+  ],
+  "dropped": [
+   "Tennessee",
+   "Pittsburgh"
+  ]
+ }
+]
