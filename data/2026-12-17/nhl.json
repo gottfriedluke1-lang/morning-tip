@@ -1,0 +1,992 @@
+{
+ "schedule": {
+  "record": "15-12-7",
+  "last": [
+   {
+    "date": "2026-11-28T00:30Z",
+    "id": "401892807",
+    "name": "Winnipeg Jets at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "1",
+      "winner": false
+     },
+     {
+      "abbr": "WPG",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-11-29T00:30Z",
+    "id": "401892818",
+    "name": "New York Islanders at Philadelphia Flyers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "PHI",
+      "home": true,
+      "score": "1",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG2",
+     "NBC Sports Phil"
+    ]
+   },
+   {
+    "date": "2026-12-02T00:00Z",
+    "id": "401892833",
+    "name": "Florida Panthers at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "3",
+      "winner": false
+     },
+     {
+      "abbr": "FLA",
+      "home": false,
+      "score": "6",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "Scripps Sports",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-04T00:30Z",
+    "id": "401892847",
+    "name": "New York Islanders at Philadelphia Flyers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "PHI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Disney+",
+     "ESPN+",
+     "Hulu"
+    ]
+   },
+   {
+    "date": "2026-12-05T00:00Z",
+    "id": "401892855",
+    "name": "San Jose Sharks at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "SJ",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "NBC Sports BA",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-07T18:00Z",
+    "id": "401892877",
+    "name": "Colorado Avalanche at New York Islanders",
+    "status": "Final/SO",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "1",
+      "winner": false
+     },
+     {
+      "abbr": "COL",
+      "home": false,
+      "score": "2",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "NHL Net"
+    ]
+   },
+   {
+    "date": "2026-12-11T00:00Z",
+    "id": "401892899",
+    "name": "Calgary Flames at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "CGY",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-12T00:00Z",
+    "id": "401892907",
+    "name": "New York Islanders at Carolina Hurricanes",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "CAR",
+      "home": true,
+      "score": "3",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "CARNHL"
+    ]
+   },
+   {
+    "date": "2026-12-16T02:00Z",
+    "id": "401892940",
+    "name": "New York Islanders at Utah Mammoth",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "UTA",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Utah 16",
+     "Mammoth+"
+    ]
+   },
+   {
+    "date": "2026-12-17T02:00Z",
+    "id": "401892943",
+    "name": "New York Islanders at Colorado Avalanche",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "COL",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "KTVD-TV (My20)",
+     "KUSA-TV (9NEWS)"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-19T03:00Z",
+    "id": "401892960",
+    "name": "New York Islanders at Vegas Golden Knights",
+    "status": "12/18 - 10:00 PM EST",
+    "teams": [
+     {
+      "abbr": "VGK",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Scripps Sports"
+    ]
+   },
+   {
+    "date": "2026-12-21T00:00Z",
+    "id": "401892975",
+    "name": "New York Rangers at New York Islanders",
+    "status": "12/20 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYR",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG",
+     "MSG2"
+    ]
+   },
+   {
+    "date": "2026-12-23T00:00Z",
+    "id": "401892984",
+    "name": "Boston Bruins at New York Islanders",
+    "status": "12/22 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "BOS",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   },
+   {
+    "date": "2026-12-27T00:00Z",
+    "id": "401892995",
+    "name": "New York Islanders at Boston Bruins",
+    "status": "12/26 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "BOS",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   }
+  ]
+ },
+ "recent": [
+  {
+   "game": {
+    "date": "2026-12-16T02:00Z",
+    "id": "401892940",
+    "name": "New York Islanders at Utah Mammoth",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "UTA",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Utah 16",
+     "Mammoth+"
+    ]
+   },
+   "headline": "Islanders halt 4-game losing streak by beating the Mammoth 3-2 in overtime",
+   "recap": "SALT LAKE CITY -- — Bo Horvat scored with 1:55 remaining in overtime after tying the game in the third period as the New York Islanders snapped a four-game skid with a 3-2 victory over the Utah Mammoth on Tuesday night. Horvat scored the winner, his 13th of the season, on a wrist shot. Matthew Schaefer and Emil Heineman assisted on the goal. Horvat's goal at 8:56 of the second, off assists from Mathew Barzal and Schaefer, tied the game at 2. Brayden Schenn also scored for the Islanders, opening the scoring at 1:24 of the first period. Ilya Sorokin stopped 27 shots in the win for the Islanders, who had lost five of their last six games. Nick Schmaltz and Anders Lee scored for the Mammoth, who had their three-game winning streak halted. Sebastian Cossa made 24 saves. The Mammoth were scoreless on three power-play chances. Up next Islanders: At the Colorado Avalanche on Wednesday. Mammoth: Host the Carolina Hurricanes on Thursday. ------ See AP’s full NHL coverage here ------ The Associated Press created this story using technology provided by Data Skrive and data from Sportradar .",
+   "videos": [
+    {
+     "title": "New York Islanders vs. Utah Mammoth: Game Highlights",
+     "url": "https://www.espn.com/video/clip/_/id/50795743/game-highlights"
+    },
+    {
+     "title": "Brayden Schenn lights the lamp",
+     "url": "https://www.espn.com/video/clip/_/id/50794361/brayden-schenn-lights-lamp"
+    },
+    {
+     "title": "Anders Lee scores goal for Mammoth … without a stick",
+     "url": "https://www.espn.com/video/clip/_/id/50794947/anders-lee-scores-goal-mammoth-stick"
+    }
+   ]
+  },
+  {
+   "game": {
+    "date": "2026-12-17T02:00Z",
+    "id": "401892943",
+    "name": "New York Islanders at Colorado Avalanche",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "COL",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "KTVD-TV (My20)",
+     "KUSA-TV (9NEWS)"
+    ]
+   },
+   "headline": "Nicolas Roy has 1st NHL hat trick as Avalanche beat the Islanders 5-3",
+   "recap": "DENVER -- — Nicolas Roy had his first NHL hat trick, Cale Makar added three assists in his 500th game and the Colorado Avalanche beat the New York Islanders 5-3 on Wednesday night. It was a contest that saw Islanders goaltender Semyon Varlamov receive a major for slashing Nazem Kadri in the third period and get sent to the locker room. He was replaced in net by Ilya Sorokin . Parker Kelly and Artturi Lehkonen also scored for the Avalanche, who broke out of a mini-funk in which they went 0-2-1. Ilya Nabokov stopped 29 shots. Makar has 542 points through 500 games — the fourth-most by a defenseman, trailing only Bobby Orr (670), Paul Coffey (637) and Denis Potvin (545). Matias Maccelli , Jean-Gabriel Pageau and Matthew Kessel scored as the Islanders saw their streak of recording a point in a franchise-record 11 road games come to an end. They won 3-2 in overtime the night before in Utah. Varlamov was incensed after Kadri crashed into him. The goaltender swung his stick and hit Kadri in the shoulder/face, starting a brawl behind the net. Kadri went to the box for roughing and slashing, while Scott Mayfield received a 10-minute misconduct. Varlamov was done for the night. Before his exit, Varlamov made 28 saves against his former team. He spent eight years with Colorado and has the second-most wins in franchise history (183). Kessel's goal with 6:01 remaining drew the Islanders to 4-3. New York went a power play with 2:49 left but couldn't capitalize. Lehkonen sealed the win with an empty-net tally with 31.2 seconds left. Matthew Schaefer set up Maccelli's first-period goal for his 56th career assist. He's tied with Ray Bourque for the fourth-most assists by a teen defenseman in league history. Schaefer doesn't turn 20 until next September. Up next Islanders: At Vegas on Friday night. Avalanche: Host Carolina on Friday night. ------ See AP’s full NHL coverage here",
+   "videos": [
+    {
+     "title": "Matias Maccelli nets goal for Islanders",
+     "url": "https://www.espn.com/video/clip/_/id/50805004/matias-maccelli-nets-goal-islanders"
+    },
+    {
+     "title": "Martin Necas scores power-play goal vs. Islanders",
+     "url": "https://www.espn.com/video/clip/_/id/50805166/martin-necas-scores-power-play-goal-vs-islanders"
+    },
+    {
+     "title": "Nicolas Roy lights the lamp",
+     "url": "https://www.espn.com/video/clip/_/id/50805579/nicolas-roy-lights-lamp"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-17T10:11:32Z",
+   "type": "Preview",
+   "headline": "Golden Knights take losing streak into home matchup against the Islanders",
+   "description": "New York Islanders (15-12-7, in the Metropolitan Division) vs. Vegas Golden Knights (19-8-8, in the Pacific Division)",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/preview?gameId=401892960",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-17T05:16:34Z",
+   "type": "Media",
+   "headline": "New York Islanders vs. Colorado Avalanche: Game Highlights",
+   "description": "New York Islanders vs. Colorado Avalanche: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50806545/game-highlights",
+   "story_id": "50806545"
+  },
+  {
+   "published": "2026-12-17T05:06:32Z",
+   "type": "Recap",
+   "headline": "Nicolas Roy has 1st NHL hat trick as Avalanche beat the Islanders 5-3",
+   "description": "— Nicolas Roy had his first NHL hat trick, Cale Makar added three assists in his 500th game and the Colorado Avalanche beat the New York Islanders 5-3 on Wednesday night.",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/recap?gameId=401892943",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-16T19:24:32Z",
+   "type": "Preview",
+   "headline": "New York visits Colorado after Horvat's 2-goal game",
+   "description": "New York Islanders (15-11-7, in the Metropolitan Division) vs. Colorado Avalanche (20-9-4, in the Central Division)",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/preview?gameId=401892943",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-16T11:08:18Z",
+   "type": "Story",
+   "headline": "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games",
+   "description": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nhl/story/_/id/50790133/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+   "story_id": "50790133",
+   "story": {
+    "headline": "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games",
+    "byline": "ESPN staff",
+    "published": "2026-12-16T11:08:18Z",
+    "text": "Following an 11-game NHL schedule Tuesday, it's decidedly less busy Wednesday, with just four games on tap. The Rangers hit Philly as their Metro-heavy schedule continues, while the Islanders reunite with old teammate Brock Nelson in Denver, and the game of the night might be the late one with the Sharks visiting the Golden Knights in Vegas. Read on for a look at what you need to know for each of the games, including betting info and broadcast details. Odds are provided by DraftKings and subject to change. New York Rangers at Philadelphia Flyers 7:30 p.m. ET (TNT) | PHI -148, O/U: 5.5 Throughout each team's 84-game schedule, there are four games against each divisional opponent. The Rangers are experiencing the Metro-heaviness of their schedule lately. Including Tuesday's win against the Devils, the Rangers played four of their past five games against divisional opponents, and Wednesday's matchup will make it five out of six. As play begins Wednesday, the Rangers are the Metro's No. 3 seed, with 38 points through 34 games. That gives them a one-point cushion on the Islanders and two on the Capitals, while the Flyers are eight points back. The Rangers won the first game in the season series between the teams on Nov. 5 in Manhattan, and the Flyers will need to start stringing wins together if they're going to make a run -- they enter this game having won their last two. Adam Fox continues a strong bounce-back campaign for the Blueshirts, and leads them in scoring, while Matvei Michkov is atop Philly's leaderboard. New York Islanders at Colorado Avalanche 9 p.m. ET (ESPN+) | COL -238, O/U: 6.5 Two players that have been key to Colorado's recent success have a backstory with the Islanders: Devon Toews ( traded in 2020 ) and Brock Nelson ( traded in 2025 ). Calum Ritchie -- who came over in the Nelson deal -- is still getting his feet under him for the Isles. But beyond the familiarity between those particular players and their former teammates, this game will be a showcase for two of the league's best playmaking defensemen. Colorado's Cale Makar has multiple Norris Trophy wins (2022, 2025), while New York's Matthew Schaefer was the unanimous winner of the Calder Trophy last season, and looks like he'll be a Norris contender before too long. And if that wasn't enough, the first game between these teams was a thriller. The Avs won 2-1, but required a shootout to do so. Will this showdown be as close? Vancouver Canucks at Anaheim Ducks 9 p.m. ET (ESPN+) | ANA -265, O/U: 6.5 This season, seeing the Canucks on the schedule typically meant good things for opponents, whether those opponents were looking to break a losing streak or extend a winning one. The Ducks, however, are making things interesting in their games vs. Vancouver, despite being winning enough of their other games to be third in the Pacific entering Wednesday's action. The Canucks won the first matchup of the season series 6-5 in OT on Oct. 27, and the Ducks won 5-4 in Game 2 on Nov. 3. Will this contest be as close as the other two? San Jose Sharks at Vegas Golden Knights 10 p.m. ET (TNT) | VGK -245, O/U: 6.5 The Golden Knights are one of the teams ahead of the Ducks in the Pacific, and they are showing no significant signs of a Stanley Cup Final hangover, with 45 points through 34 games. On the other side, the Sharks have fallen a bit behind expectations, with 35 points through 37 games, as many projected them to return to the playoffs this season. That may still transpire, and e",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-16T05:15:32Z",
+   "type": "Recap",
+   "headline": "Islanders halt 4-game losing streak by beating the Mammoth 3-2 in overtime",
+   "description": "— Bo Horvat scored with 1:55 remaining in overtime after tying the game in the third period as the New York Islanders snapped a four-game skid with a 3-2 victory over the Utah Mammoth on Tuesday night.",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/recap?gameId=401892940",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-16T04:54:38Z",
+   "type": "Media",
+   "headline": "New York Islanders vs. Utah Mammoth: Game Highlights",
+   "description": "New York Islanders vs. Utah Mammoth: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50795743/game-highlights",
+   "story_id": "50795743"
+  },
+  {
+   "published": "2026-12-15T15:45:01Z",
+   "type": "Story",
+   "headline": "NHL Awards Watch: Cole Hutson-mania has arrived",
+   "description": "Our panel of PHWA voters identify their finalists for all the awards, with some tight races in a few spots.",
+   "byline": "Greg Wyshynski",
+   "url": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke",
+   "story_id": "50780742",
+   "story": {
+    "headline": "NHL Awards Watch: Cole Hutson-mania has arrived",
+    "byline": "Greg Wyshynski",
+    "published": "2026-12-15T15:45:01Z",
+    "text": "One of the thrills of NHL Awards Watch is when a race gets turned upside down in a month's span, as a player who didn't make the top three suddenly becomes a favorite to win. Which is to say that Washington Capitals rookie defenseman Cole Hutson is on another level right now. Meanwhile, Edmonton Oilers star Connor McDavid has also found another level in his MVP campaign. Welcome to the NHL Awards Watch for December. We've polled a wide selection of Professional Hockey Writers Association voters anonymously to get a sense of where the wind is blowing for the current leaders. We've made sure it's a cross section from the entire league, trying to gain as many perspectives as possible. Keep in mind that the PHWA votes for the Hart, Norris, Calder, Selke and Lady Byng finalists, broadcasters vote for the Jack Adams and general managers vote for the Vezina. All stats are from Hockey-Reference.com , Natural Stat Trick and Evolving Hockey . Jump ahead: Ross | Richard | Hart Norris | Selke | Vezina Calder | Byng | Adams Art Ross Trophy (points leader) Click here for the updated point-scoring standings . Maurice 'Rocket' Richard Trophy Click here for the updated goal-scoring standings . Hart Trophy (MVP) Leader: Connor McDavid , Edmonton Oilers Finalists: Jack Hughes , New Jersey Devils ; Kirill Kaprizov , Minnesota Wild As one McDavid voter put it: \"Can we award this one at Christmas and get it over with?\" Like Thanos, McDavid winning the Hart Trophy feels inevitable. What was almost a unanimous decision from the voters we polled last month now finds McDavid owning every first-place vote for the Hart Trophy on this month's ballots. \"There is no other answer. He's playing insane,\" another voter declared. \"By a landslide,\" another quipped. It would be his fourth NHL MVP honor, to go along with that Conn Smythe Trophy he won while falling short of the Stanley Cup in 2024. Entering Monday night, McDavid had a 15-point lead over teammate Leon Draisaitl in the NHL scoring race. Visions of a 200-point season have faded, but McDavid is still projected to finish with over 160 points this season per Stathletes. That would be the highest individual point total since Mario Lemieux's 161 in 1995-96. Edmonton continues to hover around the top of the league standings while building a sizable lead in the Pacific. \"I'm not even willing to entertain anyone else right now,\" another voter concluded. \"This is really not a discussion. There is a giant gap.\" \"I'm convinced that McDavid is not of this Earth and actually comes from some kind of Monstars-like hockey universe,\" another joked. Kaprizov earned first-place support last month, as he leads the Wild in goals and has a 14-point advantage over teammate Matt Boldy . The Wild continue their astonishing season, and Kaprizov is a big reason why. Based on his placement down the ballots, he is the clear second choice to McDavid at the moment -- although he had a recent injury interruption in his campaign. Nathan MacKinnon , who received first-place support last month, did not appear on any ballots. Out of sight, out of mind: Despite a 1.50 points-per-game average in 20 contests this season, MacKinnon hasn't played since No. 12 because of injury. A number of other players were in the mix as runners-up to McDavid, but Hughes was mentioned most prominently. The Devils star has played in all 33 of their games and leads the team with 48 points -- 15 more than their second-leading scorer. New Jersey is the league's most torr",
+    "embedded_posts": []
+   }
+  }
+ ],
+ "standings_east": [
+  {
+   "team": "CAR",
+   "div": "M",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 33,
+   "w": 26,
+   "l": 4,
+   "otl": 3,
+   "pts": 55,
+   "pct": 0.833,
+   "rw": 23,
+   "gf": 138,
+   "ga": 69,
+   "l10": "9-1-0",
+   "streak": "W5"
+  },
+  {
+   "team": "NJD",
+   "div": "M",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 34,
+   "w": 25,
+   "l": 9,
+   "otl": 0,
+   "pts": 50,
+   "pct": 0.735,
+   "rw": 19,
+   "gf": 141,
+   "ga": 97,
+   "l10": "9-1-0",
+   "streak": "L1"
+  },
+  {
+   "team": "OTT",
+   "div": "A",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 36,
+   "w": 22,
+   "l": 9,
+   "otl": 5,
+   "pts": 49,
+   "pct": 0.681,
+   "rw": 19,
+   "gf": 116,
+   "ga": 97,
+   "l10": "6-2-2",
+   "streak": "OT2"
+  },
+  {
+   "team": "FLA",
+   "div": "A",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 35,
+   "w": 20,
+   "l": 10,
+   "otl": 5,
+   "pts": 45,
+   "pct": 0.643,
+   "rw": 17,
+   "gf": 115,
+   "ga": 101,
+   "l10": "6-2-2",
+   "streak": "OT2"
+  },
+  {
+   "team": "TBL",
+   "div": "A",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 33,
+   "w": 18,
+   "l": 11,
+   "otl": 4,
+   "pts": 40,
+   "pct": 0.606,
+   "rw": 16,
+   "gf": 104,
+   "ga": 101,
+   "l10": "3-5-2",
+   "streak": "L1"
+  },
+  {
+   "team": "MTL",
+   "div": "A",
+   "div_seq": 4,
+   "wc_seq": 1,
+   "gp": 35,
+   "w": 17,
+   "l": 12,
+   "otl": 6,
+   "pts": 40,
+   "pct": 0.571,
+   "rw": 12,
+   "gf": 101,
+   "ga": 104,
+   "l10": "3-5-2",
+   "streak": "W2"
+  },
+  {
+   "team": "BOS",
+   "div": "A",
+   "div_seq": 5,
+   "wc_seq": 2,
+   "gp": 33,
+   "w": 19,
+   "l": 13,
+   "otl": 1,
+   "pts": 39,
+   "pct": 0.591,
+   "rw": 14,
+   "gf": 115,
+   "ga": 100,
+   "l10": "4-6-0",
+   "streak": "W1"
+  },
+  {
+   "team": "NYR",
+   "div": "M",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 35,
+   "w": 18,
+   "l": 15,
+   "otl": 2,
+   "pts": 38,
+   "pct": 0.543,
+   "rw": 17,
+   "gf": 99,
+   "ga": 108,
+   "l10": "5-4-1",
+   "streak": "L1"
+  },
+  {
+   "team": "BUF",
+   "div": "A",
+   "div_seq": 6,
+   "wc_seq": 3,
+   "gp": 34,
+   "w": 16,
+   "l": 13,
+   "otl": 5,
+   "pts": 37,
+   "pct": 0.544,
+   "rw": 11,
+   "gf": 108,
+   "ga": 113,
+   "l10": "6-3-1",
+   "streak": "W3"
+  },
+  {
+   "team": "NYI",
+   "div": "M",
+   "div_seq": 4,
+   "wc_seq": 4,
+   "gp": 34,
+   "w": 15,
+   "l": 12,
+   "otl": 7,
+   "pts": 37,
+   "pct": 0.544,
+   "rw": 11,
+   "gf": 98,
+   "ga": 99,
+   "l10": "3-5-2",
+   "streak": "L1"
+  },
+  {
+   "team": "WSH",
+   "div": "M",
+   "div_seq": 5,
+   "wc_seq": 5,
+   "gp": 31,
+   "w": 18,
+   "l": 13,
+   "otl": 0,
+   "pts": 36,
+   "pct": 0.581,
+   "rw": 16,
+   "gf": 115,
+   "ga": 103,
+   "l10": "8-2-0",
+   "streak": "W5"
+  },
+  {
+   "team": "PHI",
+   "div": "M",
+   "div_seq": 6,
+   "wc_seq": 6,
+   "gp": 36,
+   "w": 13,
+   "l": 17,
+   "otl": 6,
+   "pts": 32,
+   "pct": 0.444,
+   "rw": 11,
+   "gf": 96,
+   "ga": 116,
+   "l10": "4-6-0",
+   "streak": "W3"
+  },
+  {
+   "team": "PIT",
+   "div": "M",
+   "div_seq": 7,
+   "wc_seq": 7,
+   "gp": 34,
+   "w": 14,
+   "l": 18,
+   "otl": 2,
+   "pts": 30,
+   "pct": 0.441,
+   "rw": 7,
+   "gf": 105,
+   "ga": 116,
+   "l10": "7-3-0",
+   "streak": "W2"
+  },
+  {
+   "team": "TOR",
+   "div": "A",
+   "div_seq": 7,
+   "wc_seq": 8,
+   "gp": 35,
+   "w": 12,
+   "l": 17,
+   "otl": 6,
+   "pts": 30,
+   "pct": 0.429,
+   "rw": 10,
+   "gf": 103,
+   "ga": 117,
+   "l10": "4-3-3",
+   "streak": "OT1"
+  },
+  {
+   "team": "CBJ",
+   "div": "M",
+   "div_seq": 8,
+   "wc_seq": 9,
+   "gp": 32,
+   "w": 14,
+   "l": 17,
+   "otl": 1,
+   "pts": 29,
+   "pct": 0.453,
+   "rw": 8,
+   "gf": 83,
+   "ga": 103,
+   "l10": "5-4-1",
+   "streak": "L3"
+  },
+  {
+   "team": "DET",
+   "div": "A",
+   "div_seq": 8,
+   "wc_seq": 10,
+   "gp": 33,
+   "w": 11,
+   "l": 17,
+   "otl": 5,
+   "pts": 27,
+   "pct": 0.409,
+   "rw": 9,
+   "gf": 85,
+   "ga": 105,
+   "l10": "3-5-2",
+   "streak": "W1"
+  }
+ ],
+ "skaters": [
+  {
+   "name": "Bo Horvat",
+   "gp": 34,
+   "g": 13,
+   "a": 16,
+   "p": 29,
+   "pm": -4,
+   "ppg": 5,
+   "toi_min": 20.9
+  },
+  {
+   "name": "Matthew Schaefer",
+   "gp": 34,
+   "g": 9,
+   "a": 20,
+   "p": 29,
+   "pm": -5,
+   "ppg": 1,
+   "toi_min": 27.0
+  },
+  {
+   "name": "Simon Holmstrom",
+   "gp": 34,
+   "g": 11,
+   "a": 11,
+   "p": 22,
+   "pm": 5,
+   "ppg": 1,
+   "toi_min": 18.3
+  },
+  {
+   "name": "Brayden Schenn",
+   "gp": 34,
+   "g": 8,
+   "a": 13,
+   "p": 21,
+   "pm": -5,
+   "ppg": 1,
+   "toi_min": 16.3
+  },
+  {
+   "name": "Matias Maccelli",
+   "gp": 25,
+   "g": 4,
+   "a": 11,
+   "p": 15,
+   "pm": 1,
+   "ppg": 0,
+   "toi_min": 15.0
+  },
+  {
+   "name": "Victor Eklund",
+   "gp": 34,
+   "g": 9,
+   "a": 6,
+   "p": 15,
+   "pm": 0,
+   "ppg": 2,
+   "toi_min": 14.7
+  },
+  {
+   "name": "Emil Heineman",
+   "gp": 34,
+   "g": 4,
+   "a": 10,
+   "p": 14,
+   "pm": 13,
+   "ppg": 0,
+   "toi_min": 15.4
+  },
+  {
+   "name": "Jean-Gabriel Pageau",
+   "gp": 31,
+   "g": 3,
+   "a": 9,
+   "p": 12,
+   "pm": -2,
+   "ppg": 0,
+   "toi_min": 15.5
+  },
+  {
+   "name": "Anthony Duclair",
+   "gp": 26,
+   "g": 7,
+   "a": 4,
+   "p": 11,
+   "pm": -9,
+   "ppg": 1,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Ondrej Palat",
+   "gp": 34,
+   "g": 5,
+   "a": 5,
+   "p": 10,
+   "pm": -3,
+   "ppg": 0,
+   "toi_min": 13.1
+  },
+  {
+   "name": "Tony DeAngelo",
+   "gp": 33,
+   "g": 3,
+   "a": 7,
+   "p": 10,
+   "pm": -6,
+   "ppg": 0,
+   "toi_min": 18.5
+  },
+  {
+   "name": "Mathew Barzal",
+   "gp": 16,
+   "g": 3,
+   "a": 7,
+   "p": 10,
+   "pm": 1,
+   "ppg": 1,
+   "toi_min": 18.0
+  },
+  {
+   "name": "Kyle Palmieri",
+   "gp": 23,
+   "g": 4,
+   "a": 5,
+   "p": 9,
+   "pm": 2,
+   "ppg": 0,
+   "toi_min": 16.1
+  },
+  {
+   "name": "Logan Stanley",
+   "gp": 31,
+   "g": 1,
+   "a": 8,
+   "p": 9,
+   "pm": 4,
+   "ppg": 0,
+   "toi_min": 20.7
+  },
+  {
+   "name": "Matthew Kessel",
+   "gp": 23,
+   "g": 1,
+   "a": 6,
+   "p": 7,
+   "pm": 2,
+   "ppg": 0,
+   "toi_min": 14.4
+  },
+  {
+   "name": "Casey Cizikas",
+   "gp": 34,
+   "g": 2,
+   "a": 4,
+   "p": 6,
+   "pm": 6,
+   "ppg": 0,
+   "toi_min": 12.2
+  }
+ ],
+ "goalies": [
+  {
+   "name": "Semyon Varlamov",
+   "gp": 12,
+   "rec": "2-4-4",
+   "sv": 0.896,
+   "gaa": 2.94
+  },
+  {
+   "name": "Ilya Sorokin",
+   "gp": 24,
+   "rec": "13-8-3",
+   "sv": 0.917,
+   "gaa": 2.43
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "news": [],
+ "league_news": [
+  {
+   "published": "2026-12-17T00:28:19Z",
+   "type": "HeadlineNews",
+   "headline": "Dodgers owner told two of his companies no longer under investigation",
+   "description": "Dodgers owner Mark Walter, at the center of a probe over billions in alleged self-dealing, was told two of his companies are no longer under federal investigation.",
+   "byline": "Alden Gonzalez",
+   "url": "https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated",
+   "story_id": "50801424"
+  },
+  {
+   "published": "2026-12-16T19:31:39Z",
+   "type": "HeadlineNews",
+   "headline": "Paul Skenes says extension with Pirates not 'off the board'",
+   "description": "After saying he hasn't engaged with the Pirates about a new contract for over two years, Paul Skenes said he hasn't ruled out a long-term extension with the team.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board",
+   "story_id": "50801161"
+  },
+  {
+   "published": "2026-12-16T18:46:44Z",
+   "type": "Media",
+   "headline": "Skenes to McAfee: An MLB salary cap would decimate free agency",
+   "description": "Skenes to McAfee: An MLB salary cap would decimate free agency",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50800639/mlb-salary-cap-decimate-free-agency",
+   "story_id": "50800639"
+  },
+  {
+   "published": "2026-12-16T11:44:59Z",
+   "type": "Story",
+   "headline": "State of NL West: Best move, biggest need, who's on the rise and more",
+   "description": "As our weeklong series continues, we dive into a division that has been won by L.A. 13 of the past 14 years.",
+   "byline": "Alden Gonzalez",
+   "url": "https://www.espn.com/mlb/story/_/id/50780270/nl-west-dodgers-padres-giants-diamondbacks-rockies",
+   "story_id": "50780270"
+  },
+  {
+   "published": "2026-12-16T18:12:01Z",
+   "type": "Story",
+   "headline": "Kiley McDaniel's 2026 MLB All-Prospect Team",
+   "description": "Which minor leaguers stood out most this season? Let's go around the diamond.",
+   "byline": "Kiley McDaniel",
+   "url": "https://www.espn.com/mlb/story/_/id/50781417/all-prospect-team-top-minor-leaguers",
+   "story_id": "50781417"
+  },
+  {
+   "published": "2026-12-16T12:19:24Z",
+   "type": "HeadlineNews",
+   "headline": "Poll: Most baseball fans think salary caps are important for level playing field",
+   "description": "Major League Baseball owners aren't the only ones who believe their sport needs to get its finances in order. A significant chunk of the game's fanbase does too, according to a new poll.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50797691/poll-most-mlb-fans-think-salary-cap-important-level-playing-field",
+   "story_id": "50797691"
+  },
+  {
+   "published": "2026-12-16T21:12:07Z",
+   "type": "Story",
+   "headline": "MLB labor battle: Latest updates, full coverage on CBA, salary cap, more",
+   "description": "We tackle the toughest questions and burning issues as the owners and players negotiate on a new CBA.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/mlb/story/_/id/49425027/mlb-labor-cba-owners-players-union-salary-cap-draft-proposals-mlbpa-negotiations-latest-updates",
+   "story_id": "49425027"
+  }
+ ]
+}
