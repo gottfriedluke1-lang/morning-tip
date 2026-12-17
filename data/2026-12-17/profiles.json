@@ -1,0 +1,825 @@
+{
+ "https://www.sports-reference.com/cbb/coaches/sean-miller-1.html": {
+  "name": "Sean Miller",
+  "sub": "Head coach · Texas",
+  "facts": [
+   [
+    "Record",
+    "12-0"
+   ],
+   [
+    "Torvik",
+    "#15 · offense #24 · defense #16"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/andreas-holst-1.html": {
+  "name": "Andreas Holst",
+  "sub": "Forward · Freshman · Florida International Panthers",
+  "facts": [
+   [
+    "Size",
+    "7' 0\" / 200 lbs"
+   ],
+   [
+    "From",
+    "Copenhagen, Denmark"
+   ],
+   [
+    "2026-27",
+    "7.8 pts · 1.7 reb · 0.1 ast · 53.1 FG% · 51.2 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "16 pts, 4 reb, 0 ast, 6-12 FG, 4-10 3PT in 20 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/luke-almodovar-1.html": {
+  "name": "Luke Almodovar",
+  "sub": "Guard · Senior · Memphis Tigers",
+  "facts": [
+   [
+    "Size",
+    "6' 3\" / 195 lbs"
+   ],
+   [
+    "From",
+    "Noblesville, IN"
+   ],
+   [
+    "2026-27",
+    "15.7 pts · 2.8 reb · 0.8 ast · 48.2 FG% · 40.0 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "22 pts, 3 reb, 1 ast, 7-19 FG, 4-11 3PT in 36 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/johnny-dawkins-1.html": {
+  "name": "Johnny Dawkins",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/players/trey-beamer-1.html": {
+  "name": "Trey Beamer",
+  "sub": "Guard · Freshman · Florida International Panthers",
+  "facts": [
+   [
+    "Size",
+    "6' 1\" / 160 lbs"
+   ],
+   [
+    "From",
+    "Martinsville, VA"
+   ],
+   [
+    "2026-27",
+    "21.3 pts · 3.5 reb · 3.4 ast · 47.3 FG% · 24.6 3P% (11 gp)"
+   ],
+   [
+    "Last night",
+    "20 pts, 4 reb, 5 ast, 8-18 FG, 2-8 3PT in 33 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/matas-vokietaitis-1.html": {
+  "name": "Matas Vokietaitis",
+  "sub": "Center · Junior · Texas Longhorns",
+  "facts": [
+   [
+    "Size",
+    "7' 0\" / 255 lbs"
+   ],
+   [
+    "From",
+    "Marijampole, Lithuania"
+   ],
+   [
+    "2026-27",
+    "19.3 pts · 9.5 reb · 0.8 ast · 66.1 FG% · 0.0 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "27 pts, 13 reb, 0 ast, 8-14 FG, 0-0 3PT in 30 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/ross-hodge-1.html": {
+  "name": "Ross Hodge",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/players/marcus-spears-jr-1.html": {
+  "name": "Marcus Spears Jr.",
+  "sub": "Forward · Freshman · Texas Longhorns",
+  "facts": [
+   [
+    "Size",
+    "6' 9\" / 206 lbs"
+   ],
+   [
+    "From",
+    "Frisco, TX"
+   ],
+   [
+    "2026-27",
+    "10.8 pts · 4.1 reb · 1.0 ast · 58.4 FG% · 40.0 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "15 pts, 2 reb, 1 ast, 5-10 FG, 1-3 3PT in 23 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/tylik-weeks-1.html": {
+  "name": "Tylik Weeks",
+  "sub": "Forward · Senior · Memphis Tigers",
+  "facts": [
+   [
+    "Size",
+    "6' 7\" / 225 lbs"
+   ],
+   [
+    "From",
+    "New York, NY"
+   ],
+   [
+    "2026-27",
+    "13.8 pts · 4.6 reb · 3.0 ast · 41.9 FG% · 34.5 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "18 pts, 12 reb, 3 ast, 7-17 FG, 1-2 3PT in 38 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/jerald-colonel-1.html": {
+  "name": "Jerald Colonel",
+  "sub": "Forward · Senior · Florida International Panthers",
+  "facts": [
+   [
+    "Size",
+    "6' 9\" / 200 lbs"
+   ],
+   [
+    "From",
+    "Savannah, GA"
+   ],
+   [
+    "2025-26",
+    "5.0 pts · 7.3 reb · 1.3 ast · 50.4 FG% · 0.0 3P% (34 gp)"
+   ],
+   [
+    "Last night",
+    "12 pts, 9 reb, 1 ast, 6-7 FG, 0-0 3PT in 28 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/miles-sadler-1.html": {
+  "name": "Miles Sadler",
+  "sub": "Guard · Freshman · West Virginia Mountaineers",
+  "facts": [
+   [
+    "Size",
+    "6' 0\" / 170 lbs"
+   ],
+   [
+    "From",
+    "Brampton, ON"
+   ],
+   [
+    "2026-27",
+    "17.6 pts · 2.4 reb · 5.8 ast · 40.9 FG% · 24.4 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "21 pts, 3 reb, 10 ast, 7-16 FG, 3-7 3PT in 36 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/dior-johnson-1.html": {
+  "name": "Dior Johnson",
+  "sub": "Guard · Senior · UCF Knights",
+  "facts": [
+   [
+    "Size",
+    "6' 3\" / 190 lbs"
+   ],
+   [
+    "From",
+    "Kingston, NY"
+   ],
+   [
+    "2026-27",
+    "26.4 pts · 3.9 reb · 2.8 ast · 50.2 FG% · 42.6 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "20 pts, 2 reb, 1 ast, 5-16 FG, 2-7 3PT in 33 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/jai-lucas-1.html": {
+  "name": "Jai Lucas",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/jake-morton-2.html": {
+  "name": "Jake Morton",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/rick-barnes-1.html": {
+  "name": "Rick Barnes",
+  "sub": "Head coach · Tennessee",
+  "facts": [
+   [
+    "Record",
+    "9-3"
+   ],
+   [
+    "Torvik",
+    "#30 · offense #45 · defense #24"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/martin-somerville-1.html": {
+  "name": "Martin Somerville",
+  "sub": "Guard · Junior · West Virginia Mountaineers",
+  "facts": [
+   [
+    "Size",
+    "6' 3\" / 185 lbs"
+   ],
+   [
+    "From",
+    "Bowie, MD"
+   ],
+   [
+    "2026-27",
+    "7.9 pts · 1.9 reb · 1.7 ast · 47.2 FG% · 44.9 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "16 pts, 3 reb, 3 ast, 3-3 FG, 3-3 3PT in 28 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/brenen-lorient-1.html": {
+  "name": "Brenen Lorient",
+  "sub": "Forward · Senior · West Virginia Mountaineers",
+  "facts": [
+   [
+    "Size",
+    "6' 9\" / 215 lbs"
+   ],
+   [
+    "From",
+    "Ocala, FL"
+   ],
+   [
+    "2026-27",
+    "8.0 pts · 5.2 reb · 2.5 ast · 52.8 FG% · 33.3 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "15 pts, 5 reb, 2 ast, 6-8 FG, 1-2 3PT in 29 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/lucas-toukam-1.html": {
+  "name": "Lucas Toukam",
+  "sub": "Forward · Freshman · Northern Arizona Lumberjacks",
+  "facts": [
+   [
+    "Size",
+    "6' 8\" / 205 lbs"
+   ],
+   [
+    "From",
+    "Bafoussam, Cameroon"
+   ],
+   [
+    "2026-27",
+    "16.8 pts · 6.9 reb · 1.1 ast · 58.9 FG% · 15.8 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "21 pts, 3 reb, 0 ast, 8-14 FG, 0-0 3PT in 38 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/nick-dorn-1.html": {
+  "name": "Nick Dorn",
+  "sub": "Guard · Senior · Miami Hurricanes",
+  "facts": [
+   [
+    "Size",
+    "6' 7\" / 225 lbs"
+   ],
+   [
+    "From",
+    "Charlotte, NC"
+   ],
+   [
+    "2026-27",
+    "10.7 pts · 1.8 reb · 0.5 ast · 49.4 FG% · 48.0 3P% (13 gp)"
+   ],
+   [
+    "Last night",
+    "16 pts, 1 reb, 0 ast, 3-5 FG, 3-5 3PT in 13 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/caleb-gaskins-1.html": {
+  "name": "Caleb Gaskins",
+  "sub": "Forward · Freshman · Miami Hurricanes",
+  "facts": [
+   [
+    "Size",
+    "6' 8\" / 219 lbs"
+   ],
+   [
+    "From",
+    "Melbourne, FL"
+   ],
+   [
+    "2026-27",
+    "10.5 pts · 5.3 reb · 1.6 ast · 47.2 FG% · 43.6 3P% (11 gp)"
+   ],
+   [
+    "Last night",
+    "14 pts, 8 reb, 1 ast, 5-8 FG, 4-5 3PT in 18 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/adrian-wooley-1.html": {
+  "name": "Adrian Wooley",
+  "sub": "Guard · Junior · Louisville Cardinals",
+  "facts": [
+   [
+    "Size",
+    "6' 4\" / 205 lbs"
+   ],
+   [
+    "From",
+    "Tuscaloosa, AL"
+   ],
+   [
+    "2026-27",
+    "13.8 pts · 5.0 reb · 2.6 ast · 47.1 FG% · 39.4 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "27 pts, 8 reb, 3 ast, 10-15 FG, 5-10 3PT in 35 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/nate-oats-1.html": {
+  "name": "Nate Oats",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/players/terrence-hill-jr-1.html": {
+  "name": "Terrence Hill Jr.",
+  "sub": "Guard · Junior · Tennessee Volunteers",
+  "facts": [
+   [
+    "Size",
+    "6' 2\" / 186 lbs"
+   ],
+   [
+    "From",
+    "Portland, OR"
+   ],
+   [
+    "2026-27",
+    "13.8 pts · 1.9 reb · 4.6 ast · 46.2 FG% · 34.5 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "15 pts, 2 reb, 5 ast, 5-9 FG, 4-8 3PT in 24 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/gerry-mcnamara-1.html": {
+  "name": "Gerry McNamara",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/players/flory-bidunga-1.html": {
+  "name": "Flory Bidunga",
+  "sub": "Forward · Junior · Louisville Cardinals",
+  "facts": [
+   [
+    "Size",
+    "6' 9\" / 235 lbs"
+   ],
+   [
+    "From",
+    "Kinshasa, Democratic Republic of Congo"
+   ],
+   [
+    "2026-27",
+    "13.7 pts · 8.7 reb · 1.7 ast · 65.7 FG% · 0.0 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "14 pts, 13 reb, 2 ast, 5-9 FG, 0-0 3PT in 35 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/aden-holloway-2.html": {
+  "name": "Aden Holloway",
+  "sub": "Guard · Senior · Alabama Crimson Tide",
+  "facts": [
+   [
+    "Size",
+    "6' 1\" / 185 lbs"
+   ],
+   [
+    "From",
+    "Charlotte, NC"
+   ],
+   [
+    "2026-27",
+    "16.7 pts · 2.5 reb · 3.4 ast · 48.5 FG% · 50.7 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "24 pts, 4 reb, 2 ast, 8-14 FG, 6-12 3PT in 34 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/drew-fielder-1.html": {
+  "name": "Drew Fielder",
+  "sub": "Forward · Senior · Alabama Crimson Tide",
+  "facts": [
+   [
+    "Size",
+    "6' 11\" / 242 lbs"
+   ],
+   [
+    "From",
+    "Boise, ID"
+   ],
+   [
+    "2026-27",
+    "10.4 pts · 4.3 reb · 2.1 ast · 40.0 FG% · 32.3 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "24 pts, 6 reb, 3 ast, 8-16 FG, 4-9 3PT in 26 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/dennis-gates-1.html": {
+  "name": "Dennis Gates",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/niko-medved-1.html": {
+  "name": "Niko Medved",
+  "sub": "Head coach · Minnesota",
+  "facts": [
+   [
+    "Record",
+    "8-4"
+   ],
+   [
+    "Torvik",
+    "#60 · offense #79 · defense #46"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/zayden-high-2.html": {
+  "name": "Zayden High",
+  "sub": "Forward · Junior · South Florida Bulls",
+  "facts": [
+   [
+    "Size",
+    "6' 10\" / 230 lbs"
+   ],
+   [
+    "From",
+    "San Antonio, TX"
+   ],
+   [
+    "2026-27",
+    "15.5 pts · 7.5 reb · 2.3 ast · 62.4 FG% · 26.7 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "25 pts, 11 reb, 5 ast, 11-18 FG, 1-2 3PT in 30 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/kiyan-anthony-1.html": {
+  "name": "Kiyan Anthony",
+  "sub": "Guard · Sophomore · Syracuse Orange",
+  "facts": [
+   [
+    "Size",
+    "6' 5\" / 198 lbs"
+   ],
+   [
+    "From",
+    "Brooklyn, NY"
+   ],
+   [
+    "2026-27",
+    "10.8 pts · 2.4 reb · 1.4 ast · 42.9 FG% · 28.6 3P% (11 gp)"
+   ],
+   [
+    "Last night",
+    "18 pts, 5 reb, 2 ast, 6-13 FG, 3-8 3PT in 26 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/kayvaun-mulready-1.html": {
+  "name": "Kayvaun Mulready",
+  "sub": "Guard · Junior · Georgetown Hoyas",
+  "facts": [
+   [
+    "Size",
+    "6' 4\" / 220 lbs"
+   ],
+   [
+    "From",
+    "Worcester, MA"
+   ],
+   [
+    "2026-27",
+    "12.3 pts · 5.4 reb · 2.8 ast · 43.5 FG% · 39.6 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "31 pts, 8 reb, 6 ast, 10-19 FG, 9-18 3PT in 36 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html": {
+  "name": "Jerrod Calhoun",
+  "sub": "Head coach · Cincinnati",
+  "facts": [
+   [
+    "Record",
+    "10-1"
+   ],
+   [
+    "Torvik",
+    "#32 · offense #34 · defense #33"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/jon-scheyer-1.html": {
+  "name": "Jon Scheyer",
+  "sub": "Head coach · Duke",
+  "facts": [
+   [
+    "Record",
+    "9-2"
+   ],
+   [
+    "Torvik",
+    "#5 · offense #35 · defense #1"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/amarri-monroe-1.html": {
+  "name": "Amarri Monroe",
+  "sub": "Forward · Senior · Syracuse Orange",
+  "facts": [
+   [
+    "Size",
+    "6' 7\" / 225 lbs"
+   ],
+   [
+    "From",
+    "Newburgh, NY"
+   ],
+   [
+    "2026-27",
+    "11.5 pts · 3.7 reb · 1.5 ast · 59.7 FG% · 35.9 3P% (11 gp)"
+   ],
+   [
+    "Last night",
+    "23 pts, 3 reb, 0 ast, 8-9 FG, 3-3 3PT in 18 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/julius-halaifonua-1.html": {
+  "name": "Julius Halaifonua",
+  "sub": "Center · Junior · Oklahoma State Cowboys",
+  "facts": [
+   [
+    "Size",
+    "7' 0\" / 259 lbs"
+   ],
+   [
+    "From",
+    "Auckland, New Zealand"
+   ],
+   [
+    "2026-27",
+    "11.8 pts · 3.9 reb · 1.2 ast · 57.0 FG% · 45.5 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "24 pts, 5 reb, 6 ast, 11-17 FG, 2-4 3PT in 27 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/jaylen-crocker-johnson-1.html": {
+  "name": "Jaylen Crocker-Johnson",
+  "sub": "Forward · Senior · Minnesota Golden Gophers",
+  "facts": [
+   [
+    "Size",
+    "6' 8\" / 240 lbs"
+   ],
+   [
+    "From",
+    "San Antonio, TX"
+   ],
+   [
+    "2026-27",
+    "16.4 pts · 6.7 reb · 1.7 ast · 50.8 FG% · 52.0 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "21 pts, 9 reb, 2 ast, 6-10 FG, 3-6 3PT in 36 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/kyan-evans-1.html": {
+  "name": "Kyan Evans",
+  "sub": "Guard · Senior · Minnesota Golden Gophers",
+  "facts": [
+   [
+    "Size",
+    "6' 2\" / 175 lbs"
+   ],
+   [
+    "From",
+    "Kansas City, MO"
+   ],
+   [
+    "2026-27",
+    "13.1 pts · 3.9 reb · 6.6 ast · 43.2 FG% · 37.5 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "14 pts, 2 reb, 6 ast, 4-8 FG, 2-5 3PT in 30 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/malick-kordel-1.html": {
+  "name": "Malick Kordel",
+  "sub": "Center · Senior · Minnesota Golden Gophers",
+  "facts": [
+   [
+    "Size",
+    "7' 2\" / 275 lbs"
+   ],
+   [
+    "From",
+    "Oberhausen, Germany"
+   ],
+   [
+    "2026-27",
+    "6.9 pts · 4.0 reb · 0.8 ast · 68.5 FG% · 0.0 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "12 pts, 7 reb, 1 ast, 6-9 FG, 0-0 3PT in 21 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html": {
+  "name": "Kevin Willard",
+  "sub": "Head coach · Villanova",
+  "facts": [
+   [
+    "Record",
+    "8-3"
+   ],
+   [
+    "Torvik",
+    "#51 · offense #89 · defense #28"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/teagan-moore-1.html": {
+  "name": "Teagan Moore",
+  "sub": "Guard · Junior · Western Kentucky Hilltoppers",
+  "facts": [
+   [
+    "Size",
+    "6' 6\" / 220 lbs"
+   ],
+   [
+    "From",
+    "Dry Ridge, KY"
+   ],
+   [
+    "2026-27",
+    "20.2 pts · 4.5 reb · 2.7 ast · 50.7 FG% · 28.9 3P% (11 gp)"
+   ],
+   [
+    "Last night",
+    "26 pts, 6 reb, 2 ast, 9-15 FG, 1-6 3PT in 31 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/dylan-bordon-1.html": {
+  "name": "Dylan Bordon",
+  "sub": "Guard · Freshman · San Francisco Dons",
+  "facts": [
+   [
+    "Size",
+    "6' 3\""
+   ],
+   [
+    "From",
+    "Corrients, Argentina"
+   ],
+   [
+    "2026-27",
+    "13.3 pts · 4.1 reb · 3.8 ast · 36.0 FG% · 25.4 3P% (13 gp)"
+   ],
+   [
+    "Last night",
+    "22 pts, 2 reb, 0 ast, 7-15 FG, 1-5 3PT in 38 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/noah-otshudi-1.html": {
+  "name": "Noah Otshudi",
+  "sub": "Guard · Senior · Marshall Thundering Herd",
+  "facts": [
+   [
+    "Size",
+    "6' 4\" / 198 lbs"
+   ],
+   [
+    "From",
+    "Hamilton, ON"
+   ],
+   [
+    "2026-27",
+    "21.0 pts · 3.9 reb · 3.9 ast · 46.0 FG% · 32.5 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "32 pts, 4 reb, 3 ast, 10-18 FG, 2-6 3PT in 35 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/tahj-staveskie-1.html": {
+  "name": "Tahj Staveskie",
+  "sub": "Guard · Senior · Akron Zips",
+  "facts": [
+   [
+    "Size",
+    "6' 1\" / 185 lbs"
+   ],
+   [
+    "From",
+    "Sandusky, OH"
+   ],
+   [
+    "2026-27",
+    "17.3 pts · 5.4 reb · 3.1 ast · 38.9 FG% · 33.3 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "27 pts, 10 reb, 5 ast, 9-15 FG, 4-9 3PT in 34 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/luke-skaljac-1.html": {
+  "name": "Luke Skaljac",
+  "sub": "Guard · Junior · Miami (OH) RedHawks",
+  "facts": [
+   [
+    "Size",
+    "6' 2\" / 190 lbs"
+   ],
+   [
+    "From",
+    "Brecksville, OH"
+   ],
+   [
+    "2026-27",
+    "12.2 pts · 2.9 reb · 6.3 ast · 41.3 FG% · 31.7 3P% (9 gp)"
+   ],
+   [
+    "Last night",
+    "16 pts, 7 reb, 9 ast, 7-14 FG, 1-6 3PT in 35 min"
+   ]
+  ]
+ }
+}
