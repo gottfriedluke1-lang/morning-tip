@@ -1,0 +1,532 @@
+{
+ "https://www.sports-reference.com/cbb/coaches/fred-hoiberg-1.html": {
+  "name": "Fred Hoiberg",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/players/cameron-williams-5.html": {
+  "name": "Cameron Williams",
+  "sub": "Forward · Freshman · Duke Blue Devils",
+  "facts": [
+   [
+    "Size",
+    "7' 0\" / 215 lbs"
+   ],
+   [
+    "From",
+    "Phoenix, AZ"
+   ],
+   [
+    "2026-27",
+    "4.8 pts · 3.3 reb · 0.5 ast · 51.3 FG% · 33.3 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "14 pts, 7 reb, 1 ast, 6-9 FG, 1-1 3PT in 24 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/braden-frager-1.html": {
+  "name": "Braden Frager",
+  "sub": "Forward · Junior · Nebraska Cornhuskers",
+  "facts": [
+   [
+    "Size",
+    "6' 7\" / 221 lbs"
+   ],
+   [
+    "From",
+    "Lincoln, NE"
+   ],
+   [
+    "2026-27",
+    "17.9 pts · 3.7 reb · 1.3 ast · 51.9 FG% · 38.7 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "28 pts, 1 reb, 0 ast, 9-16 FG, 5-11 3PT in 27 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/connor-essegian-1.html": {
+  "name": "Connor Essegian",
+  "sub": "Guard · Senior · Nebraska Cornhuskers",
+  "facts": [
+   [
+    "Size",
+    "6' 4\" / 208 lbs"
+   ],
+   [
+    "From",
+    "Fort Wayne, IN"
+   ],
+   [
+    "2026-27",
+    "6.4 pts · 1.2 reb · 0.1 ast · 56.8 FG% · 55.0 3P% (10 gp)"
+   ],
+   [
+    "Last night",
+    "18 pts, 2 reb, 0 ast, 5-7 FG, 3-3 3PT in 13 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/caleb-foster-2.html": {
+  "name": "Caleb Foster",
+  "sub": "Guard · Senior · Duke Blue Devils",
+  "facts": [
+   [
+    "Size",
+    "6' 5\" / 200 lbs"
+   ],
+   [
+    "From",
+    "Harrisburg, NC"
+   ],
+   [
+    "2026-27",
+    "8.3 pts · 3.1 reb · 2.0 ast · 41.0 FG% · 36.4 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "17 pts, 2 reb, 1 ast, 5-9 FG, 3-7 3PT in 20 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/john-blackwell-3.html": {
+  "name": "John Blackwell",
+  "sub": "Guard · Senior · Duke Blue Devils",
+  "facts": [
+   [
+    "Size",
+    "6' 5\" / 205 lbs"
+   ],
+   [
+    "From",
+    "Bloomfield Hills, MI"
+   ],
+   [
+    "2026-27",
+    "12.4 pts · 3.7 reb · 1.3 ast · 40.0 FG% · 36.4 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "18 pts, 3 reb, 3 ast, 6-12 FG, 4-9 3PT in 25 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/pryce-sandfort-1.html": {
+  "name": "Pryce Sandfort",
+  "sub": "Forward · Senior · Nebraska Cornhuskers",
+  "facts": [
+   [
+    "Size",
+    "6' 7\" / 218 lbs"
+   ],
+   [
+    "From",
+    "Waukee, IA"
+   ],
+   [
+    "2026-27",
+    "19.3 pts · 5.2 reb · 2.8 ast · 46.9 FG% · 40.4 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "21 pts, 5 reb, 3 ast, 7-18 FG, 7-15 3PT in 26 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/bryson-howard-1.html": {
+  "name": "Bryson Howard",
+  "sub": "Guard · Freshman · Duke Blue Devils",
+  "facts": [
+   [
+    "Size",
+    "6' 4\" / 190 lbs"
+   ],
+   [
+    "From",
+    "Dallas, TX"
+   ],
+   [
+    "2026-27",
+    "6.1 pts · 3.0 reb · 0.5 ast · 37.0 FG% · 20.7 3P% (8 gp)"
+   ],
+   [
+    "Last night",
+    "14 pts, 7 reb, 3 ast, 4-8 FG, 4-8 3PT in 26 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/mackenzie-mgbako-2.html": {
+  "name": "Mackenzie Mgbako",
+  "sub": "Forward · Senior · Texas A&M Aggies",
+  "facts": [
+   [
+    "Size",
+    "6' 9\" / 225 lbs"
+   ],
+   [
+    "From",
+    "Franklin, NJ"
+   ],
+   [
+    "2026-27",
+    "14.6 pts · 5.8 reb · 1.4 ast · 45.0 FG% · 38.7 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "30 pts, 10 reb, 0 ast, 10-13 FG, 4-5 3PT in 26 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/joe-nugent-1.html": {
+  "name": "Joe Nugent",
+  "sub": "Forward · Senior · Holy Cross Crusaders",
+  "facts": [
+   [
+    "Size",
+    "6' 6\" / 218 lbs"
+   ],
+   [
+    "From",
+    "Berkley, MA"
+   ],
+   [
+    "2026-27",
+    "17.0 pts · 4.0 reb · 0.5 ast · 58.8 FG% · 57.1 3P% (2 gp)"
+   ],
+   [
+    "Last night",
+    "16 pts, 5 reb, 0 ast, 5-9 FG, 4-7 3PT in 18 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/bj-edwards-2.html": {
+  "name": "B.J. Edwards",
+  "sub": "Guard · Senior · Oklahoma Sooners",
+  "facts": [
+   [
+    "Size",
+    "6' 3\" / 200 lbs"
+   ],
+   [
+    "From",
+    "Knoxville, TN"
+   ],
+   [
+    "2026-27",
+    "12.6 pts · 4.2 reb · 2.1 ast · 43.1 FG% · 42.0 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "20 pts, 3 reb, 5 ast, 6-9 FG, 4-6 3PT in 30 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/trevin-jirak-1.html": {
+  "name": "Trevin Jirak",
+  "sub": "Center · Sophomore · Iowa Hawkeyes",
+  "facts": [
+   [
+    "Size",
+    "6' 11\" / 250 lbs"
+   ],
+   [
+    "From",
+    "West Des Moines, IA"
+   ],
+   [
+    "2026-27",
+    "11.3 pts · 3.6 reb · 3.6 ast · 57.0 FG% · 44.7 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "19 pts, 4 reb, 4 ast, 8-13 FG, 2-4 3PT in 33 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/justin-joyner-1.html": {
+  "name": "Justin Joyner",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/players/derrion-reid-1.html": {
+  "name": "Derrion Reid",
+  "sub": "Forward · Junior · Oklahoma Sooners",
+  "facts": [
+   [
+    "Size",
+    "6' 8\" / 225 lbs"
+   ],
+   [
+    "From",
+    "Augusta, GA"
+   ],
+   [
+    "2026-27",
+    "12.6 pts · 5.4 reb · 0.9 ast · 50.5 FG% · 34.4 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "19 pts, 3 reb, 1 ast, 4-5 FG, 3-3 3PT in 25 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/daniel-freitag-1.html": {
+  "name": "Daniel Freitag",
+  "sub": "Guard · Junior · Oregon State Beavers",
+  "facts": [
+   [
+    "Size",
+    "6' 2\" / 192 lbs"
+   ],
+   [
+    "From",
+    "Bloomington, MN"
+   ],
+   [
+    "2026-27",
+    "20.0 pts · 3.9 reb · 2.9 ast · 48.8 FG% · 46.2 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "24 pts, 4 reb, 3 ast, 7-13 FG, 3-7 3PT in 30 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/legend-smiley-1.html": {
+  "name": "Legend Smiley",
+  "sub": "Guard · Sophomore · Oregon State Beavers",
+  "facts": [
+   [
+    "Size",
+    "6' 5\" / 188 lbs"
+   ],
+   [
+    "From",
+    "Seattle, WA"
+   ],
+   [
+    "2026-27",
+    "14.3 pts · 3.2 reb · 1.5 ast · 50.0 FG% · 45.9 3P% (13 gp)"
+   ],
+   [
+    "Last night",
+    "26 pts, 3 reb, 1 ast, 9-18 FG, 8-16 3PT in 27 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/ognjen-stankovic-1.html": {
+  "name": "Ognjen Stankovic",
+  "sub": "Forward · Sophomore · Manhattan Jaspers",
+  "facts": [
+   [
+    "Size",
+    "6' 8\" / 205 lbs"
+   ],
+   [
+    "From",
+    "Belgrade, Serbia"
+   ],
+   [
+    "2026-27",
+    "11.3 pts · 6.4 reb · 2.0 ast · 61.1 FG% · 20.0 3P% (12 gp)"
+   ],
+   [
+    "Last night",
+    "24 pts, 7 reb, 2 ast, 9-10 FG, 0-0 3PT in 28 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/flynn-clayman-2.html": {
+  "name": "Flynn Clayman",
+  "sub": "Head coach · High Point",
+  "facts": [
+   [
+    "Record",
+    "13-0"
+   ],
+   [
+    "Torvik",
+    "#52 · offense #73 · defense #39"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html": {
+  "name": "Jerrod Calhoun",
+  "sub": "Head coach · Cincinnati",
+  "facts": [
+   [
+    "Record",
+    "10-1"
+   ],
+   [
+    "Torvik",
+    "#31 · offense #35 · defense #32"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/ben-jacobson-4.html": {
+  "name": "Ben Jacobson",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/niko-medved-1.html": {
+  "name": "Niko Medved",
+  "sub": "Head coach · Minnesota",
+  "facts": [
+   [
+    "Record",
+    "8-4"
+   ],
+   [
+    "Torvik",
+    "#61 · offense #79 · defense #46"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/mike-malone-1.html": {
+  "name": "Michael Malone",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/mark-pope-1.html": {
+  "name": "Mark Pope",
+  "sub": "Head coach · Kentucky",
+  "facts": [
+   [
+    "Record",
+    "8-3"
+   ],
+   [
+    "Torvik",
+    "#48 · offense #37 · defense #77"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html": {
+  "name": "Kevin Willard",
+  "sub": "Head coach · Villanova",
+  "facts": [
+   [
+    "Record",
+    "8-3"
+   ],
+   [
+    "Torvik",
+    "#55 · offense #93 · defense #28"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/samuel-hincapie-1.html": {
+  "name": "Samuel Hincapie",
+  "sub": "Guard · Senior · North Dakota Fighting Hawks",
+  "facts": [
+   [
+    "Size",
+    "6' 6\" / 200 lbs"
+   ],
+   [
+    "From",
+    "Medellin, Colombia"
+   ],
+   [
+    "2026-27",
+    "13.4 pts · 4.8 reb · 0.9 ast · 52.5 FG% · 32.6 3P% (14 gp)"
+   ],
+   [
+    "Last night",
+    "24 pts, 7 reb, 2 ast, 5-10 FG, 0-4 3PT in 30 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/roman-domon-1.html": {
+  "name": "Roman Domon",
+  "sub": "Guard · Sophomore · Murray State Racers",
+  "facts": [
+   [
+    "Size",
+    "6' 9\" / 225 lbs"
+   ],
+   [
+    "From",
+    "Dreuil Les Amiens, France"
+   ],
+   [
+    "2026-27",
+    "23.9 pts · 5.5 reb · 3.6 ast · 41.9 FG% · 26.6 3P% (13 gp)"
+   ],
+   [
+    "Last night",
+    "27 pts, 4 reb, 3 ast, 10-18 FG, 1-3 3PT in 29 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/deshawn-gory-1.html": {
+  "name": "DeShawn Gory",
+  "sub": "Forward · Sophomore · Oregon State Beavers",
+  "facts": [
+   [
+    "Size",
+    "6' 6\" / 169 lbs"
+   ],
+   [
+    "From",
+    "Victorville, CA"
+   ],
+   [
+    "2026-27",
+    "12.8 pts · 4.9 reb · 3.4 ast · 45.8 FG% · 36.7 3P% (13 gp)"
+   ],
+   [
+    "Last night",
+    "11 pts, 7 reb, 4 ast, 4-7 FG, 1-4 3PT in 31 min"
+   ]
+  ]
+ },
+ "https://www.espn.com/mens-college-basketball/player/_/id/5176188/marcus-whitlock-jr": {
+  "name": "Marcus Whitlock Jr.",
+  "sub": "Guard · Senior · Middle Tennessee Blue Raiders",
+  "facts": [
+   [
+    "Size",
+    "6' 3\" / 185 lbs"
+   ],
+   [
+    "From",
+    "Monticello, GA"
+   ],
+   [
+    "2026-27",
+    "11.6 pts · 3.1 reb · 1.3 ast · 48.4 FG% · 46.7 3P% (11 gp)"
+   ],
+   [
+    "Last night",
+    "12 pts, 3 reb, 0 ast, 4-5 FG, 4-5 3PT in 26 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/quintero-barnett-1.html": {
+  "name": "Quintero Barnett",
+  "sub": "Guard · Junior · Middle Tennessee Blue Raiders",
+  "facts": [
+   [
+    "Size",
+    "6' 4\" / 200 lbs"
+   ],
+   [
+    "From",
+    "Brunswick, OH"
+   ],
+   [
+    "2026-27",
+    "18.4 pts · 3.5 reb · 2.5 ast · 50.0 FG% · 41.5 3P% (13 gp)"
+   ],
+   [
+    "Last night",
+    "34 pts, 5 reb, 3 ast, 14-23 FG, 6-11 3PT in 31 min"
+   ]
+  ]
+ }
+}
