@@ -1,0 +1,50 @@
+{
+ "news": [],
+ "league_news": [
+  {
+   "published": "2026-12-18T06:33:41Z",
+   "type": "HeadlineNews",
+   "headline": "Japanese teen pitcher Shoki Oda heads to NPB's Yomiuri Giants with MLB in sights",
+   "description": "Shoki Oda is taking his near-100 mph fastball next season to Tokyo's Yomiuri Giants of Nippon Professional Baseball.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50816115/mlb-hopeful-shoki-oda-pitch-npb-yomiuri-giants",
+   "story_id": "50816115"
+  },
+  {
+   "published": "2026-12-17T20:26:54Z",
+   "type": "Story",
+   "headline": "MLB lockout news: Updates on where CBA negotiations stand",
+   "description": "Are the two sides talking? When will they meet again? Here's what you need to know during baseball's labor war.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand",
+   "story_id": "50800395"
+  },
+  {
+   "published": "2026-12-17T19:48:23Z",
+   "type": "HeadlineNews",
+   "headline": "MLB, MLBPA hold final CBA talks of year as lockout heads into 2027",
+   "description": "No movement was made toward a deal to end the MLB lockout as the league and players' union held their final talks of the year.",
+   "byline": "Alden Gonzalez",
+   "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+   "story_id": "50811250"
+  },
+  {
+   "published": "2026-12-17T20:57:12Z",
+   "type": "Story",
+   "headline": "MLB labor battle: Latest updates, full coverage on CBA, salary cap, more",
+   "description": "We tackle the toughest questions and burning issues as the owners and players negotiate on a new CBA.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/mlb/story/_/id/49425027/mlb-labor-cba-owners-players-union-salary-cap-draft-proposals-mlbpa-negotiations-latest-updates",
+   "story_id": "49425027"
+  },
+  {
+   "published": "2026-12-17T11:43:09Z",
+   "type": "Story",
+   "headline": "State of AL East: Best move, biggest need, who's on the rise and more",
+   "description": "The deepest division in baseball has sent a different team to the World Series each of the past three seasons.",
+   "byline": "Jorge Castillo",
+   "url": "https://www.espn.com/mlb/story/_/id/50782972/al-east-state-yankees-blue-jays-red-sox-orioles-rays",
+   "story_id": "50782972"
+  }
+ ]
+}
