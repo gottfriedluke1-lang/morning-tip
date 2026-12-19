@@ -1,0 +1,91 @@
+{
+ "news": [
+  {
+   "published": "2026-12-18T02:20:53Z",
+   "type": "HeadlineNews",
+   "headline": "Patrick Reed to make PGA Tour return at The American Express",
+   "description": "Patrick Reed's PGA Tour return will come at The American Express next month.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50814200/patrick-reed-make-pga-tour-return-american-express",
+   "story_id": "50814200"
+  },
+  {
+   "published": "2026-12-17T13:11:00Z",
+   "type": "HeadlineNews",
+   "headline": "Rory McIlroy wows at Golf Channel Games with near hole-in-one via putter",
+   "description": "At the Optum Golf Channel Games, Rory McIlroy delivered arguably one of his greatest shots, nearly holing a 150-yarder -- with a putter.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50806386/rory-mcilroy-nearly-holes-shot-golf-games-putter",
+   "story_id": "50806386"
+  }
+ ],
+ "events": [
+  {
+   "name": "PGA Tour Q-School presented by Korn Ferry",
+   "date": "2026-12-10T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Rico Hoey",
+     "score": "-14"
+    },
+    {
+     "pos": null,
+     "name": "Adrien Dumont de Chassart",
+     "score": "-13"
+    },
+    {
+     "pos": null,
+     "name": "Matthew Watkins",
+     "score": "-11"
+    },
+    {
+     "pos": null,
+     "name": "Thomas Ponder",
+     "score": "-11"
+    },
+    {
+     "pos": null,
+     "name": "Greyson Sigg",
+     "score": "-11"
+    },
+    {
+     "pos": null,
+     "name": "Adam Svensson",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "John Pak",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "Filip Jakubcik",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "A.J. Ewart",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Danny Walker",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Luke Potter",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Chandler Blanchet",
+     "score": "-8"
+    }
+   ]
+  }
+ ]
+}
