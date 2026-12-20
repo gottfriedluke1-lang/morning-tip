@@ -1,0 +1,32 @@
+{
+ "news": [],
+ "league_news": [
+  {
+   "published": "2026-12-19T12:16:21Z",
+   "type": "Story",
+   "headline": "State of AL West: Best move, biggest need, who's on the rise and more",
+   "description": "To wrap up our state of the division series, we take a look at a group that finished under .500 -- and what it means for the future.",
+   "byline": "Buster Olney",
+   "url": "https://www.espn.com/mlb/story/_/id/50810378/al-west-state-mariners-rangers-astros-angels-athletics",
+   "story_id": "50810378"
+  },
+  {
+   "published": "2026-12-19T13:24:38Z",
+   "type": "HeadlineNews",
+   "headline": "MLB, in memo to teams, says Pride Night uniforms no longer allowed",
+   "description": "MLB will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Dodgers and Giants had been able to do since 2023.",
+   "byline": null,
+   "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+   "story_id": "50823253"
+  },
+  {
+   "published": "2026-12-19T17:24:49Z",
+   "type": "HeadlineNews",
+   "headline": "MLBPA's Meyer defends union solidarity after liaison to Latino players resigns",
+   "description": "MLBPA chief Bruce Meyer told ESPN that he finds it \"offensive\" that owners believe Latino players could break union ranks amid the sport's labor dispute.",
+   "byline": "Jeff Passan and Alden Gonzalez",
+   "url": "https://www.espn.com/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks",
+   "story_id": "50822637"
+  }
+ ]
+}

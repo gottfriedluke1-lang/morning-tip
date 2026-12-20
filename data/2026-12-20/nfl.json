@@ -1,0 +1,1187 @@
+{
+ "schedule": {
+  "record": "10-3",
+  "last": [
+   {
+    "date": "2026-09-13T20:25Z",
+    "id": "401872927",
+    "name": "Green Bay Packers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "39",
+      "winner": true
+     },
+     {
+      "abbr": "GB",
+      "home": false,
+      "score": "22",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-09-20T17:00Z",
+    "id": "401872937",
+    "name": "Minnesota Vikings at Chicago Bears",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "CHI",
+      "home": true,
+      "score": "3",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "9",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-09-27T20:05Z",
+    "id": "401872959",
+    "name": "Minnesota Vikings at Tampa Bay Buccaneers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "TB",
+      "home": true,
+      "score": "16",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-04T20:05Z",
+    "id": "401872974",
+    "name": "Miami Dolphins at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "15",
+      "winner": true
+     },
+     {
+      "abbr": "MIA",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-11T17:00Z",
+    "id": "401872987",
+    "name": "Minnesota Vikings at New Orleans Saints",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NO",
+      "home": true,
+      "score": "13",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-25T17:00Z",
+    "id": "401873014",
+    "name": "Indianapolis Colts at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "16",
+      "winner": true
+     },
+     {
+      "abbr": "IND",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-11-01T18:00Z",
+    "id": "401873030",
+    "name": "Minnesota Vikings at Detroit Lions",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "DET",
+      "home": true,
+      "score": "19",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "15",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-10T01:15Z",
+    "id": "401873051",
+    "name": "Buffalo Bills at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "6",
+      "winner": false
+     },
+     {
+      "abbr": "BUF",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   {
+    "date": "2026-11-15T18:00Z",
+    "id": "401873060",
+    "name": "Minnesota Vikings at Green Bay Packers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "GB",
+      "home": true,
+      "score": "10",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "30",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-23T01:20Z",
+    "id": "401873077",
+    "name": "Minnesota Vikings at San Francisco 49ers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "SF",
+      "home": true,
+      "score": "35",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-11-29T18:00Z",
+    "id": "401873084",
+    "name": "Atlanta Falcons at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "28",
+      "winner": true
+     },
+     {
+      "abbr": "ATL",
+      "home": false,
+      "score": "14",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-12-06T21:25Z",
+    "id": "401873106",
+    "name": "Carolina Panthers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "30",
+      "winner": true
+     },
+     {
+      "abbr": "CAR",
+      "home": false,
+      "score": "17",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-12-11T01:15Z",
+    "id": "401873109",
+    "name": "Minnesota Vikings at New England Patriots",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NE",
+      "home": true,
+      "score": "9",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Prime Video"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-21T01:20Z",
+    "id": "401873138",
+    "name": "Detroit Lions at Minnesota Vikings",
+    "status": "12/20 - 8:20 PM EST",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "DET",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-12-27T01:00Z",
+    "id": "401873147",
+    "name": "Washington Commanders at Minnesota Vikings",
+    "status": "12/26 - 8:00 PM EST",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "NFL Net"
+    ]
+   },
+   {
+    "date": "2027-01-03T18:00Z",
+    "id": "401873163",
+    "name": "Minnesota Vikings at New York Jets",
+    "status": "1/3 - 1:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYJ",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   }
+  ]
+ },
+ "recent": [],
+ "standings": [
+  {
+   "name": "National Football Conference",
+   "rows": [
+    {
+     "team": "San Francisco 49ers",
+     "abbr": "SF",
+     "clincher": "z",
+     "differential": "+148",
+     "gamesBehind": "-",
+     "losses": "1",
+     "playoffSeed": "1",
+     "pointDifferential": "+148",
+     "pointsAgainst": "279",
+     "pointsFor": "427",
+     "streak": "W7",
+     "ties": "0",
+     "winPercent": ".929",
+     "wins": "13",
+     "clinchDivisionDate": "2026-12-13",
+     "clinchPlayoffDate": "2026-12-13",
+     "divisionLosses": "0",
+     "divisionRecord": "5-0",
+     "divisionTies": "0.000",
+     "divisionWins": "5.000",
+     "lockedDivRank": "1",
+     "overall": "13-1",
+     "Home": "8-0",
+     "Road": "5-1",
+     "vs. Div.": "5-0",
+     "vs. Conf.": "9-1"
+    },
+    {
+     "team": "Arizona Cardinals",
+     "abbr": "ARI",
+     "clincher": "e",
+     "differential": "-141",
+     "gamesBehind": "8.5",
+     "losses": "9",
+     "playoffSeed": "13",
+     "pointDifferential": "-141",
+     "pointsAgainst": "388",
+     "pointsFor": "247",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".308",
+     "wins": "4",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-07",
+     "lockedDivRank": "0",
+     "overall": "4-9",
+     "Home": "1-5",
+     "Road": "3-4",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "3-7"
+    },
+    {
+     "team": "Philadelphia Eagles",
+     "abbr": "PHI",
+     "clincher": "e",
+     "differential": "-105",
+     "gamesBehind": "9",
+     "losses": "10",
+     "playoffSeed": "14",
+     "pointDifferential": "-105",
+     "pointsAgainst": "366",
+     "pointsFor": "261",
+     "streak": "L3",
+     "ties": "0",
+     "winPercent": ".286",
+     "wins": "4",
+     "divisionLosses": "3",
+     "divisionRecord": "2-3",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "eliminatedDate": "2026-12-19",
+     "lockedDivRank": "0",
+     "overall": "4-10",
+     "Home": "2-6",
+     "Road": "2-4",
+     "vs. Div.": "2-3",
+     "vs. Conf.": "2-8"
+    },
+    {
+     "team": "Atlanta Falcons",
+     "abbr": "ATL",
+     "clincher": "e",
+     "differential": "-93",
+     "gamesBehind": "9.5",
+     "losses": "10",
+     "playoffSeed": "15",
+     "pointDifferential": "-93",
+     "pointsAgainst": "333",
+     "pointsFor": "240",
+     "streak": "L6",
+     "ties": "0",
+     "winPercent": ".231",
+     "wins": "3",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-13",
+     "lockedDivRank": "0",
+     "overall": "3-10",
+     "Home": "1-6",
+     "Road": "2-4",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "3-5"
+    },
+    {
+     "team": "New Orleans Saints",
+     "abbr": "NO",
+     "clincher": "e",
+     "differential": "-82",
+     "gamesBehind": "9.5",
+     "losses": "10",
+     "playoffSeed": "16",
+     "pointDifferential": "-82",
+     "pointsAgainst": "361",
+     "pointsFor": "279",
+     "streak": "L5",
+     "ties": "0",
+     "winPercent": ".231",
+     "wins": "3",
+     "divisionLosses": "3",
+     "divisionRecord": "0-3",
+     "divisionTies": "0.000",
+     "divisionWins": "0.000",
+     "eliminatedDate": "2026-12-13",
+     "lockedDivRank": "0",
+     "overall": "3-10",
+     "Home": "1-6",
+     "Road": "2-4",
+     "vs. Div.": "0-3",
+     "vs. Conf.": "1-7"
+    },
+    {
+     "team": "Chicago Bears",
+     "abbr": "CHI",
+     "differential": "+87",
+     "gamesBehind": "2",
+     "losses": "3",
+     "playoffSeed": "2",
+     "pointDifferential": "+87",
+     "pointsAgainst": "298",
+     "pointsFor": "385",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".786",
+     "wins": "11",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "11-3",
+     "Home": "6-1",
+     "Road": "5-2",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "7-2"
+    },
+    {
+     "team": "Detroit Lions",
+     "abbr": "DET",
+     "differential": "+79",
+     "gamesBehind": "2.5",
+     "losses": "3",
+     "playoffSeed": "5",
+     "pointDifferential": "+79",
+     "pointsAgainst": "295",
+     "pointsFor": "374",
+     "streak": "W2",
+     "ties": "0",
+     "winPercent": ".769",
+     "wins": "10",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "10-3",
+     "Home": "7-1",
+     "Road": "3-2",
+     "vs. Div.": "2-1",
+     "vs. Conf.": "6-2"
+    },
+    {
+     "team": "Minnesota Vikings",
+     "abbr": "MIN",
+     "differential": "+53",
+     "gamesBehind": "2.5",
+     "losses": "3",
+     "playoffSeed": "6",
+     "pointDifferential": "+53",
+     "pointsAgainst": "201",
+     "pointsFor": "254",
+     "streak": "W3",
+     "ties": "0",
+     "winPercent": ".769",
+     "wins": "10",
+     "divisionLosses": "1",
+     "divisionRecord": "3-1",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "10-3",
+     "Home": "5-1",
+     "Road": "5-2",
+     "vs. Div.": "3-1",
+     "vs. Conf.": "7-2"
+    },
+    {
+     "team": "Seattle Seahawks",
+     "abbr": "SEA",
+     "differential": "+107",
+     "gamesBehind": "4",
+     "losses": "5",
+     "playoffSeed": "7",
+     "pointDifferential": "+107",
+     "pointsAgainst": "232",
+     "pointsFor": "339",
+     "streak": "W3",
+     "ties": "0",
+     "winPercent": ".643",
+     "wins": "9",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "9-5",
+     "Home": "6-2",
+     "Road": "3-3",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "5-4"
+    },
+    {
+     "team": "New York Giants",
+     "abbr": "NYG",
+     "differential": "-22",
+     "gamesBehind": "5",
+     "losses": "5",
+     "playoffSeed": "3",
+     "pointDifferential": "-22",
+     "pointsAgainst": "315",
+     "pointsFor": "293",
+     "streak": "L2",
+     "ties": "1",
+     "winPercent": ".577",
+     "wins": "7",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "7-5-1",
+     "Home": "4-3",
+     "Road": "3-2-1",
+     "vs. Div.": "2-1-1",
+     "vs. Conf.": "3-5-1"
+    },
+    {
+     "team": "Carolina Panthers",
+     "abbr": "CAR",
+     "differential": "+7",
+     "gamesBehind": "5.5",
+     "losses": "6",
+     "playoffSeed": "4",
+     "pointDifferential": "+7",
+     "pointsAgainst": "354",
+     "pointsFor": "361",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".538",
+     "wins": "7",
+     "divisionLosses": "1",
+     "divisionRecord": "4-1",
+     "divisionTies": "0.000",
+     "divisionWins": "4.000",
+     "lockedDivRank": "0",
+     "overall": "7-6",
+     "Home": "3-3",
+     "Road": "4-3",
+     "vs. Div.": "4-1",
+     "vs. Conf.": "6-4"
+    },
+    {
+     "team": "Los Angeles Rams",
+     "abbr": "LAR",
+     "differential": "+52",
+     "gamesBehind": "5.5",
+     "losses": "6",
+     "playoffSeed": "8",
+     "pointDifferential": "+52",
+     "pointsAgainst": "244",
+     "pointsFor": "296",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".538",
+     "wins": "7",
+     "divisionLosses": "3",
+     "divisionRecord": "1-3",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "7-6",
+     "Home": "3-4",
+     "Road": "4-2",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "5-3"
+    },
+    {
+     "team": "Green Bay Packers",
+     "abbr": "GB",
+     "differential": "+2",
+     "gamesBehind": "5.5",
+     "losses": "6",
+     "playoffSeed": "9",
+     "pointDifferential": "+2",
+     "pointsAgainst": "307",
+     "pointsFor": "309",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".538",
+     "wins": "7",
+     "divisionLosses": "3",
+     "divisionRecord": "1-3",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "0",
+     "overall": "7-6",
+     "Home": "3-3",
+     "Road": "4-3",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "5-5"
+    },
+    {
+     "team": "Washington Commanders",
+     "abbr": "WSH",
+     "differential": "-19",
+     "gamesBehind": "6",
+     "losses": "6",
+     "playoffSeed": "10",
+     "pointDifferential": "-19",
+     "pointsAgainst": "306",
+     "pointsFor": "287",
+     "streak": "W1",
+     "ties": "1",
+     "winPercent": ".500",
+     "wins": "6",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "6-6-1",
+     "Home": "4-2-1",
+     "Road": "2-4",
+     "vs. Div.": "2-2-1",
+     "vs. Conf.": "4-4-1"
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "abbr": "TB",
+     "differential": "+5",
+     "gamesBehind": "7.5",
+     "losses": "8",
+     "playoffSeed": "11",
+     "pointDifferential": "+5",
+     "pointsAgainst": "291",
+     "pointsFor": "296",
+     "streak": "W2",
+     "ties": "0",
+     "winPercent": ".385",
+     "wins": "5",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "5-8",
+     "Home": "2-5",
+     "Road": "3-3",
+     "vs. Div.": "2-1",
+     "vs. Conf.": "3-5"
+    },
+    {
+     "team": "Dallas Cowboys",
+     "abbr": "DAL",
+     "differential": "-2",
+     "gamesBehind": "7.5",
+     "losses": "8",
+     "playoffSeed": "12",
+     "pointDifferential": "-2",
+     "pointsAgainst": "387",
+     "pointsFor": "385",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".385",
+     "wins": "5",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "5-8",
+     "Home": "2-5",
+     "Road": "3-3",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "2-7"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-20T11:40:18Z",
+   "type": "Story",
+   "headline": "Lions-Vikings betting preview: Tips, analysis and our top prop plays",
+   "description": "Odds, analysis and recommended plays to help you bet Sunday night's Lions-Vikings game.",
+   "byline": "Pamela Maldonado",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50672913/nfl-week-15-odds-lions-vikings-betting-preview-props",
+   "story_id": "50672913",
+   "story": {
+    "headline": "Lions-Vikings betting preview: Tips, analysis and our top prop plays",
+    "byline": "Pamela Maldonado",
+    "published": "2026-12-20T11:40:18Z",
+    "text": "The biggest thing I'm watching is how Detroit protects Jared Goff . The Lions got away with a depleted offensive line against Tennessee, which ranks last in pressure rate. Now they go on the road to face Minnesota, which leads the league in sacks and pressures. Brian Flores blitzed Goff on 79.3% of his dropbacks in their first meeting, resulting in four sacks. Detroit needs to attack the middle of the field with Amon-Ra St. Brown . Minnesota allows 11 yards per target to receivers between the numbers compared to a league-low 5.2 outside the numbers. On the other side, Detroit has been good against the run, but vulnerable against opposing leading receivers. Justin Jefferson has commanded over a third of the target share since Kirk Cousins arrived. I expect Minnesota to lean into that matchup rather than spend much time trying to establish the run. Betting outlook I like Minnesota to win, but the move from 3.5 to 4.5 makes me more interested in Detroit for a cover, which ultimately means back off and find value elsewhere. The Lions still lead the league in offensive success rate on early downs, and Minnesota has enough offensive limitations to make me question how much separation it can create. The Vikings are averaging 32 yards per possession with Cousins, a significant improvement from 23.5 before his arrival, but they still have issues with turnovers. As for the total, I have very little conviction either way. Detroit games average 51.5 combined points, while Minnesota games average a league-low 35. I could see Minnesota's defense dictating the game and keeping scoring down, but Detroit has enough offensive talent to push Minnesota into a more aggressive game script. I don't have a strong enough opinion on how that plays out. I'd lean toward Detroit covering at the current number, but neither market is a priority for me. Notable player props, bets Note: Odds by DraftKings and subject to change. Kirk Cousins UNDER 1.5 passing touchdowns (+138) I'm willing to take the plus money here. Cousins has helped Minnesota move the football more consistently, but he ranks in the bottom five in passing touchdown rate since joining the Vikings. Minnesota also has the second-lowest rate of scoring plays resulting in touchdowns. Detroit has played much better against the pass since its bye, and while I expect Minnesota to move the ball through the air, the Vikings can win this game without Cousins throwing multiple touchdowns. -- Maldonado Gibbs longest run OVER 16.5 yards (-110) There's been a considerable amount of consternation surrounding Gibbs' availability this weekend. And for good reason, as Dan Campbell's lead-back paces the position in rushing yards and total TDs. The 24-year-old also ranks first among running backs in runs of 17 or more yards (15). Three of those 15 breakaway runs occurred versus Minnesota back in Week 8. That's rather impressive considering the Vikings' defense has only allowed eight such runs all season. With Sione Vaki and Isaiah Pacheco both sidelined, Gibbs' figures to work as the Lions' primary offensive threat against a unit that's easier to beat on the ground than the air. -- Liz Loza Gibbs UNDER 23.5 receiving yards (-114) This is more about what Minnesota forces Gibbs to do without the football. In three games against the Vikings since last season, Gibbs has totaled seven receptions for 41 yards. He's had double-digit pass-blocking snaps in three of those matchups. Minnesota allows the fewest fantasy receiving poi",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-20T11:00:14Z",
+   "type": "Story",
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+   "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "story_id": "49794361",
+   "story": {
+    "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+    "byline": "ESPN staff",
+    "published": "2026-12-20T11:00:14Z",
+    "text": "The 2027 NFL draft is still months away, but with the 2026 season nearing an end, we're tracking pick order in Round 1. Which teams are in position to add elite prospects in the top 10 next April? What about the top five ... or even at No. 1? What follows is not the current draft order based on records. It is a projection of what ESPN's Football Power Index thinks the order ultimately will be by the end of the season. Each week during the season, the FPI projects the draft order by simulating the remainder of the season 10,000 times. Game probabilities are based primarily on the model's team ratings and game locations. The draft order is determined by the records the model projects for each team after 17 games, as well as each team's average draft position across the simulations. So where do things stand? Here are the full sortable projections, complete with each team's chances to pick in the top five, in the top 10 and at No. 1. See more on the NFL draft Which first-round draft picks have already been traded? The Jacksonville Jaguars ' selection was dealt to the Philadelphia Eagles in the Jordan Davis trade . The Chicago Bears ' selection was dealt to the Tennessee Titans in the Jeffery Simmons trade . The Green Bay Packers ' selection was dealt to the Dallas Cowboys in the Micah Parsons trade . The Indianapolis Colts ' selection was dealt to the New York Jets in the Sauce Gardner trade . The Los Angeles Rams ' selection was dealt to the Cleveland Browns in the Myles Garrett trade . The better of Dallas' two selections (either its own pick or the Packers' original pick) was dealt to the Jets in the Quinnen Williams trade . When will the draft order be final? The order for the first 18 picks will lock in when the regular season concludes on Jan. 10. The rest of the order will lock in over the course of the playoffs as teams are eliminated. Picks can still be traded, though. When and where is the 2027 NFL draft? The NFL draft will begin on April 29 with Round 1. The second and third rounds will be April 30, and the three-day event will conclude May 1 with Rounds 4-7. The draft will be held in Washington D.C. Who are the top prospects in the 2027 NFL draft? Ohio State wide receiver Jeremiah Smith is the top prospect on most draft boards, including those of ESPN's Mel Kiper Jr. and Jordan Reid. Oklahoma State quarterback Drew Mestemaker , Notre Dame cornerback Leonard Moore and Texas edge rusher Colin Simmons are also expected to be very early picks. See Mel Kiper Jr.'s draft rankings See Jordan Reid's draft rankings",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-20T01:17:55Z",
+   "type": "Story",
+   "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+   "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+   "byline": "Anthony Gharib",
+   "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+   "story_id": "50793237",
+   "story": {
+    "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+    "byline": "Anthony Gharib",
+    "published": "2026-12-20T01:17:55Z",
+    "text": "It's never too late to toss aside a previously planned uniform combination, especially when there's context behind it. The Buffalo Bills did exactly that, pulling a switcheroo for their Week 15 look -- much to the delight of their fans. Buffalo wore its primary home uniform Saturday against the Chicago Bears , but with a red throwback lid instead of its usual white. The red helmet includes a blue-and-white stripe, white face mask and blue buffalo mascot. The lids were originally worn from 1987 to 2001. Buffalo brought them back last season for the team's final game at the old Highmark Stadium. The Bills planned on wearing their all-gray \"Nickel City\" alternates against the Bears, as previously announced in the offseason. However, the club shared on Tuesday that it would be going with its blue jerseys and white pants with the red helmets instead, resulting in positive reaction from its fans. The Nickel City look has been a divisive one since its offseason reveal, so much so that star quarterback Josh Allen said to \"stop hating on the jerseys\" after a July practice in unprompted fashion. Buffalo debuted the combination in Week 3, and it will presumably be shelved until next season -- or for good. It's \"Rivalries Week\" for the Minnesota Vikings , who will debut their alternates against the Detroit Lions on \"Sunday Night Football.\" Minnesota's look includes a deep purple color, which draws inspiration from the darker purple of previous Vikings uniforms. The color palette also includes pale ivory, inspired by U.S. Bank Stadium's Gjallarhorn. A Gjallarhorn is a Nordic horn that belongs to the Nordic God Heimdall. Metallic gold is another color, showcasing the history of Vikings trade and craftsmanship with metals. On the helmet, \"Skol\" is transcribed in runic characters similarly used during the Viking Age. A new \"Vikings\" wordmark above the chiseled two-tone numbers is inspired by the chiseled structure of ancient rune carvings. There's also Nordic knot patterns throughout the uniform no different than the knots found on the Gjallarhorn. The Tampa Bay Buccaneers are bringing back a look from the 2023 season when they wear all pewter against the New Orleans Saints . Tampa Bay debuted this combination in 2020, wearing it three times. It wore it once each in 2021, 2022 and 2023, but not since the latter campaign. It's an all-pewter combination with red and white stripes along the sides and a white number outlined in red. It's a similar monochromatic look for the Philadelphia Eagles and Washington Commanders . Philadelphia is wearing its all-black alternates against the Seattle Seahawks on Sunday. Washington's \"Hail Raiser\" threads return against the Atlanta Falcons . Unveiled over the offseason, they include a new \"Spear W\" logo helmet decal and a three-stripe design down the matte helmet. Throwbacks will be represented in Week 15, too. The San Francisco 49ers brought out their 1994 white classics against the Los Angeles Chargers on \"Thursday Night Football.\" Here's a look at the Week 15 uniforms for all 32 NFL teams. Arizona Cardinals Helmet: White Jersey: White Pants: White Atlanta Falcons Helmet: Black Jersey: White Pants: Black Baltimore Ravens Helmet: Black Jersey: White Pants: Purple Buffalo Bills Helmet: Red Jersey: Blue Pants: White Carolina Panthers Helmet: Silver Jersey: Black Pants: Silver Chicago Bears Helmet: Navy Jersey: White Pants: Navy Cincinnati Bengals Helmet: Orange Jersey: White Pants: White Cleveland Browns Helmet: Orange ",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-20T01:35:43Z",
+   "type": "Story",
+   "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+   "description": "Get ready for Lions-Vikings, Browns-Giants, Cowboys-Rams and more. We have picks, predictions and more for 13 remaining games this weekend.",
+   "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+   "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+   "story_id": "50803269",
+   "story": {
+    "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+    "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+    "published": "2026-12-20T01:35:43Z",
+    "text": "Week 15 of the 2026 NFL season is here! The Bengals go up against the Panthers, the Browns travel to MetLife Stadium to meet the Giants and two NFC North foes -- the Lions and Vikings -- face off. We're here to get you ready for the action. First, our NFL Nation reporters take you inside the locker room with the best thing they heard this week, and ESPN Research provides a key stat to know and what's at stake in the games. Then, analytics writer Seth Walder makes a bold prediction for each matchup, fantasy analyst Eric Moody shares fantasy football intel and betting analyst Pamela Maldonado hits betting insights for each contest. We also have Football Power Index (FPI) game projections, and Maldonado, Moody and Walder give us final score picks for every game. Let's get into the full Week 15 slate, which culminates with a \"Monday Night Football\" matchup between the Patriots and Chiefs on ESPN . (Game times are Sunday unless otherwise noted, and all odds are via DraftKings.) Jump to a matchup: JAX-HOU | CIN-CAR | MIA-GB IND-TEN | CLE-NYG | BAL-PIT NO-TB | ATL-WSH | NYJ-ARI DEN-LV | DAL-LAR DET-MIN | NE-KC What ESPN Analytics says ... Jaguars (9-4) at Texans (5-8) Sunday, 1 p.m. ET | CBS | HOU -2.5 (42.5 O/U) What we're hearing on the Jaguars: WR Parker Washington is scheduled to make his return after missing three games because of a right shoulder injury he suffered during practice on Thanksgiving Day. The Jaguars' leader in receiving yards (748) had 15 catches for 255 receiving yards in the two games before his injury. \"They expect me to come back where I left off,\" Washington said. \"That's how I see it. I'm just ready to get back to work.\" -- Michael DiRocco What we're hearing on the Texans: Houston is focusing this week on just the Jaguars, not its slim playoff hopes ( 2% chance ). The Texans know it's an uphill and unlikely climb, but as QB C.J. Stroud said, you never know what can happen. This is wrapping up to be a disappointing 2026 season, but the Texans aren't letting that affect their effort or professionalism. -- DJ Bien-Aime Stat to know: The Jaguars have had seven wins by 17-plus points this season, most in the NFL and their most in franchise history. -- ESPN Research What's at stake: With a win or tie, the Jaguars can clinch their sixth division title and win consecutive division titles for only the second time (1998-99 under Tom Coughlin). -- ESPN Research Bold prediction: Texans edge Will Anderson Jr . will record at least nine pressures, a season high. Anderson will be going against third-string tackle Daniel Faalele , a serious mismatch in Houston's favor. -- Walder Injuries: Jaguars | Texans Fantasy nugget: Stroud has averaged 19.6 fantasy points this season but has thrown only one touchdown pass in each of his past two games after throwing 18 over his previous six starts. Houston has struggled to run the football, and with Jacksonville boasting one of the league's best run defenses, expect a lot of pass attempts from Stroud. He has scored at least 20 fantasy points in four of six career games against the Jaguars, including 23.0 in Week 6. See Week 15 rankings . -- Moody Betting insight: Houston has failed to cover three straight games and is 4-9 against the spread. Even without Trevor Lawrence ( concussion protocol ), Jacksonville's defense can keep this close. The Jaguars allow just 3.7 yards per carry, and Stroud is averaging 6.3 yards per attempt over his past five games. Houston's inability to run effectively makes",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-20T01:39:06Z",
+   "type": "Story",
+   "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "description": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
+   "byline": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
+   "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+   "story_id": "50809979",
+   "story": {
+    "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+    "byline": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
+    "published": "2026-12-20T01:39:06Z",
+    "text": "Week 15 of the 2026 NFL season is underway, with three games in the books. But what will happen in the remaining 13 games? We have 15 predictions from our NFL experts. First, betting analyst Pamela Maldonado picks two underdogs that could win outright. Then, analytics writer Seth Walder projects stat lines for three players. Fantasy football writer Eric Moody suggests three sleepers, and analyst Matt Bowen predicts three players who will find the end zone. Finally, analyst Ben Solak lays out four wild-card predictions. Could the Jaguars pull off an upset win over the home-favorite Texans? Will Packers wide receiver Matthew Golden score a touchdown for the third straight game? And could the Commanders move into first in the NFC East? Let's make 15 big predictions. Jump to: Upset picks | Projected stat lines Fantasy sleepers, surprises TD scorers | Other predictions Maldonado predicts two upsets Jacksonville Jaguars +3 (+131) at Houston Texans I don't need quarterback Trevor Lawrence , who was ruled out Friday after entering concussion protocol Monday , to play for me to like the Jaguars here. Houston averages just 3.6 yards per carry, third lowest in the league, and is facing a Jacksonville defense allowing the sixth-fewest yards per carry (3.7). This would make the Texans' offense even more one-dimensional, which has resulted in quarterback C.J. Stroud throwing an interception in five of his past six games. If the Jaguars force Stroud to carry the offense, they can make enough plays defensively to win. Cleveland Browns +3 (+127) at New York Giants I like the matchup for Browns quarterback Shedeur Sanders . The Giants blitz at the sixth-highest rate in the NFL; Sanders averages 9.9 yards per attempt against the blitz with four touchdowns and zero interceptions. Defensively, Cleveland plays man coverage at a league-high rate; Giants quarterback J.J. McCarthy is ranked bottom-five in completion percentage, touchdown rate and sack rate. Both quarterback matchups favor Cleveland, which is enough for me. Walder predicts three stat lines Jordyn Tyson , WR, New Orleans Saints : 9 targets, 6 receptions, 83 yards and 1 touchdown Tyson has a 74 open score in ESPN's receiver scores , which is tied for eighth best with Detroit's Jameson Williams and just ahead of Dallas' CeeDee Lamb . That's pretty good company, so why hasn't his production been strong? Because he has just a 23 catch score, worst among all wide receivers. But here's the thing about those metrics: Open score is much more stable and a better predictor of future production than catch score. Against the Buccaneers , he should have a particularly strong chance of success when facing Jacob Parrish , who has allowed 1.6 yards per coverage snap this year and scores poorly in our new cornerback scores . Gabe Jacas , Edge, New England Patriots : 1.0 sacks, 5 pressures, 21% pass rush win rate From Weeks 1-10, Jacas had just a 4th percentile pass rush win rate at edge. But he has noticeably ticked up lately, jumping into the 85th percentile from Week 11 on. Against the Chiefs on \" Monday Night Football ,\" Jacas should have a nice matchup in the trenches. After the Chiefs benched Kahlil Benson , Jacas should mostly be up against Jaylon Moore , who has just a 14th percentile pass block win rate. Eric Stokes , CB, Las Vegas Raiders : 4 targets, 1 reception allowed for 9 yards A year ago, Stokes excelled with 0.6 yards per coverage snap, per NFL Next Gen Stats. In 2026, that has jumped all the way ",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-18T22:48:31Z",
+   "type": "Media",
+   "headline": "Will JJettas have a big game vs. the Lions?",
+   "description": "Kevin Seifert on Justin Jefferson being open in the last meeting vs. the Lions and how Minnesota plans to connect.",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50821267/will-jjettas-big-game-vs-lions",
+   "story_id": "50821267"
+  },
+  {
+   "published": "2026-12-18T17:24:27Z",
+   "type": "Story",
+   "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+   "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+   "byline": "Doug Greenberg",
+   "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+   "story_id": "47809892"
+  },
+  {
+   "published": "2026-12-18T13:16:46Z",
+   "type": "Story",
+   "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+   "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+   "byline": null,
+   "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+   "story_id": "50780613"
+  },
+  {
+   "published": "2026-12-18T18:55:23Z",
+   "type": "HeadlineNews",
+   "headline": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
+   "description": "Lions star Jahmyr Gibbs is trending toward playing Sunday night against the Vikings after missing last week's win over the Titans due to a low ankle sprain.",
+   "byline": "Eric Woodyard",
+   "url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
+   "story_id": "50812796"
+  }
+ ],
+ "league_news": [
+  {
+   "published": "2026-12-20T11:40:18Z",
+   "type": "Story",
+   "headline": "Lions-Vikings betting preview: Tips, analysis and our top prop plays",
+   "description": "Odds, analysis and recommended plays to help you bet Sunday night's Lions-Vikings game.",
+   "byline": "Pamela Maldonado",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50672913/nfl-week-15-odds-lions-vikings-betting-preview-props",
+   "story_id": "50672913"
+  },
+  {
+   "published": "2026-12-20T11:00:11Z",
+   "type": "Story",
+   "headline": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
+   "description": "There are cases to be made on both sides with New York being more competitive, even as the losses pile up.",
+   "byline": "Rich Cimini",
+   "url": "https://www.espn.com/nfl/story/_/id/50821272/new-york-jets-aaron-glenn-future",
+   "story_id": "50821272"
+  },
+  {
+   "published": "2026-12-20T11:00:14Z",
+   "type": "Story",
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+   "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "story_id": "49794361"
+  },
+  {
+   "published": "2026-12-20T11:00:21Z",
+   "type": "Story",
+   "headline": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
+   "description": "Morton, who attended Texas Tech like Mahomes, has developed a mentorship with the Chiefs star quarterback. And they could be facing each other on Monday night.",
+   "byline": "Mike Reiss",
+   "url": "https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes",
+   "story_id": "50820408"
+  },
+  {
+   "published": "2026-12-20T11:00:22Z",
+   "type": "Story",
+   "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
+   "description": "With Week 15 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+   "story_id": "49745176"
+  },
+  {
+   "published": "2026-12-20T08:11:02Z",
+   "type": "HeadlineNews",
+   "headline": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
+   "description": "Chicago lost defensive backs Kyler Gordon, Dillon Thieneman and Elijah Hicks to injuries as Buffalo snapped the Bears' eight-game winning streak Saturday night.",
+   "byline": "Courtney Cronin",
+   "url": "https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills",
+   "story_id": "50835805"
+  },
+  {
+   "published": "2026-12-20T07:05:38Z",
+   "type": "HeadlineNews",
+   "headline": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
+   "description": "With another imperfect performance that was simply strong enough to get the job done, the 12-2 Buffalo Bills posted a 34-28 victory over the Chicago Bears at Highmark Stadium on Saturday night, moving to 4-0 this season against the juggernaut NFC North.",
+   "byline": "Nick Suss",
+   "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
+   "story_id": "50835505"
+  },
+  {
+   "published": "2026-12-20T06:33:32Z",
+   "type": "Recap",
+   "headline": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
+   "description": "— After reaching 100th regular-season victories with his 28th four-TD pass outing and clinching the Buffalo Bills their sixth division title in seven years, Josh Allen couldn’t be bothered with the...",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873126",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-20T04:57:07Z",
+   "type": "Media",
+   "headline": "Chicago Bears vs. Buffalo Bills: Game Highlights",
+   "description": "Chicago Bears vs. Buffalo Bills: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50834795/game-highlights",
+   "story_id": "50834795"
+  },
+  {
+   "published": "2026-12-20T06:06:24Z",
+   "type": "Story",
+   "headline": "Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East",
+   "description": "Ex-Bears WR DJ Moore had two TD catches for the Bills, who scored 24 unanswered after a slow start.",
+   "byline": "Nick Suss and Courtney Cronin",
+   "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
+   "story_id": "50832416"
+  },
+  {
+   "published": "2026-12-20T05:06:55Z",
+   "type": "HeadlineNews",
+   "headline": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card chase",
+   "description": "Despite being heavily favored over the four-win Philadelphia Eagles, the Seattle Seahawks needed a second-half rally and an interception on a Hail Mary attempt in the closing seconds to escape Lincoln Financial Field with a 25-17 victory Saturday night.",
+   "byline": "Brady Henderson",
+   "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
+   "story_id": "50834582"
+  },
+  {
+   "published": "2026-12-20T04:47:16Z",
+   "type": "Story",
+   "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+   "description": "Check here for Saturday's top moments and TDs.",
+   "byline": "NFL Nation",
+   "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+   "story_id": "50830268"
+  },
+  {
+   "published": "2026-12-20T06:52:15Z",
+   "type": "Story",
+   "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+   "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Saturday game.",
+   "byline": "NFL Nation",
+   "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+   "story_id": "50812331"
+  },
+  {
+   "published": "2026-12-20T02:31:45Z",
+   "type": "Story",
+   "headline": "Fantasy football Week 15 inactives: Who's in and who's out?",
+   "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+   "byline": "Michael F. Florio",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-20T02:39:14Z",
+   "type": "HeadlineNews",
+   "headline": "Bills DL Landon Jackson exits vs. Bears due to concussion",
+   "description": "The Bills have ruled defensive lineman Landon Jackson out for the remainder of Saturday's game against the Bears with a concussion.",
+   "byline": "Nick Suss",
+   "url": "https://www.espn.com/nfl/story/_/id/50833543/bills-dl-landon-jackson-exits-vs-bears-due-concussion",
+   "story_id": "50833543"
+  },
+  {
+   "published": "2026-12-20T03:22:36Z",
+   "type": "HeadlineNews",
+   "headline": "Bears lose Kyler Gordon in warmups, Dillon Thieneman to concussion against Bills",
+   "description": "Bears cornerback Kyler Gordon was scratched after suffering a hamstring injury during warmups, and safety Dillon Thieneman was ruled out with a concussion Saturday against the Bills.",
+   "byline": "Courtney Cronin",
+   "url": "https://www.espn.com/nfl/story/_/id/50833526/bears-kyler-gordon-late-scratch-vs-bills-hamstring-injury",
+   "story_id": "50833526"
+  },
+  {
+   "published": "2026-12-20T01:17:55Z",
+   "type": "Story",
+   "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+   "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+   "byline": "Anthony Gharib",
+   "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+   "story_id": "50793237"
+  },
+  {
+   "published": "2026-12-20T01:09:38Z",
+   "type": "Story",
+   "headline": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
+   "description": "JSN has 1,613 receiving yards through 14 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
+   "byline": "Brady Henderson",
+   "url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
+   "story_id": "50646627"
+  },
+  {
+   "published": "2026-12-20T02:46:33Z",
+   "type": "Recap",
+   "headline": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes",
+   "description": "— It was beyond halftime when Joe Milton connected with DeVonta Smith on a 77-yard touchdown pass, so it was too long to call it just a slow start for the Seattle Seahawks.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873125",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-20T01:35:43Z",
+   "type": "Story",
+   "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+   "description": "Get ready for Lions-Vikings, Browns-Giants, Cowboys-Rams and more. We have picks, predictions and more for 13 remaining games this weekend.",
+   "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+   "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+   "story_id": "50803269"
+  },
+  {
+   "published": "2026-12-20T01:39:06Z",
+   "type": "Story",
+   "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "description": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
+   "byline": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
+   "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+   "story_id": "50809979"
+  },
+  {
+   "published": "2026-12-20T00:54:55Z",
+   "type": "Story",
+   "headline": "NFL Week 15 Arrivals: Smith-Njigba rocks leather before Seahawks-Eagles",
+   "description": "Players in the NFL show us their best fits to set the tone during pregame in Week 15.",
+   "byline": "ESPN Staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
+   "story_id": "50813336"
+  },
+  {
+   "published": "2026-12-20T00:55:05Z",
+   "type": "Media",
+   "headline": "Seattle Seahawks vs. Philadelphia Eagles: Game Highlights",
+   "description": "Seattle Seahawks vs. Philadelphia Eagles: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50832522/game-highlights",
+   "story_id": "50832522"
+  },
+  {
+   "published": "2026-12-20T03:46:38Z",
+   "type": "HeadlineNews",
+   "headline": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
+   "description": "Eagles running back Saquon Barkley exited with another stinger in the first half, and quarterback Joe Milton III was carted off with an ankle injury in the fourth quarter of Saturday's 25-17 loss to the Seahawks.",
+   "byline": "Tim McManus",
+   "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+   "story_id": "50832077"
+  },
+  {
+   "published": "2026-12-19T21:12:41Z",
+   "type": "HeadlineNews",
+   "headline": "Browns WR Denzel Boston clears concussion protocol but still questionable",
+   "description": "Rookie wide receiver Denzel Boston remains questionable after clearing the concussion protocol for the Browns' game Sunday against the Giants.",
+   "byline": "Daniel Oyefusi",
+   "url": "https://www.espn.com/nfl/story/_/id/50830022/browns-wr-boston-clears-concussion-protocol-questionable",
+   "story_id": "50830022"
+  },
+  {
+   "published": "2026-12-19T20:29:11Z",
+   "type": "HeadlineNews",
+   "headline": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday",
+   "description": "Falcons running back Brian Robinson Jr. will be activated off IR and is expected to play against the Commanders on Sunday.",
+   "byline": "Marc Raimondi",
+   "url": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
+   "story_id": "50829576"
+  },
+  {
+   "published": "2026-12-19T20:02:13Z",
+   "type": "HeadlineNews",
+   "headline": "Dolphins QB Malik Willis returning to face Packers after IR activation",
+   "description": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
+   "byline": "Marcel Louis-Jacques",
+   "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+   "story_id": "50829137"
+  },
+  {
+   "published": "2026-12-19T19:22:42Z",
+   "type": "HeadlineNews",
+   "headline": "Colts commit to kicker Spencer Shrader with multiyear extension",
+   "description": "The Colts have signed kicker Spencer Shrader to a multiyear contract extension, with a source telling ESPN the new deal runs through the 2029 season.",
+   "byline": "Stephen Holder",
+   "url": "https://www.espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
+   "story_id": "50828937"
+  },
+  {
+   "published": "2026-12-19T19:42:26Z",
+   "type": "HeadlineNews",
+   "headline": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+   "description": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury.",
+   "byline": "Mike Reiss",
+   "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
+   "story_id": "50828840"
+  },
+  {
+   "published": "2026-12-19T16:10:46Z",
+   "type": "Story",
+   "headline": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
+   "description": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
+   "byline": "Jason Jordan",
+   "url": "https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title",
+   "story_id": "50821092"
+  }
+ ]
+}
