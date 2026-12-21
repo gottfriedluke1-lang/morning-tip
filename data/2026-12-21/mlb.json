@@ -1,0 +1,23 @@
+{
+ "news": [],
+ "league_news": [
+  {
+   "published": "2026-12-21T11:00:20Z",
+   "type": "Story",
+   "headline": "How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it",
+   "description": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
+   "byline": "Nate Taylor",
+   "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
+   "story_id": "50838948"
+  },
+  {
+   "published": "2026-12-20T18:57:39Z",
+   "type": "HeadlineNews",
+   "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
+   "description": "The Angels' new ownership group has significantly pared down the list of candidates for its new head of baseball operations, sources told ESPN.",
+   "byline": "Alden Gonzalez and Jeff Passan",
+   "url": "https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops",
+   "story_id": "50838704"
+  }
+ ]
+}

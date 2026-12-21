@@ -1,0 +1,82 @@
+{
+ "news": [
+  {
+   "published": "2026-12-21T00:26:01Z",
+   "type": "HeadlineNews",
+   "headline": "David Duval and his son, Brady, win PNC Championship by 3 shots",
+   "description": "David Duval teamed with son Brady in the scramble format and they delivered a three-shot victory in the PNC Championship on Sunday.",
+   "byline": null,
+   "url": "https://www.espn.com/golf/story/_/id/50842331/david-duval-son-brady-win-pnc-championship-3-shots",
+   "story_id": "50842331"
+  }
+ ],
+ "events": [
+  {
+   "name": "PGA Tour Q-School presented by Korn Ferry",
+   "date": "2026-12-10T05:00Z",
+   "status": null,
+   "leaders": [
+    {
+     "pos": null,
+     "name": "Rico Hoey",
+     "score": "-14"
+    },
+    {
+     "pos": null,
+     "name": "Adrien Dumont de Chassart",
+     "score": "-13"
+    },
+    {
+     "pos": null,
+     "name": "Matthew Watkins",
+     "score": "-11"
+    },
+    {
+     "pos": null,
+     "name": "Thomas Ponder",
+     "score": "-11"
+    },
+    {
+     "pos": null,
+     "name": "Greyson Sigg",
+     "score": "-11"
+    },
+    {
+     "pos": null,
+     "name": "Adam Svensson",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "John Pak",
+     "score": "-10"
+    },
+    {
+     "pos": null,
+     "name": "Filip Jakubcik",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "A.J. Ewart",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Danny Walker",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Luke Potter",
+     "score": "-9"
+    },
+    {
+     "pos": null,
+     "name": "Chandler Blanchet",
+     "score": "-8"
+    }
+   ]
+  }
+ ]
+}
