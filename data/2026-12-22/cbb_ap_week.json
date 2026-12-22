@@ -1,0 +1,884 @@
+{
+ "Illinois": [
+  {
+   "date": "2026-12-21T00:30Z",
+   "id": "401913533",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Missouri Tigers",
+   "opp_abbr": "MIZ",
+   "us": "103",
+   "them": "91",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN2"
+   ]
+  }
+ ],
+ "Texas": [
+  {
+   "date": "2026-12-17T02:10Z",
+   "id": "401906873",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Memphis Tigers",
+   "opp_abbr": "MEM",
+   "us": "88",
+   "them": "76",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-12-22T01:00Z",
+   "id": "401906874",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Prairie View A&M Panthers",
+   "opp_abbr": "PV",
+   "us": "117",
+   "them": "55",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SECN+"
+   ]
+  }
+ ],
+ "Houston": [
+  {
+   "date": "2026-12-13T20:30Z",
+   "id": "401921705",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "LSU Tigers",
+   "opp_abbr": "LSU",
+   "us": "63",
+   "them": "76",
+   "result": "L",
+   "status": "Final",
+   "note": "Houston Hoopfest",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-12-20T18:00Z",
+   "id": "401909703",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Florida State Seminoles",
+   "opp_abbr": "FSU",
+   "us": "81",
+   "them": "70",
+   "result": "W",
+   "status": "Final",
+   "note": "Jacksonville Hoops Showdown",
+   "tv": [
+    "ESPN2"
+   ]
+  }
+ ],
+ "LSU": [
+  {
+   "date": "2026-12-13T20:30Z",
+   "id": "401921705",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Houston Cougars",
+   "opp_abbr": "HOU",
+   "us": "76",
+   "them": "63",
+   "result": "W",
+   "status": "Final",
+   "note": "Houston Hoopfest",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "id": "401920419",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "High Point Panthers",
+   "opp_abbr": "HPU",
+   "us": "113",
+   "them": "74",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SECN+"
+   ]
+  }
+ ],
+ "Michigan State": [
+  {
+   "date": "2026-12-19T22:00Z",
+   "id": "401921675",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Gonzaga Bulldogs",
+   "opp_abbr": "GONZ",
+   "us": "76",
+   "them": "74",
+   "result": "W",
+   "status": "Final",
+   "note": "Acrisure Series",
+   "tv": [
+    "CBS"
+   ]
+  }
+ ],
+ "Duke": [
+  {
+   "date": "2026-12-16T00:00Z",
+   "id": "401909570",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Campbell Fighting Camels",
+   "opp_abbr": "CAM",
+   "us": "80",
+   "them": "69",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ACC Network"
+   ]
+  },
+  {
+   "date": "2026-12-18T01:00Z",
+   "id": "401909691",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Grambling Tigers",
+   "opp_abbr": "GRAM",
+   "us": "99",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ACC Network"
+   ]
+  },
+  {
+   "date": "2026-12-22T00:00Z",
+   "id": "401909692",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Texas Tech Red Raiders",
+   "opp_abbr": "TTU",
+   "us": "68",
+   "them": "48",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "Prime Video"
+   ]
+  }
+ ],
+ "Virginia": [
+  {
+   "date": "2026-12-13T17:00Z",
+   "id": "401920432",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Western Carolina Catamounts",
+   "opp_abbr": "WCU",
+   "us": "92",
+   "them": "54",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "CW"
+   ]
+  },
+  {
+   "date": "2026-12-20T20:00Z",
+   "id": "401920433",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "UConn Huskies",
+   "opp_abbr": "CONN",
+   "us": "70",
+   "them": "59",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN"
+   ]
+  }
+ ],
+ "Vanderbilt": [
+  {
+   "date": "2026-12-18T22:00Z",
+   "id": "401921828",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Southern Indiana Screaming Eagles",
+   "opp_abbr": "USI",
+   "us": "93",
+   "them": "66",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SECN+"
+   ]
+  },
+  {
+   "date": "2026-12-21T22:00Z",
+   "id": "401921829",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Milwaukee Panthers",
+   "opp_abbr": "MILW",
+   "us": "93",
+   "them": "62",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SECN+"
+   ]
+  }
+ ],
+ "Florida": [
+  {
+   "date": "2026-12-18T23:00Z",
+   "id": "401911353",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Grand Canyon Lopes",
+   "opp_abbr": "GCU",
+   "us": "92",
+   "them": "88",
+   "result": "W",
+   "status": "Final",
+   "note": "Jacksonville Hoops Showdown",
+   "tv": [
+    "ESPNU"
+   ]
+  },
+  {
+   "date": "2026-12-22T00:00Z",
+   "id": "401906777",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Florida A&M Rattlers",
+   "opp_abbr": "FAMU",
+   "us": "109",
+   "them": "48",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SEC Network"
+   ]
+  }
+ ],
+ "UCLA": [
+  {
+   "date": "2026-12-14T01:00Z",
+   "id": "401921890",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Washington Huskies",
+   "opp_abbr": "WASH",
+   "us": "91",
+   "them": "78",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "BTN"
+   ]
+  },
+  {
+   "date": "2026-12-19T21:30Z",
+   "id": "401924862",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Quinnipiac Bobcats",
+   "opp_abbr": "QUIN",
+   "us": "114",
+   "them": "46",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "NBCSN"
+   ]
+  }
+ ],
+ "Arizona": [
+  {
+   "date": "2026-12-19T23:30Z",
+   "id": "401909747",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Arkansas Razorbacks",
+   "opp_abbr": "ARK",
+   "us": "81",
+   "them": "72",
+   "result": "W",
+   "status": "Final",
+   "note": "Desert Diamond Hall of Fame Series - Phoenix",
+   "tv": [
+    "ESPN"
+   ]
+  },
+  {
+   "date": "2026-12-22T02:00Z",
+   "id": "401909748",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Northern Illinois Huskies",
+   "opp_abbr": "NIU",
+   "us": "91",
+   "them": "60",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "CBSSN"
+   ]
+  }
+ ],
+ "Kansas": [
+  {
+   "date": "2026-12-13T01:00Z",
+   "id": "401909792",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "UConn Huskies",
+   "opp_abbr": "CONN",
+   "us": "77",
+   "them": "84",
+   "result": "L",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "Fox"
+   ]
+  },
+  {
+   "date": "2026-12-19T17:00Z",
+   "id": "401909793",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Ohio State Buckeyes",
+   "opp_abbr": "OSU",
+   "us": "90",
+   "them": "82",
+   "result": "W",
+   "status": "Final",
+   "note": "CBS Sports Classic",
+   "tv": [
+    "CBS"
+   ]
+  }
+ ],
+ "Indiana": [
+  {
+   "date": "2026-12-18T22:30Z",
+   "id": "401916294",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Missouri Tigers",
+   "opp_abbr": "MIZ",
+   "us": "92",
+   "them": "57",
+   "result": "W",
+   "status": "Final",
+   "note": "Bad Boy Mowers Series",
+   "tv": [
+    "FS1"
+   ]
+  }
+ ],
+ "St. John's": [
+  {
+   "date": "2026-12-20T01:30Z",
+   "id": "401920466",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "DePaul Blue Demons",
+   "opp_abbr": "DEP",
+   "us": "72",
+   "them": "61",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "Peacock"
+   ]
+  }
+ ],
+ "USC": [
+  {
+   "date": "2026-12-13T19:00Z",
+   "id": "401921136",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Texas Tech Red Raiders",
+   "opp_abbr": "TTU",
+   "us": "69",
+   "them": "63",
+   "result": "W",
+   "status": "Final",
+   "note": "USLBM Coast to Coast Challenge",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-12-19T21:30Z",
+   "id": "401920883",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Jacksonville Dolphins",
+   "opp_abbr": "JAX",
+   "us": "97",
+   "them": "52",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "Peacock"
+   ]
+  }
+ ],
+ "Texas Tech": [
+  {
+   "date": "2026-12-13T19:00Z",
+   "id": "401921136",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "USC Trojans",
+   "opp_abbr": "USC",
+   "us": "63",
+   "them": "69",
+   "result": "L",
+   "status": "Final",
+   "note": "USLBM Coast to Coast Challenge",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-12-16T00:30Z",
+   "id": "401921137",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Incarnate Word Cardinals",
+   "opp_abbr": "UIW",
+   "us": "79",
+   "them": "35",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN+"
+   ]
+  },
+  {
+   "date": "2026-12-22T00:00Z",
+   "id": "401909692",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Duke Blue Devils",
+   "opp_abbr": "DUKE",
+   "us": "48",
+   "them": "68",
+   "result": "L",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "Prime Video"
+   ]
+  }
+ ],
+ "Utah State": [
+  {
+   "date": "2026-12-13T03:00Z",
+   "id": "401925714",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Winthrop Eagles",
+   "opp_abbr": "WIN",
+   "us": "127",
+   "them": "72",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "CW"
+   ]
+  },
+  {
+   "date": "2026-12-20T02:00Z",
+   "id": "401925870",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Tulsa Golden Hurricane",
+   "opp_abbr": "TLSA",
+   "us": "80",
+   "them": "69",
+   "result": "W",
+   "status": "Final",
+   "note": "Texas Legends Classic",
+   "tv": [
+    "CBSSN"
+   ]
+  },
+  {
+   "date": "2026-12-21T23:30Z",
+   "id": "401911216",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "George Washington Revolutionaries",
+   "opp_abbr": "GW",
+   "us": "66",
+   "them": "78",
+   "result": "L",
+   "status": "Final",
+   "note": "Texas Legends Classic",
+   "tv": [
+    "CBSSN"
+   ]
+  }
+ ],
+ "Miami": [
+  {
+   "date": "2026-12-17T00:00Z",
+   "id": "401921725",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Alcorn State Braves",
+   "opp_abbr": "ALCN",
+   "us": "119",
+   "them": "56",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ACCNX"
+   ]
+  },
+  {
+   "date": "2026-12-21T18:00Z",
+   "id": "401921726",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "South Carolina Upstate Spartans",
+   "opp_abbr": "UPST",
+   "us": "97",
+   "them": "69",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ACCNX"
+   ]
+  }
+ ],
+ "Ole Miss": [
+  {
+   "date": "2026-12-16T00:00Z",
+   "id": "401920754",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Youngstown State Penguins",
+   "opp_abbr": "YSU",
+   "us": "94",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SECN+"
+   ]
+  },
+  {
+   "date": "2026-12-20T00:00Z",
+   "id": "401918964",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "NC State Wolfpack",
+   "opp_abbr": "NCSU",
+   "us": "84",
+   "them": "66",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPNU"
+   ]
+  }
+ ],
+ "Nebraska": [
+  {
+   "date": "2026-12-13T00:00Z",
+   "id": "401921690",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Missouri Tigers",
+   "opp_abbr": "MIZ",
+   "us": "83",
+   "them": "75",
+   "result": "W",
+   "status": "Final/OT",
+   "note": "Bad Boy Mowers Series",
+   "tv": [
+    "ESPNU"
+   ]
+  },
+  {
+   "date": "2026-12-18T00:00Z",
+   "id": "401920927",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Mount St. Mary's Mountaineers",
+   "opp_abbr": "MSM",
+   "us": "105",
+   "them": "47",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "BTN"
+   ]
+  },
+  {
+   "date": "2026-12-20T21:00Z",
+   "id": "401919766",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Fairleigh Dickinson Knights",
+   "opp_abbr": "FDU",
+   "us": "99",
+   "them": "57",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "BTN"
+   ]
+  }
+ ],
+ "UConn": [
+  {
+   "date": "2026-12-13T01:00Z",
+   "id": "401909792",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Kansas Jayhawks",
+   "opp_abbr": "KU",
+   "us": "84",
+   "them": "77",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "Fox"
+   ]
+  },
+  {
+   "date": "2026-12-16T00:00Z",
+   "id": "401920689",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Delaware State Hornets",
+   "opp_abbr": "DSU",
+   "us": "97",
+   "them": "54",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "truTV"
+   ]
+  },
+  {
+   "date": "2026-12-20T20:00Z",
+   "id": "401920433",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Virginia Cavaliers",
+   "opp_abbr": "UVA",
+   "us": "59",
+   "them": "70",
+   "result": "L",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN"
+   ]
+  }
+ ],
+ "West Virginia": [
+  {
+   "date": "2026-12-13T20:00Z",
+   "id": "401921769",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Coppin State Eagles",
+   "opp_abbr": "COPP",
+   "us": "89",
+   "them": "47",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN+"
+   ]
+  },
+  {
+   "date": "2026-12-17T00:00Z",
+   "id": "401921770",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Northern Arizona Lumberjacks",
+   "opp_abbr": "NAU",
+   "us": "82",
+   "them": "65",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN+"
+   ]
+  },
+  {
+   "date": "2026-12-19T20:45Z",
+   "id": "401909735",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "Wake Forest Demon Deacons",
+   "opp_abbr": "WAKE",
+   "us": "83",
+   "them": "69",
+   "result": "W",
+   "status": "Final",
+   "note": "Rocket Money Holiday Hoopfest",
+   "tv": [
+    "ESPN2"
+   ]
+  },
+  {
+   "date": "2026-12-22T00:00Z",
+   "id": "401921771",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "South Carolina State Bulldogs",
+   "opp_abbr": "SCST",
+   "us": "89",
+   "them": "64",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "ESPN+"
+   ]
+  }
+ ],
+ "Texas A&M": [
+  {
+   "date": "2026-12-18T00:00Z",
+   "id": "401920813",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Holy Cross Crusaders",
+   "opp_abbr": "HC",
+   "us": "86",
+   "them": "70",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SEC Network"
+   ]
+  },
+  {
+   "date": "2026-12-21T19:00Z",
+   "id": "401920814",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "North Florida Ospreys",
+   "opp_abbr": "UNF",
+   "us": "95",
+   "them": "73",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SECN+"
+   ]
+  }
+ ],
+ "Tennessee": [
+  {
+   "date": "2026-12-17T01:00Z",
+   "id": "401906857",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Morehead State Eagles",
+   "opp_abbr": "MORE",
+   "us": "82",
+   "them": "41",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SEC Network"
+   ]
+  },
+  {
+   "date": "2026-12-20T21:00Z",
+   "id": "401906858",
+   "completed": true,
+   "home_away": "home",
+   "opponent": "Marist Red Foxes",
+   "opp_abbr": "MRST",
+   "us": "62",
+   "them": "33",
+   "result": "W",
+   "status": "Final",
+   "note": "",
+   "tv": [
+    "SEC Network"
+   ]
+  }
+ ],
+ "Kentucky": [
+  {
+   "date": "2026-12-19T19:45Z",
+   "id": "401912714",
+   "completed": true,
+   "home_away": "away",
+   "opponent": "North Carolina Tar Heels",
+   "opp_abbr": "UNC",
+   "us": "105",
+   "them": "74",
+   "result": "W",
+   "status": "Final",
+   "note": "CBS Sports Classic",
+   "tv": [
+    "CBS"
+   ]
+  }
+ ]
+}

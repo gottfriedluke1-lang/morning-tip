@@ -1,0 +1,951 @@
+{
+ "schedule": {
+  "record": "17-12-7",
+  "last": [
+   {
+    "date": "2026-12-02T00:00Z",
+    "id": "401892833",
+    "name": "Florida Panthers at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "3",
+      "winner": false
+     },
+     {
+      "abbr": "FLA",
+      "home": false,
+      "score": "6",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "Scripps Sports",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-04T00:30Z",
+    "id": "401892847",
+    "name": "New York Islanders at Philadelphia Flyers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "PHI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Disney+",
+     "ESPN+",
+     "Hulu"
+    ]
+   },
+   {
+    "date": "2026-12-05T00:00Z",
+    "id": "401892855",
+    "name": "San Jose Sharks at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "SJ",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "NBC Sports BA",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-07T18:00Z",
+    "id": "401892877",
+    "name": "Colorado Avalanche at New York Islanders",
+    "status": "Final/SO",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "1",
+      "winner": false
+     },
+     {
+      "abbr": "COL",
+      "home": false,
+      "score": "2",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "NHL Net"
+    ]
+   },
+   {
+    "date": "2026-12-11T00:00Z",
+    "id": "401892899",
+    "name": "Calgary Flames at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "CGY",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-12T00:00Z",
+    "id": "401892907",
+    "name": "New York Islanders at Carolina Hurricanes",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "CAR",
+      "home": true,
+      "score": "3",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "CARNHL"
+    ]
+   },
+   {
+    "date": "2026-12-16T02:00Z",
+    "id": "401892940",
+    "name": "New York Islanders at Utah Mammoth",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "UTA",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Utah 16",
+     "Mammoth+"
+    ]
+   },
+   {
+    "date": "2026-12-17T02:00Z",
+    "id": "401892943",
+    "name": "New York Islanders at Colorado Avalanche",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "COL",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "KTVD-TV (My20)",
+     "KUSA-TV (9NEWS)"
+    ]
+   },
+   {
+    "date": "2026-12-19T03:00Z",
+    "id": "401892960",
+    "name": "New York Islanders at Vegas Golden Knights",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "VGK",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Scripps Sports"
+    ]
+   },
+   {
+    "date": "2026-12-21T00:00Z",
+    "id": "401892975",
+    "name": "New York Rangers at New York Islanders",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "4",
+      "winner": true
+     },
+     {
+      "abbr": "NYR",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG",
+     "MSG2"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-23T00:00Z",
+    "id": "401892984",
+    "name": "Boston Bruins at New York Islanders",
+    "status": "12/22 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "BOS",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   },
+   {
+    "date": "2026-12-27T00:00Z",
+    "id": "401892995",
+    "name": "New York Islanders at Boston Bruins",
+    "status": "12/26 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "BOS",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   },
+   {
+    "date": "2026-12-28T00:00Z",
+    "id": "401893010",
+    "name": "Ottawa Senators at New York Islanders",
+    "status": "12/27 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "OTT",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG2"
+    ]
+   },
+   {
+    "date": "2026-12-30T21:00Z",
+    "id": "401893030",
+    "name": "Washington Capitals at New York Islanders",
+    "status": "12/30 - 4:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "MNMT"
+    ]
+   }
+  ]
+ },
+ "recent": [
+  {
+   "game": {
+    "date": "2026-12-21T00:00Z",
+    "id": "401892975",
+    "name": "New York Rangers at New York Islanders",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "4",
+      "winner": true
+     },
+     {
+      "abbr": "NYR",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG",
+     "MSG2"
+    ]
+   },
+   "headline": "Matthew Schaefer scores twice, lifts Islanders past Rangers 4-3 in overtime",
+   "recap": "NEW YORK -- — Matthew Schaefer scored his second goal of the game at 1:47 of overtime and the New York Islanders rallied to beat the New York Rangers 4-3 on Sunday bight. Schaefer put the puck in off a short rebound after Simon Holmstrom jammed the puck into goalie Dylan Garand on a breakaway. Quinn Finley and Jean-Gabriel Pageau also scored, Mathew Barzal had two assists and the Islanders overcame a two-goal deficit for their third victory in four games. Ilya Sorokin made 21 saves before leaving at 7:22 of the the third period. Semyon Varlamov made four saves in relief. Alexis Lafreniere scored twice and Gabe Perreault had a goal and an assist for the Rangers. They lost their third straight game. Dylan stopped 26 shots. With Garand off for an extra attacker, Lafreniere buried the rebound of Will Cuylle’s long shot to tie it at 3 with 1:45 remaining in regulation. Pageau gave the Islanders a 3-2 lead with a short-handed goal 36 seconds into the third period. Casey Cizikas sprung Pageau, who shielded the puck on his backhand from J.T. Miller’s poke check before shifting to his forehand and beating Garand. The Islanders announced Sunday that captain Bo Horvat is expected to miss four to six weeks because of a lower-body injury sustained Friday at Vegas. Up next Rangers: Host New Jersey on Tuesday night. Islanders: Host Boston on Tuesday night. ------ See AP’s full NHL coverage here",
+   "videos": [
+    {
+     "title": "Gabe Perreault lights the lamp for Rangers",
+     "url": "https://www.espn.com/video/clip/_/id/50843210/gabe-perreault-lights-lamp-rangers"
+    },
+    {
+     "title": "Alexis Lafreniere notches goal on the power play",
+     "url": "https://www.espn.com/video/clip/_/id/50843699/alexis-lafreniere-notches-goal-power-play"
+    },
+    {
+     "title": "Matthew Schaefer lights the lamp for Islanders",
+     "url": "https://www.espn.com/video/clip/_/id/50843773/matthew-schaefer-lights-lamp-islanders"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-21T20:39:45Z",
+   "type": "HeadlineNews",
+   "headline": "Rangers file complaint to NHL over 'obvious' missed calls in loss to Islanders",
+   "description": "The Rangers have lodged a complaint with the NHL in the wake of Sunday's 4-3 overtime loss vs. the rival Islanders, citing \"obvious\" missed calls by officials.",
+   "byline": "Greg Wyshynski",
+   "url": "https://www.espn.com/nhl/story/_/id/50850841/rangers-lodge-complaint-nhl-missed-calls-vs-isles",
+   "story_id": "50850841",
+   "story": {
+    "headline": "Rangers file complaint to NHL over 'obvious' missed calls in loss to Islanders",
+    "byline": "Greg Wyshynski",
+    "published": "2026-12-21T20:39:45Z",
+    "text": "The New York Rangers have lodged a complaint with NHL commissioner Gary Bettman over their 4-3 overtime loss at the rival New York Islanders on Sunday, citing two \"obvious\" missed calls by on-ice officials. \"New York Rangers management abhors the obvious missed high stick and too many men calls in last night's game against the Islanders leading directly to the winning goal in overtime. Each point in a tight playoff race is incredibly valuable, especially with two teams next to each other in the standings,\" the team said in a statement. \"We have lodged a complaint directly with the commissioner and expect the league will take it seriously.\" The Rangers (39 points) are two points in back of the Islanders (41), who are third in the Metro Division while their rivals are outside the playoff picture entering Monday's games. Rangers coach Mike Sullivan said he lacked the words to express his disappointment with the officiating after the loss to the Islanders. Specifically, Sullivan said the game-winning scoring play should have been halted when Islanders defenseman Matthew Schaefer appeared to hit the puck with a high stick in the defensive zone moments before ending the game with a goal at 1:47 of overtime. \"We can't challenge it. It's not reviewable. It's clear in my mind [the puck is] over his head,\" Sullivan said. The NHL coach's challenge can be used on a missed stoppage of play only in the offensive zone before a goal, not the defensive zone. Sullivan also said the Islanders got away with having too many men on the ice earlier in that overtime sequence. \"The too many men on the ice right before it,\" he said. \"I'm sorry, they gain 40 feet [defensively]. We had a 3-on-1. I have no words.\" The NHL declined comment on the Rangers' statement. Schaefer, who had two goals in the game, became the first teenage NHL player to score four career overtime goals. He added some more heat to this rivalry after the game, telling the crowd in an interview, \"This is our ice, this is our state.\" This isn't the first public criticism from the Rangers toward the NHL from a rules perspective. In 2021, the team was fined $250,000 by the league after the Rangers called Department of Player Safety head George Parros \"unfit to continue in his current role\" after Capitals forward Tom Wilson was fined but not suspended for altercations with New York forwards Pavel Buchnevich and Artemi Panarin. \"While we don't expect our Clubs to agree with every decision rendered by the Department of Player Safety, the extent to which the Rangers expressed their disagreement was unacceptable,\" said Bettman at the time, citing the \"personal\" nature of the critique.",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-21T11:07:53Z",
+   "type": "Story",
+   "headline": "NHL Tonight: Canes-Knights Cup Final rematch highlights five-game Monday schedule",
+   "description": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nhl/story/_/id/50836914/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+   "story_id": "50836914",
+   "story": {
+    "headline": "NHL Tonight: Canes-Knights Cup Final rematch highlights five-game Monday schedule",
+    "byline": "ESPN staff",
+    "published": "2026-12-21T11:07:53Z",
+    "text": "The NHL's Monday matinee schedule continues this week, and there's also a massive interconference showdown in the nightcap. In all, five games dot the league's schedule today, with various stats and storylines of interest in each. Read on for a look at what you need to know for each of the games, including betting info and broadcast details. Odds are provided by DraftKings and subject to change. Washington Capitals at Toronto Maple Leafs 2 p.m. ET (ESPN+/NHL Network) | WSH -148, O/U: 6.5 Neither team comes into this one hot; the Leafs have lost four in a row, while the Caps dropped their last two games. This is the first of three games that the teams will play this season, as they'll hit D.C. for a Jan. 4 matchup and return to Toronto for the closer on March 28. As play begins Monday, Washington is on the outside of the playoff picture, five points behind the Islanders for the No. 3 spot in the Metro. Toronto is 11 back of Buffalo for the second wild card. Alex Tuch (16 goals) and Lane Hutson (19 assists) lead in those respective categories for the Capitals while Auston Matthews is tops in both for the Leafs (16 goals, 22 assists). St. Louis Blues at Florida Panthers 7 p.m. ET (ESPN+) | FLA -198, O/U: 6.5 Thanks to their Hockey Hall of Fame father Keith, Matthew and Brady Tkachuk spent formative years in the St. Louis area. They combined on the first goal in a 4-1 win in St. Louis back on Nov. 14, and will look to keep that momentum going here. Brady's 17 goals are the most by a Panther this season, while Matthew's 33 assists are likewise in that stat. The Blues are led by linemates Jimmy Snuggerud (20 goals) and Robert Thomas (32 assists). Will the Blues stick with Joel Hofer in goal for this one? He allowed all four tallies in the earlier matchup, but he's also been considerably better than backup Jordan Binnington ; Hofer has a 2.41 goals-against average and .918 save percentage, compared to 4.85 and .848, respectively, for Binnington. Columbus Blue Jackets at Philadelphia Flyers 7 p.m. ET (ESPN+) | CBJ -115, O/U: 5.5 Despite their position outside the playoff mix as games begin Monday -- the Flyers are sixth in the Metro and the Blue Jackets are seventh -- both clubs enter this one on a winning streak. Columbus was a rude host to the Kraken (4-3 win in OT) and the Kings (6-5 shootout win); after this quick trip to Philly they'll host the Canadiens before the holiday break. Philadelphia has knocked off the Flames, Panthers, Rangers and Red Wings at home -- as well as the Bruins in Boston on Sunday -- and this is their final game before taking their break. If the previous games in the season series are any indication, this one should be tightly contested; the Blue Jackets won 4-3 in OT on Oct. 27, then the Flyers won 4-3 in regulation on Nov. 14. Utah Mammoth at Vancouver Canucks 9 p.m. ET (ESPN+) | UTA -278, O/U: 6.5 The Mammoth are looking for a quick rebound here after an OT loss in Edmonton on Saturday afternoon. Logan Cooley was out for that game, but it's possible he makes his return on Monday. The Canucks have lost three straight following a win over L.A. on Dec. 12. Elias Pettersson left Wednesday's game against the Ducks after just 1:24 of ice time, but he is also a possibility to lace 'em up here. Typically, opposing teams use games against Vancouver as a \"get right\" outing -- the Canucks have won only seven games out of 38. But one of those seven was against the Mammoth. Will this be No. 8? Carolina Hurricanes at Vegas Gold",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-21T09:11:40Z",
+   "type": "Preview",
+   "headline": "Boston brings losing streak into matchup with New York",
+   "description": "Boston Bruins (19-16-1, in the Atlantic Division) vs. New York Islanders (17-12-7, in the Metropolitan Division)",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/preview?gameId=401892984",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-21T04:47:50Z",
+   "type": "HeadlineNews",
+   "headline": "Rangers coach Mike Sullivan angered by missed OT calls in loss to Islanders",
+   "description": "Rangers coach Mike Sullivan said he lacked the words to express his disappointment with the officiating during his team's 4-3 overtime loss to the rival Islanders on Sunday night.",
+   "byline": "Greg Wyshynski",
+   "url": "https://www.espn.com/nhl/story/_/id/50845191/rangers-coach-mike-sullivan-angered-missed-ot-calls-loss-islanders",
+   "story_id": "50845191",
+   "story": {
+    "headline": "Rangers coach Mike Sullivan angered by missed OT calls in loss to Islanders",
+    "byline": "Greg Wyshynski",
+    "published": "2026-12-21T04:47:50Z",
+    "text": "ELMONT, N.Y. -- New York Rangers coach Mike Sullivan said he lacked the words to express his disappointment with the officiating during his team's 4-3 overtime loss to the rival New York Islanders on Sunday night. \"I'm angry about a lot of things. I'm happy that we got a point,\" he said. Specifically, Sullivan said the winning scoring play should have been halted when Islanders defenseman Matthew Schaefer appeared to hit the puck with a high stick in the defensive zone moments before Schaefer ended the game at 1:47 of overtime with his second goal of the night. \"We can't challenge it. It's not reviewable. It's clear in my mind [the puck is] over his head,\" Sullivan said. The NHL coach's challenge can be used on a missed stoppage of play only in the offensive zone before a goal, not the defensive zone. Sullivan also said the Islanders got away with having too many men on the ice earlier in that overtime sequence. \"The too many men on the ice right before it,\" he said. \"I'm sorry, they gain 40 feet [defensively]. We had a 3-on-1. I have no words.\" While the Rangers left UBS Arena angered, the Islanders were happy with their resilient effort to rally for the win. They found out before the game that captain Bo Horvat , their leading scorer, will be out four to six weeks with a lower-body injury . They also lost starting goalie Ilya Sorokin in the third period to injury. Backup Semyon Varlamov entered the game and earned the win. Coach Peter DeBoer had no update on Sorokin after the game. Leading the Islanders' winning effort was Schaefer, who made history as the first teenage NHL player to score four career overtime goals. After the game, he told the crowd in an interview, \"This is our ice, this is our state.\" \"I mean, it's awesome. It's such a good rivalry. They're right next to us and we're right next to them, so that's just the fun of hockey when you can play a team that close and your fanbases are kind of going at it. There's never a dull moment in an arena,\" said Schaefer, who scored a goal for the first time since Nov. 17. Schaefer skated a career-high 33:38 in the game, topping the 32:16 he played against Nashville in October. \"He looked like he could skate all night,\" DeBoer said. \"He had that juice tonight. How you bottle that up, I don't know. How he plays the four games on the road and then shows up after flying cross country and has that much energy in his legs ... I guess that's being 19 years old and not knowing any better. He was fantastic.\"",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-21T03:04:49Z",
+   "type": "Media",
+   "headline": "New York Rangers vs. New York Islanders: Game Highlights",
+   "description": "New York Rangers vs. New York Islanders: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50844777/game-highlights",
+   "story_id": "50844777"
+  },
+  {
+   "published": "2026-12-21T03:01:33Z",
+   "type": "Recap",
+   "headline": "Matthew Schaefer scores twice, lifts Islanders past Rangers 4-3 in overtime",
+   "description": "— Matthew Schaefer scored his second goal of the game at 1:47 of overtime and the New York Islanders rallied to beat the New York Rangers 4-3 on Sunday bight.",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/recap?gameId=401892975",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-21T07:08:21Z",
+   "type": "HeadlineNews",
+   "headline": "Islanders lose top scorer Bo Horvat for 4-6 weeks with lower body injury",
+   "description": "The New York Islanders will be without captain Bo Horvat, their leading goal scorer, for 4-6 weeks due to a lower body injury.",
+   "byline": "Greg Wyshynski",
+   "url": "https://www.espn.com/nhl/story/_/id/50843220/islanders-lose-horvat-4-6-weeks-lower-body-injury",
+   "story_id": "50843220",
+   "story": {
+    "headline": "Islanders lose top scorer Bo Horvat for 4-6 weeks with lower body injury",
+    "byline": "Greg Wyshynski",
+    "published": "2026-12-21T07:08:21Z",
+    "text": "The New York Islanders will be without captain Bo Horvat , their leading goal scorer, for 4-6 weeks due to a lower body injury, the team announced on Sunday. Coach Pete DeBoer said Horvat would miss Sunday night's game against the rival New York Rangers . The team later clarified that the center could miss at least a month and perhaps longer. Horvat, 31, had 13 goals in 35 games to lead the Islanders, along with 16 assists. His 29 points ranked second to star defenseman Matthew Schaefer (31 points). He sustained his injury during the final two minutes of the third period in their 3-2 overtime win against the Vegas Golden Knights , with his final shift coming with 1:03 left in regulation. Horvat is in his fifth year with the Islanders, having been the 16th captain in franchise history in September after Anders Lee signed with the Utah Mammoth last summer. The Islanders entered Sunday night in third place in the Metro Division.",
+    "embedded_posts": []
+   }
+  }
+ ],
+ "standings_east": [
+  {
+   "team": "CAR",
+   "div": "M",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 36,
+   "w": 27,
+   "l": 6,
+   "otl": 3,
+   "pts": 57,
+   "pct": 0.792,
+   "rw": 23,
+   "gf": 143,
+   "ga": 77,
+   "l10": "7-3-0",
+   "streak": "L1"
+  },
+  {
+   "team": "NJD",
+   "div": "M",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 37,
+   "w": 27,
+   "l": 10,
+   "otl": 0,
+   "pts": 54,
+   "pct": 0.73,
+   "rw": 21,
+   "gf": 150,
+   "ga": 103,
+   "l10": "8-2-0",
+   "streak": "L1"
+  },
+  {
+   "team": "OTT",
+   "div": "A",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 38,
+   "w": 23,
+   "l": 10,
+   "otl": 5,
+   "pts": 51,
+   "pct": 0.671,
+   "rw": 20,
+   "gf": 122,
+   "ga": 104,
+   "l10": "6-2-2",
+   "streak": "W1"
+  },
+  {
+   "team": "FLA",
+   "div": "A",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 37,
+   "w": 21,
+   "l": 11,
+   "otl": 5,
+   "pts": 47,
+   "pct": 0.635,
+   "rw": 18,
+   "gf": 124,
+   "ga": 109,
+   "l10": "6-2-2",
+   "streak": "L1"
+  },
+  {
+   "team": "TBL",
+   "div": "A",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 36,
+   "w": 20,
+   "l": 12,
+   "otl": 4,
+   "pts": 44,
+   "pct": 0.611,
+   "rw": 17,
+   "gf": 114,
+   "ga": 109,
+   "l10": "4-4-2",
+   "streak": "L1"
+  },
+  {
+   "team": "MTL",
+   "div": "A",
+   "div_seq": 4,
+   "wc_seq": 1,
+   "gp": 37,
+   "w": 18,
+   "l": 12,
+   "otl": 7,
+   "pts": 43,
+   "pct": 0.581,
+   "rw": 12,
+   "gf": 108,
+   "ga": 111,
+   "l10": "4-3-3",
+   "streak": "W1"
+  },
+  {
+   "team": "BUF",
+   "div": "A",
+   "div_seq": 5,
+   "wc_seq": 2,
+   "gp": 36,
+   "w": 18,
+   "l": 13,
+   "otl": 5,
+   "pts": 41,
+   "pct": 0.569,
+   "rw": 12,
+   "gf": 117,
+   "ga": 118,
+   "l10": "7-2-1",
+   "streak": "W5"
+  },
+  {
+   "team": "NYI",
+   "div": "M",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 36,
+   "w": 17,
+   "l": 12,
+   "otl": 7,
+   "pts": 41,
+   "pct": 0.569,
+   "rw": 11,
+   "gf": 105,
+   "ga": 104,
+   "l10": "4-4-2",
+   "streak": "W2"
+  },
+  {
+   "team": "BOS",
+   "div": "A",
+   "div_seq": 6,
+   "wc_seq": 3,
+   "gp": 36,
+   "w": 19,
+   "l": 16,
+   "otl": 1,
+   "pts": 39,
+   "pct": 0.542,
+   "rw": 14,
+   "gf": 121,
+   "ga": 114,
+   "l10": "3-7-0",
+   "streak": "L3"
+  },
+  {
+   "team": "NYR",
+   "div": "M",
+   "div_seq": 4,
+   "wc_seq": 4,
+   "gp": 37,
+   "w": 18,
+   "l": 16,
+   "otl": 3,
+   "pts": 39,
+   "pct": 0.527,
+   "rw": 17,
+   "gf": 103,
+   "ga": 117,
+   "l10": "4-4-2",
+   "streak": "OT1"
+  },
+  {
+   "team": "WSH",
+   "div": "M",
+   "div_seq": 5,
+   "wc_seq": 5,
+   "gp": 34,
+   "w": 19,
+   "l": 15,
+   "otl": 0,
+   "pts": 38,
+   "pct": 0.559,
+   "rw": 17,
+   "gf": 121,
+   "ga": 112,
+   "l10": "7-3-0",
+   "streak": "W1"
+  },
+  {
+   "team": "PHI",
+   "div": "M",
+   "div_seq": 6,
+   "wc_seq": 6,
+   "gp": 39,
+   "w": 15,
+   "l": 17,
+   "otl": 7,
+   "pts": 37,
+   "pct": 0.474,
+   "rw": 13,
+   "gf": 108,
+   "ga": 123,
+   "l10": "5-4-1",
+   "streak": "OT1"
+  },
+  {
+   "team": "CBJ",
+   "div": "M",
+   "div_seq": 7,
+   "wc_seq": 7,
+   "gp": 35,
+   "w": 17,
+   "l": 17,
+   "otl": 1,
+   "pts": 35,
+   "pct": 0.5,
+   "rw": 8,
+   "gf": 97,
+   "ga": 114,
+   "l10": "7-3-0",
+   "streak": "W3"
+  },
+  {
+   "team": "PIT",
+   "div": "M",
+   "div_seq": 8,
+   "wc_seq": 8,
+   "gp": 36,
+   "w": 15,
+   "l": 18,
+   "otl": 3,
+   "pts": 33,
+   "pct": 0.458,
+   "rw": 7,
+   "gf": 112,
+   "ga": 123,
+   "l10": "6-3-1",
+   "streak": "W1"
+  },
+  {
+   "team": "DET",
+   "div": "A",
+   "div_seq": 7,
+   "wc_seq": 9,
+   "gp": 36,
+   "w": 13,
+   "l": 18,
+   "otl": 5,
+   "pts": 31,
+   "pct": 0.431,
+   "rw": 11,
+   "gf": 95,
+   "ga": 112,
+   "l10": "3-5-2",
+   "streak": "W1"
+  },
+  {
+   "team": "TOR",
+   "div": "A",
+   "div_seq": 8,
+   "wc_seq": 10,
+   "gp": 38,
+   "w": 12,
+   "l": 20,
+   "otl": 6,
+   "pts": 30,
+   "pct": 0.395,
+   "rw": 10,
+   "gf": 105,
+   "ga": 127,
+   "l10": "2-6-2",
+   "streak": "L3"
+  }
+ ],
+ "skaters": [
+  {
+   "name": "Matthew Schaefer",
+   "gp": 36,
+   "g": 11,
+   "a": 22,
+   "p": 33,
+   "pm": -2,
+   "ppg": 1,
+   "toi_min": 27.3
+  },
+  {
+   "name": "Bo Horvat",
+   "gp": 35,
+   "g": 13,
+   "a": 16,
+   "p": 29,
+   "pm": -5,
+   "ppg": 5,
+   "toi_min": 20.8
+  },
+  {
+   "name": "Simon Holmstrom",
+   "gp": 36,
+   "g": 11,
+   "a": 12,
+   "p": 23,
+   "pm": 4,
+   "ppg": 1,
+   "toi_min": 18.4
+  },
+  {
+   "name": "Brayden Schenn",
+   "gp": 36,
+   "g": 8,
+   "a": 13,
+   "p": 21,
+   "pm": -5,
+   "ppg": 1,
+   "toi_min": 16.4
+  },
+  {
+   "name": "Victor Eklund",
+   "gp": 36,
+   "g": 9,
+   "a": 8,
+   "p": 17,
+   "pm": 1,
+   "ppg": 2,
+   "toi_min": 14.8
+  },
+  {
+   "name": "Matias Maccelli",
+   "gp": 27,
+   "g": 4,
+   "a": 11,
+   "p": 15,
+   "pm": 0,
+   "ppg": 0,
+   "toi_min": 15.0
+  },
+  {
+   "name": "Emil Heineman",
+   "gp": 36,
+   "g": 5,
+   "a": 10,
+   "p": 15,
+   "pm": 14,
+   "ppg": 1,
+   "toi_min": 15.6
+  },
+  {
+   "name": "Jean-Gabriel Pageau",
+   "gp": 33,
+   "g": 4,
+   "a": 9,
+   "p": 13,
+   "pm": 0,
+   "ppg": 0,
+   "toi_min": 15.5
+  },
+  {
+   "name": "Mathew Barzal",
+   "gp": 18,
+   "g": 4,
+   "a": 9,
+   "p": 13,
+   "pm": 2,
+   "ppg": 1,
+   "toi_min": 18.2
+  },
+  {
+   "name": "Ondrej Palat",
+   "gp": 36,
+   "g": 5,
+   "a": 6,
+   "p": 11,
+   "pm": -3,
+   "ppg": 0,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Anthony Duclair",
+   "gp": 26,
+   "g": 7,
+   "a": 4,
+   "p": 11,
+   "pm": -9,
+   "ppg": 1,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Tony DeAngelo",
+   "gp": 33,
+   "g": 3,
+   "a": 7,
+   "p": 10,
+   "pm": -6,
+   "ppg": 0,
+   "toi_min": 18.5
+  },
+  {
+   "name": "Kyle Palmieri",
+   "gp": 23,
+   "g": 4,
+   "a": 5,
+   "p": 9,
+   "pm": 2,
+   "ppg": 0,
+   "toi_min": 16.1
+  },
+  {
+   "name": "Logan Stanley",
+   "gp": 33,
+   "g": 1,
+   "a": 8,
+   "p": 9,
+   "pm": 5,
+   "ppg": 0,
+   "toi_min": 20.9
+  },
+  {
+   "name": "Casey Cizikas",
+   "gp": 36,
+   "g": 2,
+   "a": 5,
+   "p": 7,
+   "pm": 6,
+   "ppg": 0,
+   "toi_min": 12.1
+  },
+  {
+   "name": "Matthew Kessel",
+   "gp": 25,
+   "g": 1,
+   "a": 6,
+   "p": 7,
+   "pm": 1,
+   "ppg": 0,
+   "toi_min": 14.5
+  }
+ ],
+ "goalies": [
+  {
+   "name": "Semyon Varlamov",
+   "gp": 13,
+   "rec": "3-4-4",
+   "sv": 0.895,
+   "gaa": 2.96
+  },
+  {
+   "name": "Ilya Sorokin",
+   "gp": 26,
+   "rec": "14-8-3",
+   "sv": 0.918,
+   "gaa": 2.41
+  }
+ ]
+}
