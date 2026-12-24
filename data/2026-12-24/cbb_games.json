@@ -1,0 +1,996 @@
+{
+ "yesterday": [
+  {
+   "id": "401920577",
+   "date": "2026-12-24T01:00Z",
+   "name": "St. John's Red Storm at Seton Hall Pirates",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "FS1"
+   ],
+   "note": "",
+   "away": {
+    "id": "2599",
+    "name": "St. John's",
+    "short": "St John's",
+    "abbr": "SJU",
+    "conf_id": "4",
+    "rank": 14,
+    "record": "12-2",
+    "score": "75",
+    "winner": true,
+    "home": false,
+    "torvik": {
+     "rank": 10,
+     "team": "St. John's",
+     "conf": "BE",
+     "rec": "12-2",
+     "adjoe": 121.0,
+     "oe_rank": 22,
+     "adjde": 95.0,
+     "de_rank": 12
+    },
+    "leaders": {
+     "points": {
+      "name": "Keyshawn Hall",
+      "value": "39",
+      "espn_id": "5075625"
+     },
+     "rebounds": {
+      "name": "Keyshawn Hall",
+      "value": "10",
+      "espn_id": "5075625"
+     },
+     "assists": {
+      "name": "Quinn Ellis",
+      "value": "8",
+      "espn_id": "5214635"
+     },
+     "rating": {
+      "name": "Keyshawn Hall",
+      "value": "39 PTS, 10 REB",
+      "espn_id": "5075625"
+     }
+    }
+   },
+   "home": {
+    "id": "2550",
+    "name": "Seton Hall",
+    "short": "Seton Hall",
+    "abbr": "HALL",
+    "conf_id": "4",
+    "rank": null,
+    "record": "12-2",
+    "score": "68",
+    "winner": false,
+    "home": true,
+    "torvik": {
+     "rank": 56,
+     "team": "Seton Hall",
+     "conf": "BE",
+     "rec": "12-2",
+     "adjoe": 109.7,
+     "oe_rank": 135,
+     "adjde": 95.7,
+     "de_rank": 15
+    },
+    "leaders": {
+     "points": {
+      "name": "Elijah Fisher",
+      "value": "14",
+      "espn_id": "5106288"
+     },
+     "rebounds": {
+      "name": "Roddie Anderson III",
+      "value": "12",
+      "espn_id": "5107148"
+     },
+     "assists": {
+      "name": "Mihailo Petrovic",
+      "value": "2",
+      "espn_id": "5311835"
+     },
+     "rating": {
+      "name": "Elijah Fisher",
+      "value": "14 PTS, 6 REB, 3 STL",
+      "espn_id": "5106288"
+     }
+    }
+   }
+  },
+  {
+   "id": "401920578",
+   "date": "2026-12-23T20:00Z",
+   "name": "Georgetown Hoyas at UConn Huskies",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "NBCSN"
+   ],
+   "note": "",
+   "away": {
+    "id": "46",
+    "name": "Georgetown",
+    "short": "Georgetown",
+    "abbr": "GTWN",
+    "conf_id": "4",
+    "rank": null,
+    "record": "9-5",
+    "score": "63",
+    "winner": false,
+    "home": false,
+    "torvik": {
+     "rank": 90,
+     "team": "Georgetown",
+     "conf": "BE",
+     "rec": "9-5",
+     "adjoe": 118.0,
+     "oe_rank": 42,
+     "adjde": 107.8,
+     "de_rank": 162
+    },
+    "leaders": {
+     "points": {
+      "name": "Jaland Lowe",
+      "value": "18",
+      "espn_id": "4684270"
+     },
+     "rebounds": {
+      "name": "Vince Iwuchukwu",
+      "value": "6",
+      "espn_id": "5105641"
+     },
+     "assists": {
+      "name": "Elmarko Jackson",
+      "value": "4",
+      "espn_id": "4872739"
+     },
+     "rating": {
+      "name": "Vince Iwuchukwu",
+      "value": "17 PTS, 6 REB",
+      "espn_id": "5105641"
+     }
+    }
+   },
+   "home": {
+    "id": "41",
+    "name": "UConn",
+    "short": "UConn",
+    "abbr": "CONN",
+    "conf_id": "4",
+    "rank": 21,
+    "record": "9-4",
+    "score": "87",
+    "winner": true,
+    "home": true,
+    "torvik": {
+     "rank": 11,
+     "team": "Connecticut",
+     "conf": "BE",
+     "rec": "9-4",
+     "adjoe": 121.9,
+     "oe_rank": 13,
+     "adjde": 96.0,
+     "de_rank": 17
+    },
+    "leaders": {
+     "points": {
+      "name": "Na'jai Hines",
+      "value": "23",
+      "espn_id": "5292602"
+     },
+     "rebounds": {
+      "name": "Colben Landrew",
+      "value": "9",
+      "espn_id": "5292585"
+     },
+     "assists": {
+      "name": "Jayden Ross",
+      "value": "4",
+      "espn_id": "4895753"
+     },
+     "rating": {
+      "name": "Na'jai Hines",
+      "value": "23 PTS, 7 REB, 3 BLK",
+      "espn_id": "5292602"
+     }
+    }
+   }
+  },
+  {
+   "id": "401920874",
+   "date": "2026-12-23T18:00Z",
+   "name": "NJIT Highlanders at Wagner Seahawks",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "NEC Front Row"
+   ],
+   "note": "",
+   "away": {
+    "id": "2885",
+    "name": "NJIT",
+    "short": "NJIT",
+    "abbr": "NJIT",
+    "conf_id": "1",
+    "rank": null,
+    "record": "3-12",
+    "score": "69",
+    "winner": false,
+    "home": false,
+    "torvik": {
+     "rank": 348,
+     "team": "NJIT",
+     "conf": "AE",
+     "rec": "3-12",
+     "adjoe": 94.5,
+     "oe_rank": 354,
+     "adjde": 111.7,
+     "de_rank": 254
+    },
+    "leaders": {
+     "points": {
+      "name": "Mario Tatum Jr.",
+      "value": "21",
+      "espn_id": "5314580"
+     },
+     "rebounds": {
+      "name": "Victor Vanderstraeten",
+      "value": "6",
+      "espn_id": "5457798"
+     },
+     "assists": {
+      "name": "David Bolden",
+      "value": "4",
+      "espn_id": "5313131"
+     },
+     "rating": {
+      "name": "Mario Tatum Jr.",
+      "value": "21 PTS, 3 STL",
+      "espn_id": "5314580"
+     }
+    }
+   },
+   "home": {
+    "id": "2681",
+    "name": "Wagner",
+    "short": "Wagner",
+    "abbr": "WAG",
+    "conf_id": "19",
+    "rank": null,
+    "record": "4-9",
+    "score": "71",
+    "winner": true,
+    "home": true,
+    "torvik": {
+     "rank": 347,
+     "team": "Wagner",
+     "conf": "NEC",
+     "rec": "4-9",
+     "adjoe": 94.3,
+     "oe_rank": 355,
+     "adjde": 111.3,
+     "de_rank": 244
+    },
+    "leaders": {
+     "points": {
+      "name": "AJ Rodriguez",
+      "value": "13",
+      "espn_id": "5241720"
+     },
+     "rebounds": {
+      "name": "Youssouf Singare",
+      "value": "10",
+      "espn_id": "5102797"
+     },
+     "assists": {
+      "name": "Taj Bryant",
+      "value": "3",
+      "espn_id": "5243021"
+     },
+     "rating": {
+      "name": "AJ Rodriguez",
+      "value": "13 PTS",
+      "espn_id": "5241720"
+     }
+    }
+   }
+  },
+  {
+   "id": "401928827",
+   "date": "2026-12-23T19:00Z",
+   "name": "Ohio Bobcats at Robert Morris Colonials",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "195",
+    "name": "Ohio",
+    "short": "Ohio",
+    "abbr": "OHIO",
+    "conf_id": "14",
+    "rank": null,
+    "record": "9-3",
+    "score": "92",
+    "winner": true,
+    "home": false,
+    "torvik": {
+     "rank": 164,
+     "team": "Ohio",
+     "conf": "MAC",
+     "rec": "9-3",
+     "adjoe": 110.6,
+     "oe_rank": 121,
+     "adjde": 111.5,
+     "de_rank": 250
+    },
+    "leaders": {
+     "points": {
+      "name": "Kolton Mitchell",
+      "value": "26",
+      "espn_id": "5176318"
+     },
+     "rebounds": {
+      "name": "Javan Simmons",
+      "value": "9",
+      "espn_id": "5108006"
+     },
+     "assists": {
+      "name": "Jackson Paveletzke",
+      "value": "9",
+      "espn_id": "5107317"
+     },
+     "rating": {
+      "name": "Kolton Mitchell",
+      "value": "26 PTS",
+      "espn_id": "5176318"
+     }
+    }
+   },
+   "home": {
+    "id": "2523",
+    "name": "Robert Morris",
+    "short": "Robert Morris",
+    "abbr": "RMU",
+    "conf_id": "45",
+    "rank": null,
+    "record": "3-11",
+    "score": "74",
+    "winner": false,
+    "home": true,
+    "torvik": {
+     "rank": 298,
+     "team": "Robert Morris",
+     "conf": "Horz",
+     "rec": "3-11",
+     "adjoe": 98.0,
+     "oe_rank": 325,
+     "adjde": 109.9,
+     "de_rank": 210
+    },
+    "leaders": {
+     "points": {
+      "name": "Ace Valentine",
+      "value": "18",
+      "espn_id": "5174860"
+     },
+     "rebounds": {
+      "name": "Jalik Dunkley",
+      "value": "5",
+      "espn_id": "5313592"
+     },
+     "assists": {
+      "name": "Ace Valentine",
+      "value": "4",
+      "espn_id": "5174860"
+     },
+     "rating": {
+      "name": "Ace Valentine",
+      "value": "18 PTS",
+      "espn_id": "5174860"
+     }
+    }
+   }
+  },
+  {
+   "id": "401929173",
+   "date": "2026-12-23T20:30Z",
+   "name": "New Mexico Lobos at Boise State Broncos",
+   "status": "Final",
+   "completed": true,
+   "neutral": true,
+   "tv": [
+    "USA Net"
+   ],
+   "note": "",
+   "away": {
+    "id": "167",
+    "name": "New Mexico",
+    "short": "New Mexico",
+    "abbr": "UNM",
+    "conf_id": "44",
+    "rank": null,
+    "record": "10-3",
+    "score": "73",
+    "winner": true,
+    "home": false,
+    "torvik": {
+     "rank": 78,
+     "team": "New Mexico",
+     "conf": "MWC",
+     "rec": "10-3",
+     "adjoe": 114.8,
+     "oe_rank": 71,
+     "adjde": 102.5,
+     "de_rank": 83
+    },
+    "leaders": {
+     "points": {
+      "name": "Jake Hall",
+      "value": "28",
+      "espn_id": "5254338"
+     },
+     "rebounds": {
+      "name": "Hudson Mayes",
+      "value": "9",
+      "espn_id": "5313048"
+     },
+     "assists": {
+      "name": "Uriah Tenette",
+      "value": "3",
+      "espn_id": "5254340"
+     },
+     "rating": {
+      "name": "Jake Hall",
+      "value": "28 PTS, 6 REB",
+      "espn_id": "5254338"
+     }
+    }
+   },
+   "home": {
+    "id": "68",
+    "name": "Boise State",
+    "short": "Boise St",
+    "abbr": "BOIS",
+    "conf_id": "21",
+    "rank": null,
+    "record": "9-5",
+    "score": "61",
+    "winner": false,
+    "home": true,
+    "torvik": {
+     "rank": 85,
+     "team": "Boise St.",
+     "conf": "P12",
+     "rec": "9-5",
+     "adjoe": 112.3,
+     "oe_rank": 97,
+     "adjde": 102.1,
+     "de_rank": 75
+    },
+    "leaders": {
+     "points": {
+      "name": "Spencer Ahrens",
+      "value": "19",
+      "espn_id": "5185444"
+     },
+     "rebounds": {
+      "name": "Spencer Ahrens",
+      "value": "6",
+      "espn_id": "5185444"
+     },
+     "assists": {
+      "name": "Ty Rodgers",
+      "value": "3",
+      "espn_id": "5105792"
+     },
+     "rating": {
+      "name": "Spencer Ahrens",
+      "value": "19 PTS, 6 REB",
+      "espn_id": "5185444"
+     }
+    }
+   }
+  },
+  {
+   "id": "401920576",
+   "date": "2026-12-23T23:00Z",
+   "name": "Marquette Golden Eagles at Butler Bulldogs",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "FS1"
+   ],
+   "note": "",
+   "away": {
+    "id": "269",
+    "name": "Marquette",
+    "short": "Marquette",
+    "abbr": "MARQ",
+    "conf_id": "4",
+    "rank": null,
+    "record": "10-4",
+    "score": "80",
+    "winner": true,
+    "home": false,
+    "torvik": {
+     "rank": 13,
+     "team": "Marquette",
+     "conf": "BE",
+     "rec": "10-4",
+     "adjoe": 117.3,
+     "oe_rank": 47,
+     "adjde": 92.6,
+     "de_rank": 4
+    },
+    "leaders": {
+     "points": {
+      "name": "Nolan Minessale",
+      "value": "25",
+      "espn_id": "5241415"
+     },
+     "rebounds": {
+      "name": "Royce Parham",
+      "value": "8",
+      "espn_id": "5101676"
+     },
+     "assists": {
+      "name": "Nolan Minessale",
+      "value": "5",
+      "espn_id": "5241415"
+     },
+     "rating": {
+      "name": "Nolan Minessale",
+      "value": "25 PTS, 6 REB",
+      "espn_id": "5241415"
+     }
+    }
+   },
+   "home": {
+    "id": "2086",
+    "name": "Butler",
+    "short": "Butler",
+    "abbr": "BTLR",
+    "conf_id": "4",
+    "rank": null,
+    "record": "8-6",
+    "score": "77",
+    "winner": false,
+    "home": true,
+    "torvik": {
+     "rank": 82,
+     "team": "Butler",
+     "conf": "BE",
+     "rec": "8-6",
+     "adjoe": 113.5,
+     "oe_rank": 86,
+     "adjde": 102.7,
+     "de_rank": 86
+    },
+    "leaders": {
+     "points": {
+      "name": "Eduardo Klafke",
+      "value": "26",
+      "espn_id": "5171788"
+     },
+     "rebounds": {
+      "name": "Treyson Anderson",
+      "value": "7",
+      "espn_id": "5241642"
+     },
+     "assists": {
+      "name": "Eduardo Klafke",
+      "value": "5",
+      "espn_id": "5171788"
+     },
+     "rating": {
+      "name": "Eduardo Klafke",
+      "value": "26 PTS",
+      "espn_id": "5171788"
+     }
+    }
+   }
+  },
+  {
+   "id": "401917589",
+   "date": "2026-12-23T23:00Z",
+   "name": "Santa Clara Broncos at Oregon State Beavers",
+   "status": "Final",
+   "completed": true,
+   "neutral": true,
+   "tv": [
+    "USA Net"
+   ],
+   "note": "",
+   "away": {
+    "id": "2541",
+    "name": "Santa Clara",
+    "short": "Santa Clara",
+    "abbr": "SCU",
+    "conf_id": "29",
+    "rank": null,
+    "record": "10-5",
+    "score": "100",
+    "winner": true,
+    "home": false,
+    "torvik": {
+     "rank": 88,
+     "team": "Santa Clara",
+     "conf": "WCC",
+     "rec": "10-5",
+     "adjoe": 115.1,
+     "oe_rank": 69,
+     "adjde": 104.8,
+     "de_rank": 114
+    },
+    "leaders": {
+     "points": {
+      "name": "KJ Cochran",
+      "value": "23",
+      "espn_id": "5196879"
+     },
+     "rebounds": {
+      "name": "Jake Ensminger",
+      "value": "11",
+      "espn_id": "5109789"
+     },
+     "assists": {
+      "name": "Brad Longcor III",
+      "value": "4",
+      "espn_id": "5313100"
+     },
+     "rating": {
+      "name": "KJ Cochran",
+      "value": "23 PTS",
+      "espn_id": "5196879"
+     }
+    }
+   },
+   "home": {
+    "id": "204",
+    "name": "Oregon State",
+    "short": "Oregon St",
+    "abbr": "ORST",
+    "conf_id": "21",
+    "rank": null,
+    "record": "13-2",
+    "score": "85",
+    "winner": false,
+    "home": true,
+    "torvik": {
+     "rank": 89,
+     "team": "Oregon St.",
+     "conf": "P12",
+     "rec": "13-2",
+     "adjoe": 118.8,
+     "oe_rank": 34,
+     "adjde": 108.5,
+     "de_rank": 180
+    },
+    "leaders": {
+     "points": {
+      "name": "Josiah Lake II",
+      "value": "22",
+      "espn_id": "5175011"
+     },
+     "rebounds": {
+      "name": "Josiah Lake II",
+      "value": "7",
+      "espn_id": "5175011"
+     },
+     "assists": {
+      "name": "Josiah Lake II",
+      "value": "7",
+      "espn_id": "5175011"
+     },
+     "rating": {
+      "name": "Josiah Lake II",
+      "value": "22 PTS, 7 REB, 7 AST",
+      "espn_id": "5175011"
+     }
+    }
+   }
+  },
+  {
+   "id": "401920863",
+   "date": "2026-12-24T00:00Z",
+   "name": "WVU Tech Golden Bears at Marshall Thundering Herd",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2706",
+    "name": "WVU Tech",
+    "short": "WVU Tech",
+    "abbr": "WVUT",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "60",
+    "winner": false,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "points": {
+      "name": "Brendan Hoffman",
+      "value": "11",
+      "espn_id": "5322508"
+     },
+     "rebounds": {
+      "name": "James Wood",
+      "value": "5",
+      "espn_id": "5469468"
+     },
+     "assists": {
+      "name": "Brendan Hoffman",
+      "value": "4",
+      "espn_id": "5322508"
+     },
+     "rating": {
+      "name": "Brendan Hoffman",
+      "value": "11 PTS",
+      "espn_id": "5322508"
+     }
+    }
+   },
+   "home": {
+    "id": "276",
+    "name": "Marshall",
+    "short": "Marshall",
+    "abbr": "MRSH",
+    "conf_id": "27",
+    "rank": null,
+    "record": "8-6",
+    "score": "105",
+    "winner": true,
+    "home": true,
+    "torvik": {
+     "rank": 163,
+     "team": "Marshall",
+     "conf": "SB",
+     "rec": "8-6",
+     "adjoe": 104.4,
+     "oe_rank": 233,
+     "adjde": 105.1,
+     "de_rank": 120
+    },
+    "leaders": {
+     "points": {
+      "name": "Emmanuel Manyuon",
+      "value": "18",
+      "espn_id": "5314768"
+     },
+     "rebounds": {
+      "name": "Boubacar Djigo",
+      "value": "9",
+      "espn_id": "5322517"
+     },
+     "assists": {
+      "name": "Alex Charlotin",
+      "value": "7",
+      "espn_id": "5461589"
+     },
+     "rating": {
+      "name": "Emmanuel Manyuon",
+      "value": "18 PTS, 3 STL",
+      "espn_id": "5314768"
+     }
+    }
+   }
+  },
+  {
+   "id": "401911194",
+   "date": "2026-12-24T00:00Z",
+   "name": "SE Louisiana Lions at Dayton Flyers",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2545",
+    "name": "SE Louisiana",
+    "short": "SE Louisiana",
+    "abbr": "SELA",
+    "conf_id": "25",
+    "rank": null,
+    "record": "6-9",
+    "score": "54",
+    "winner": false,
+    "home": false,
+    "torvik": {
+     "rank": 242,
+     "team": "Louisiana",
+     "conf": "SB",
+     "rec": "4-9",
+     "adjoe": 99.6,
+     "oe_rank": 313,
+     "adjde": 106.6,
+     "de_rank": 137
+    },
+    "leaders": {
+     "points": {
+      "name": "George Marshall",
+      "value": "22",
+      "espn_id": "5177360"
+     },
+     "rebounds": {
+      "name": "Yanis Ndjonga",
+      "value": "9",
+      "espn_id": "5175027"
+     },
+     "assists": {
+      "name": "George Marshall",
+      "value": "3",
+      "espn_id": "5177360"
+     },
+     "rating": {
+      "name": "George Marshall",
+      "value": "22 PTS, 3 STL",
+      "espn_id": "5177360"
+     }
+    }
+   },
+   "home": {
+    "id": "2168",
+    "name": "Dayton",
+    "short": "Dayton",
+    "abbr": "DAY",
+    "conf_id": "3",
+    "rank": null,
+    "record": "7-7",
+    "score": "71",
+    "winner": true,
+    "home": true,
+    "torvik": {
+     "rank": 112,
+     "team": "Dayton",
+     "conf": "A10",
+     "rec": "7-7",
+     "adjoe": 109.8,
+     "oe_rank": 133,
+     "adjde": 104.2,
+     "de_rank": 105
+    },
+    "leaders": {
+     "points": {
+      "name": "Aiden Derkack",
+      "value": "19",
+      "espn_id": "5210401"
+     },
+     "rebounds": {
+      "name": "Aiden Derkack",
+      "value": "7",
+      "espn_id": "5210401"
+     },
+     "assists": {
+      "name": "Tristian Ford",
+      "value": "5",
+      "espn_id": "5313869"
+     },
+     "rating": {
+      "name": "Aiden Derkack",
+      "value": "19 PTS, 7 REB, 3 STL",
+      "espn_id": "5210401"
+     }
+    }
+   }
+  },
+  {
+   "id": "401921738",
+   "date": "2026-12-24T01:00Z",
+   "name": "Idaho Vandals at Arizona State Sun Devils",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "70",
+    "name": "Idaho",
+    "short": "Idaho",
+    "abbr": "IDHO",
+    "conf_id": "5",
+    "rank": null,
+    "record": "6-8",
+    "score": "60",
+    "winner": false,
+    "home": false,
+    "torvik": {
+     "rank": 199,
+     "team": "Idaho",
+     "conf": "BSky",
+     "rec": "6-8",
+     "adjoe": 107.9,
+     "oe_rank": 171,
+     "adjde": 111.2,
+     "de_rank": 242
+    },
+    "leaders": {
+     "points": {
+      "name": "Kase Wynott",
+      "value": "16",
+      "espn_id": "5241074"
+     },
+     "rebounds": {
+      "name": "Miles Klapper",
+      "value": "8",
+      "espn_id": "5176305"
+     },
+     "assists": {
+      "name": "Miles Klapper",
+      "value": "4",
+      "espn_id": "5176305"
+     },
+     "rating": {
+      "name": "Kase Wynott",
+      "value": "16 PTS, 7 REB",
+      "espn_id": "5241074"
+     }
+    }
+   },
+   "home": {
+    "id": "9",
+    "name": "Arizona State",
+    "short": "Arizona St",
+    "abbr": "ASU",
+    "conf_id": "8",
+    "rank": null,
+    "record": "10-3",
+    "score": "72",
+    "winner": true,
+    "home": true,
+    "torvik": {
+     "rank": 67,
+     "team": "Arizona St.",
+     "conf": "B12",
+     "rec": "10-3",
+     "adjoe": 114.6,
+     "oe_rank": 74,
+     "adjde": 101.1,
+     "de_rank": 63
+    },
+    "leaders": {
+     "points": {
+      "name": "Paulius Murauskas",
+      "value": "20",
+      "espn_id": "5174955"
+     },
+     "rebounds": {
+      "name": "Paulius Murauskas",
+      "value": "10",
+      "espn_id": "5174955"
+     },
+     "assists": {
+      "name": "Joel Foxwell",
+      "value": "9",
+      "espn_id": "5314722"
+     },
+     "rating": {
+      "name": "Paulius Murauskas",
+      "value": "20 PTS, 10 REB",
+      "espn_id": "5174955"
+     }
+    }
+   }
+  }
+ ],
+ "today": []
+}
