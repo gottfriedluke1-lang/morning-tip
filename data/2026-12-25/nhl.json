@@ -1,0 +1,877 @@
+{
+ "schedule": {
+  "record": "18-12-7",
+  "last": [
+   {
+    "date": "2026-12-04T00:30Z",
+    "id": "401892847",
+    "name": "New York Islanders at Philadelphia Flyers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "PHI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Disney+",
+     "ESPN+",
+     "Hulu"
+    ]
+   },
+   {
+    "date": "2026-12-05T00:00Z",
+    "id": "401892855",
+    "name": "San Jose Sharks at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "SJ",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "NBC Sports BA",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-07T18:00Z",
+    "id": "401892877",
+    "name": "Colorado Avalanche at New York Islanders",
+    "status": "Final/SO",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "1",
+      "winner": false
+     },
+     {
+      "abbr": "COL",
+      "home": false,
+      "score": "2",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "NHL Net"
+    ]
+   },
+   {
+    "date": "2026-12-11T00:00Z",
+    "id": "401892899",
+    "name": "Calgary Flames at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "CGY",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-12T00:00Z",
+    "id": "401892907",
+    "name": "New York Islanders at Carolina Hurricanes",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "CAR",
+      "home": true,
+      "score": "3",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "CARNHL"
+    ]
+   },
+   {
+    "date": "2026-12-16T02:00Z",
+    "id": "401892940",
+    "name": "New York Islanders at Utah Mammoth",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "UTA",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Utah 16",
+     "Mammoth+"
+    ]
+   },
+   {
+    "date": "2026-12-17T02:00Z",
+    "id": "401892943",
+    "name": "New York Islanders at Colorado Avalanche",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "COL",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "KTVD-TV (My20)",
+     "KUSA-TV (9NEWS)"
+    ]
+   },
+   {
+    "date": "2026-12-19T03:00Z",
+    "id": "401892960",
+    "name": "New York Islanders at Vegas Golden Knights",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "VGK",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Scripps Sports"
+    ]
+   },
+   {
+    "date": "2026-12-21T00:00Z",
+    "id": "401892975",
+    "name": "New York Rangers at New York Islanders",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "4",
+      "winner": true
+     },
+     {
+      "abbr": "NYR",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG",
+     "MSG2"
+    ]
+   },
+   {
+    "date": "2026-12-23T00:00Z",
+    "id": "401892984",
+    "name": "Boston Bruins at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "BOS",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-27T00:00Z",
+    "id": "401892995",
+    "name": "New York Islanders at Boston Bruins",
+    "status": "12/26 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "BOS",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   },
+   {
+    "date": "2026-12-28T00:00Z",
+    "id": "401893010",
+    "name": "Ottawa Senators at New York Islanders",
+    "status": "12/27 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "OTT",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG2"
+    ]
+   },
+   {
+    "date": "2026-12-30T21:00Z",
+    "id": "401893030",
+    "name": "Washington Capitals at New York Islanders",
+    "status": "12/30 - 4:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "MNMT"
+    ]
+   },
+   {
+    "date": "2027-01-03T03:00Z",
+    "id": "401893060",
+    "name": "New York Islanders at Seattle Kraken",
+    "status": "1/2 - 10:00 PM EST",
+    "teams": [
+     {
+      "abbr": "SEA",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "MSGSN",
+     "KONG",
+     "Prime Video (Local)"
+    ]
+   }
+  ]
+ },
+ "recent": [],
+ "news": [
+  {
+   "published": "2026-12-25T09:11:44Z",
+   "type": "Preview",
+   "headline": "Bruins bring losing streak into home matchup against the Islanders",
+   "description": "New York Islanders (18-12-7, in the Metropolitan Division) vs. Boston Bruins (19-17-1, in the Atlantic Division)",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/preview?gameId=401892995",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-23T14:28:44Z",
+   "type": "Story",
+   "headline": "Wysh List: One gift for all 32 NHL teams at the holiday break",
+   "description": "It's the time of year to brighten spirits and be merry. We take the stress out of shopping for your favorite team.",
+   "byline": "Greg Wyshynski",
+   "url": "https://www.espn.com/nhl/story/_/id/50862846/nhl-2026-27-all-32-teams-players-projections-trades-holiday-break",
+   "story_id": "50862846",
+   "story": {
+    "headline": "Wysh List: One gift for all 32 NHL teams at the holiday break",
+    "byline": "Greg Wyshynski",
+    "published": "2026-12-23T14:28:44Z",
+    "text": "The joy of the holiday season is matched only by the utter stress of having to find the perfect gift for those you care about most. After scouring the mall, scrolling through online shopping sites and visiting every bougie little store with $15,000 mechanical birds for sale, we've secured 32 heartfelt gifts for each team in the NHL to brighten their spirits and make merry. Happy hockey holidays, one and all. Atlantic Division Boston Bruins A parachute Since Nov. 12, the Bruins have the third-worst record in the NHL (6-13-0) ahead of only the Maple Leafs and Canucks. They're the worst defensive team in the league (4.11 goals against per game) in that span. There's been a players-only meeting, and more defeat after that. The Bruins were third in the Atlantic on Nov. 12. Now, they are not. Buffalo Sabres More Zack Benson goals Benson, the Sabres' 21-year-old burgeoning star winger, has goals in 11 games this season. Buffalos' record in those games? 11-0-0. Their record when he doesn't score a goal: 8-13-5. Look, I'm no math major, but ... Detroit Red Wings Someone to restore the glory Remember how Steve Yzerman was going to return to the Red Wings as general manager and help restore the franchise to its previous status as a Stanley Cup contender and gold-standard organization in the NHL? Now, imagine if Detroit could hire someone to run hockey operations that can actually do that. (Not for nothing, but it's not as if Detroit Tigers GM Jeff Greenberg has anything going on for the foreseeable future. Sure, he rejected the Wings job once; maybe he's looking for a side hustle while baseball is in stasis?) Florida Panthers Home renovations The Panthers have an arena deal with Broward County through 2033. Amerant Bank Arena in Sunrise is about to turn 30 years old. There have been plans submitted by the county to create a mixed-use destination around the old barn that'll include hotels, apartments and commercial space. Let's hope it all goes through and the Panthers get a home worthy of the prestige they've amassed. Montreal Canadiens The return of \"Goal\" Caufield Look, it's probably asking too much for Cole Caufield to regain the form he had last season when he scored 51 goals in 81 games: 0.63 goals per game, 19.8% shooting percentage. This season he has 15 goals in 37 games, with a 0.39 goals per game average and a 15% shooting percentage. Again, most of the league would kill for those numbers. But our gift to the Habs is getting last year's magical season of snipes again. Ottawa Senators A power play that doesn't stink Power plays are cyclical. It's entirely possible that the Senators will exchange this gift in a few months, provided they hung onto the receipt. But as it stands: Ottawa had a power play clicking at 11.5%, worst in the NHL, after 38 games. Remarkably, they were 23-10-5 in those games despite struggling on the man advantage, especially on the road (10.2%). Tampa Bay Lightning Nikita Kucherov 's name on a new contract Hopefully everyone took a breath, searched their souls and realized that Kucherov should remain with the Lightning well beyond this season. The thought of Tampa Bay allowing one of the most prolific scorers in the league to just stroll to a conference rival next summer is hard to fathom. To quote Teddy KGB from the poker classic \"Rounders\": \"Pay him. Pay that man his money.\" Toronto Maple Leafs Bruce Cassidy The Vegas Golden Knights granted the Leafs permission to speak with Cassidy. Perhaps Edmonton was his prefer",
+    "embedded_posts": [
+     "https://x.com/IIHFHockey/status/2135504011247677599",
+     "https://x.com/ProducerDrew_/status/2043098844326408256",
+     "https://x.com/TSN_Sports/status/2135416034408739187"
+    ]
+   }
+  },
+  {
+   "published": "2026-12-24T02:55:08Z",
+   "type": "Story",
+   "headline": "World Junior Championship preview: Top contenders, key players to watch",
+   "description": "The tournament starts Friday, with the best under-20 players in hockey. Here are gold-medal favorites and players set to break out.",
+   "byline": "Rachel Kryshak",
+   "url": "https://www.espn.com/nhl/story/_/id/50859053/2027-iihf-world-junior-championship-preview-top-players-teams-tournament-schedule",
+   "story_id": "50859053",
+   "story": {
+    "headline": "World Junior Championship preview: Top contenders, key players to watch",
+    "byline": "Rachel Kryshak",
+    "published": "2026-12-24T02:55:08Z",
+    "text": "The IIHF World Junior Championship is back in Canada, and the host country has not been this antsy in a while. Canada has not won gold since 2023, which by its standards is an eternity, and it gets a chance to end the drought in front of its own fans in Edmonton. Group A consists of the United States, Sweden, Slovakia, Finland and Germany. Group B has Canada, Czechia, Switzerland, Latvia and Norway, which takes the spot of relegated Denmark. As usual, NHL commitments have thinned out the top of the board. Canada is without Matthew Schaefer , Gavin McKenna , Ben Kindel and Michael Misa , while defending champion Sweden will not have Ivar Stenberg , Viggo Bjorck or Anton Frondell . That leaves a field with very few true stars and a lot of teams with a real argument. Sweden is chasing a repeat after ending a 14-year gold drought last year. Czechia has medaled four straight years but has not won gold since 2001. The United States is trying to get back on the podium after a weak 2026, and its roster is not as deep as the gold-medal teams of 2024 and 2025. Here is a look at all 10 teams, ordered from least to most likely to medal, along with the full event schedule: Tournament schedule Note: All times ET. Games available on NHL Network. Saturday, Dec. 26 Czechia vs. Norway | 1 p.m. Sweden vs. Finland | 3:30 p.m. Canada vs. Switzerland | 6 p.m. USA vs. Germany | 8:30 p.m. Sunday, Dec. 27 Latvia vs. Czechia | 1 p.m. Slovakia vs. Sweden | 3:30 p.m. Switzerland vs. Norway | 6 p.m. Germany vs. Finland | 8:30 p.m. Monday, Dec. 28 Slovakia vs. USA | 3:30 p.m. Canada vs. Latvia | 6 p.m. Tuesday, Dec. 29 Switzerland vs. Czechia | 1 p.m. Finland vs. USA | 3:30 p.m. Norway vs. Canada | 6 p.m. Sweden vs. Germany | 8:30 p.m. Wednesday, Dec. 30 Norway vs. Latvia | 2 p.m. Germany vs. Slovakia | 5:30 p.m. Thursday, Dec. 31 Latvia vs. Switzerland | 1 p.m. Finland vs. Slovakia | 3:30 p.m. Czechia vs. Canada | 6 p.m. USA vs. Sweden | 8:30 p.m. Saturday, Jan. 2 Relegation round: 11 a.m. Quarterfinal round: 1 | 3:30 | 6 | 8:30 Monday, Jan. 4 Semifinal round: 4:30 | 8:30 Tuesday, Jan. 5 Bronze medal game: 4:30 Gold medal game: 8:30 Team previews Norway 2026 result: N/A Staying put is the whole mission for the newcomers, and history says it will not be easy. Norway has not remained in the top division in back-to-back years since 1989-91, but it arrives with some momentum after earning promotion and watching its senior team beat Canada for bronze at the 2026 World Championships. In order to avoid relegation, the Norwegians' most critical games are against Switzerland on Sunday and Latvia on Dec. 30. Niklas Aaram-Olsen ( Vancouver Canucks ) has been Norway's best player at nearly every tournament he has entered, and he should skate on the top line with Tinus Luc Koblar ( Toronto Maple Leafs ) and Linus Loob Trygg, the team's top international scorer this season. Mikkel Eriksen ( New York Rangers ) is a 19-year-old fourth-round pick playing his third World Juniors, but his first at this level. The goaltending is young, with Maximilliam Vatn Aas sharing the starter's role last year and 6-foot-6 Felix Timraz-Westin drawing draft interest. The blue line is led by Marius Määttänen and 16-year-old Philip Tollefsen, the son of former NHLer Ole-Kristian Tollefsen. The biggest concern is depth up front. Norway plays Canada less than 24 hours before the Latvia game, but with Alberts Šmits out for Latvia, it feels like Norway has the edge. If the top line produces, Norway has a",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-23T14:28:46Z",
+   "type": "HeadlineNews",
+   "headline": "Islanders' Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts",
+   "description": "Islanders 19-year-old star Matthew Schaefer scored two goals on his first two shifts, setting several records for a defenseman in the process.",
+   "byline": null,
+   "url": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
+   "story_id": "50864675",
+   "story": {
+    "headline": "Islanders' Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts",
+    "byline": null,
+    "published": "2026-12-23T14:28:46Z",
+    "text": "ELMONT, N.Y. -- Matthew Schaefer made more history among teenage defensemen -- and even overall defensemen -- in the New York Islanders ' 5-2 victory Tuesday night over the Boston Bruins . Schaefer, 19, scored two goals on his first two shifts, with the first giving him his fourth five-game point streak of his NHL career to pass Phil Housley and Larry Murphy for the most among teenagers at the position. The second made him the first defenseman to record consecutive multigoal games before turning 20. By scoring twice in the first 2:32, he became the second-fastest defenseman of any age to score two goals. Only Montreal 's Rick Chartraw did so quicker, in 49 seconds in 1980. \"There's going to be things that pop up, but at the end of the day, if we get the two points with our team, that's really all I care about,\" Schaefer said. \"It's just fun being with this group.\" Schaefer on Sunday night scored the overtime winner to beat the rival New York Rangers . That two-goal effort came after he endured a 15-game goal drought that dated to his hat trick on Nov. 17. \"The last two nights, wow,\" coach Peter DeBoer said. \"I know he went through that little streak, and I use the word maturity, but I thought he handled that with such maturity. He didn't succumb to the pressure of trying to produce points at the expense of trying to help us win games at any point during that time that he was dry. And he kept just doing his thing and knowing he would come out the other end, and he did that.\"",
+    "embedded_posts": []
+   }
+  }
+ ],
+ "standings_east": [
+  {
+   "team": "CAR",
+   "div": "M",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 36,
+   "w": 27,
+   "l": 6,
+   "otl": 3,
+   "pts": 57,
+   "pct": 0.792,
+   "rw": 23,
+   "gf": 143,
+   "ga": 77,
+   "l10": "7-3-0",
+   "streak": "L1"
+  },
+  {
+   "team": "NJD",
+   "div": "M",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 38,
+   "w": 27,
+   "l": 11,
+   "otl": 0,
+   "pts": 54,
+   "pct": 0.711,
+   "rw": 21,
+   "gf": 152,
+   "ga": 106,
+   "l10": "7-3-0",
+   "streak": "L2"
+  },
+  {
+   "team": "OTT",
+   "div": "A",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 38,
+   "w": 23,
+   "l": 10,
+   "otl": 5,
+   "pts": 51,
+   "pct": 0.671,
+   "rw": 20,
+   "gf": 122,
+   "ga": 104,
+   "l10": "6-2-2",
+   "streak": "W1"
+  },
+  {
+   "team": "FLA",
+   "div": "A",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 37,
+   "w": 21,
+   "l": 11,
+   "otl": 5,
+   "pts": 47,
+   "pct": 0.635,
+   "rw": 18,
+   "gf": 124,
+   "ga": 109,
+   "l10": "6-2-2",
+   "streak": "L1"
+  },
+  {
+   "team": "TBL",
+   "div": "A",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 37,
+   "w": 20,
+   "l": 12,
+   "otl": 5,
+   "pts": 45,
+   "pct": 0.608,
+   "rw": 17,
+   "gf": 115,
+   "ga": 111,
+   "l10": "3-4-3",
+   "streak": "OT1"
+  },
+  {
+   "team": "MTL",
+   "div": "A",
+   "div_seq": 4,
+   "wc_seq": 1,
+   "gp": 38,
+   "w": 18,
+   "l": 12,
+   "otl": 8,
+   "pts": 44,
+   "pct": 0.579,
+   "rw": 12,
+   "gf": 111,
+   "ga": 115,
+   "l10": "4-3-3",
+   "streak": "OT1"
+  },
+  {
+   "team": "BUF",
+   "div": "A",
+   "div_seq": 5,
+   "wc_seq": 2,
+   "gp": 37,
+   "w": 19,
+   "l": 13,
+   "otl": 5,
+   "pts": 43,
+   "pct": 0.581,
+   "rw": 13,
+   "gf": 121,
+   "ga": 121,
+   "l10": "8-2-0",
+   "streak": "W6"
+  },
+  {
+   "team": "NYI",
+   "div": "M",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 37,
+   "w": 18,
+   "l": 12,
+   "otl": 7,
+   "pts": 43,
+   "pct": 0.581,
+   "rw": 12,
+   "gf": 110,
+   "ga": 106,
+   "l10": "5-3-2",
+   "streak": "W3"
+  },
+  {
+   "team": "NYR",
+   "div": "M",
+   "div_seq": 4,
+   "wc_seq": 3,
+   "gp": 38,
+   "w": 19,
+   "l": 16,
+   "otl": 3,
+   "pts": 41,
+   "pct": 0.539,
+   "rw": 18,
+   "gf": 106,
+   "ga": 119,
+   "l10": "4-4-2",
+   "streak": "W1"
+  },
+  {
+   "team": "BOS",
+   "div": "A",
+   "div_seq": 6,
+   "wc_seq": 4,
+   "gp": 37,
+   "w": 19,
+   "l": 17,
+   "otl": 1,
+   "pts": 39,
+   "pct": 0.527,
+   "rw": 14,
+   "gf": 123,
+   "ga": 119,
+   "l10": "3-7-0",
+   "streak": "L4"
+  },
+  {
+   "team": "WSH",
+   "div": "M",
+   "div_seq": 5,
+   "wc_seq": 5,
+   "gp": 34,
+   "w": 19,
+   "l": 15,
+   "otl": 0,
+   "pts": 38,
+   "pct": 0.559,
+   "rw": 17,
+   "gf": 121,
+   "ga": 112,
+   "l10": "7-3-0",
+   "streak": "W1"
+  },
+  {
+   "team": "CBJ",
+   "div": "M",
+   "div_seq": 6,
+   "wc_seq": 6,
+   "gp": 36,
+   "w": 18,
+   "l": 17,
+   "otl": 1,
+   "pts": 37,
+   "pct": 0.514,
+   "rw": 8,
+   "gf": 101,
+   "ga": 117,
+   "l10": "7-3-0",
+   "streak": "W4"
+  },
+  {
+   "team": "PHI",
+   "div": "M",
+   "div_seq": 7,
+   "wc_seq": 7,
+   "gp": 39,
+   "w": 15,
+   "l": 17,
+   "otl": 7,
+   "pts": 37,
+   "pct": 0.474,
+   "rw": 13,
+   "gf": 108,
+   "ga": 123,
+   "l10": "5-4-1",
+   "streak": "OT1"
+  },
+  {
+   "team": "DET",
+   "div": "A",
+   "div_seq": 7,
+   "wc_seq": 8,
+   "gp": 37,
+   "w": 14,
+   "l": 18,
+   "otl": 5,
+   "pts": 33,
+   "pct": 0.446,
+   "rw": 12,
+   "gf": 101,
+   "ga": 115,
+   "l10": "4-4-2",
+   "streak": "W2"
+  },
+  {
+   "team": "PIT",
+   "div": "M",
+   "div_seq": 8,
+   "wc_seq": 9,
+   "gp": 37,
+   "w": 15,
+   "l": 19,
+   "otl": 3,
+   "pts": 33,
+   "pct": 0.446,
+   "rw": 7,
+   "gf": 115,
+   "ga": 127,
+   "l10": "6-3-1",
+   "streak": "L1"
+  },
+  {
+   "team": "TOR",
+   "div": "A",
+   "div_seq": 8,
+   "wc_seq": 10,
+   "gp": 39,
+   "w": 12,
+   "l": 21,
+   "otl": 6,
+   "pts": 30,
+   "pct": 0.385,
+   "rw": 10,
+   "gf": 108,
+   "ga": 133,
+   "l10": "1-7-2",
+   "streak": "L4"
+  }
+ ],
+ "skaters": [
+  {
+   "name": "Matthew Schaefer",
+   "gp": 37,
+   "g": 13,
+   "a": 22,
+   "p": 35,
+   "pm": 0,
+   "ppg": 2,
+   "toi_min": 27.3
+  },
+  {
+   "name": "Bo Horvat",
+   "gp": 35,
+   "g": 13,
+   "a": 16,
+   "p": 29,
+   "pm": -5,
+   "ppg": 5,
+   "toi_min": 20.8
+  },
+  {
+   "name": "Simon Holmstrom",
+   "gp": 37,
+   "g": 12,
+   "a": 13,
+   "p": 25,
+   "pm": 6,
+   "ppg": 1,
+   "toi_min": 18.4
+  },
+  {
+   "name": "Brayden Schenn",
+   "gp": 37,
+   "g": 8,
+   "a": 14,
+   "p": 22,
+   "pm": -4,
+   "ppg": 1,
+   "toi_min": 16.5
+  },
+  {
+   "name": "Victor Eklund",
+   "gp": 37,
+   "g": 9,
+   "a": 9,
+   "p": 18,
+   "pm": 1,
+   "ppg": 2,
+   "toi_min": 14.8
+  },
+  {
+   "name": "Matias Maccelli",
+   "gp": 28,
+   "g": 4,
+   "a": 11,
+   "p": 15,
+   "pm": 0,
+   "ppg": 0,
+   "toi_min": 14.9
+  },
+  {
+   "name": "Emil Heineman",
+   "gp": 37,
+   "g": 5,
+   "a": 10,
+   "p": 15,
+   "pm": 14,
+   "ppg": 1,
+   "toi_min": 15.7
+  },
+  {
+   "name": "Jean-Gabriel Pageau",
+   "gp": 34,
+   "g": 4,
+   "a": 9,
+   "p": 13,
+   "pm": 0,
+   "ppg": 0,
+   "toi_min": 15.5
+  },
+  {
+   "name": "Mathew Barzal",
+   "gp": 19,
+   "g": 4,
+   "a": 9,
+   "p": 13,
+   "pm": 2,
+   "ppg": 1,
+   "toi_min": 18.2
+  },
+  {
+   "name": "Ondrej Palat",
+   "gp": 37,
+   "g": 5,
+   "a": 7,
+   "p": 12,
+   "pm": -3,
+   "ppg": 0,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Anthony Duclair",
+   "gp": 26,
+   "g": 7,
+   "a": 4,
+   "p": 11,
+   "pm": -9,
+   "ppg": 1,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Tony DeAngelo",
+   "gp": 33,
+   "g": 3,
+   "a": 7,
+   "p": 10,
+   "pm": -6,
+   "ppg": 0,
+   "toi_min": 18.5
+  },
+  {
+   "name": "Logan Stanley",
+   "gp": 34,
+   "g": 1,
+   "a": 9,
+   "p": 10,
+   "pm": 5,
+   "ppg": 0,
+   "toi_min": 20.9
+  },
+  {
+   "name": "Kyle Palmieri",
+   "gp": 23,
+   "g": 4,
+   "a": 5,
+   "p": 9,
+   "pm": 2,
+   "ppg": 0,
+   "toi_min": 16.1
+  },
+  {
+   "name": "Casey Cizikas",
+   "gp": 37,
+   "g": 2,
+   "a": 5,
+   "p": 7,
+   "pm": 8,
+   "ppg": 0,
+   "toi_min": 12.1
+  },
+  {
+   "name": "Ben Hutton",
+   "gp": 22,
+   "g": 2,
+   "a": 5,
+   "p": 7,
+   "pm": 10,
+   "ppg": 0,
+   "toi_min": 15.8
+  }
+ ],
+ "goalies": [
+  {
+   "name": "Semyon Varlamov",
+   "gp": 14,
+   "rec": "4-4-4",
+   "sv": 0.895,
+   "gaa": 2.89
+  },
+  {
+   "name": "Ilya Sorokin",
+   "gp": 26,
+   "rec": "14-8-3",
+   "sv": 0.918,
+   "gaa": 2.41
+  }
+ ]
+}
