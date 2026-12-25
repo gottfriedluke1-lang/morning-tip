@@ -1,0 +1,78 @@
+{
+ "https://www.sports-reference.com/cbb/coaches/niko-medved-1.html": {
+  "name": "Niko Medved",
+  "sub": "Head coach · Minnesota",
+  "facts": [
+   [
+    "Record",
+    "9-4"
+   ],
+   [
+    "Torvik",
+    "#58 · offense #72 · defense #55"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/luke-murray-1.html": {
+  "name": "Luke Murray",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html": {
+  "name": "Jerrod Calhoun",
+  "sub": "Head coach · Cincinnati",
+  "facts": [
+   [
+    "Record",
+    "12-1"
+   ],
+   [
+    "Torvik",
+    "#32 · offense #53 · defense #25"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/buzz-williams-1.html": {
+  "name": "Buzz Williams",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html": {
+  "name": "Willard",
+  "sub": "Head coach · Villanova",
+  "facts": [
+   [
+    "Record",
+    "9-4"
+   ],
+   [
+    "Torvik",
+    "#49 · offense #90 · defense #33"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html": {
+  "name": "Chris Holtmann",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/chris-caputo-1.html": {
+  "name": "Chris Caputo",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/flynn-clayman-2.html": {
+  "name": "Flynn Clayman",
+  "sub": "Head coach · High Point",
+  "facts": [
+   [
+    "Record",
+    "14-1"
+   ],
+   [
+    "Torvik",
+    "#70 · offense #83 · defense #59"
+   ]
+  ]
+ }
+}
