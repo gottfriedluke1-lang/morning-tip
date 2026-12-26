@@ -1,0 +1,78 @@
+{
+ "https://www.sports-reference.com/cbb/coaches/john-calipari-1.html": {
+  "name": "John Calipari",
+  "sub": "Head coach · Arkansas",
+  "facts": [
+   [
+    "Record",
+    "9-4"
+   ],
+   [
+    "Torvik",
+    "#34 · offense #32 · defense #56"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html": {
+  "name": "Jerrod Calhoun",
+  "sub": "Head coach · Cincinnati",
+  "facts": [
+   [
+    "Record",
+    "12-1"
+   ],
+   [
+    "Torvik",
+    "#32 · offense #53 · defense #25"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/alan-huss-1.html": {
+  "name": "Alan Huss",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/mike-malone-1.html": {
+  "name": "Michael Malone",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html": {
+  "name": "Kevin Willard",
+  "sub": "Head coach · Villanova",
+  "facts": [
+   [
+    "Record",
+    "9-4"
+   ],
+   [
+    "Torvik",
+    "#49 · offense #90 · defense #33"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/takayo-siddle-1.html": {
+  "name": "Takayo Siddle",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/grant-mccasland-1.html": {
+  "name": "Grant McCasland",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/niko-medved-1.html": {
+  "name": "Niko Medved",
+  "sub": "Head coach · Minnesota",
+  "facts": [
+   [
+    "Record",
+    "9-4"
+   ],
+   [
+    "Torvik",
+    "#58 · offense #72 · defense #55"
+   ]
+  ]
+ }
+}
