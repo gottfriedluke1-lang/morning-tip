@@ -1,0 +1,825 @@
+{
+ "schedule": {
+  "record": "18-12-7",
+  "last": [
+   {
+    "date": "2026-12-04T00:30Z",
+    "id": "401892847",
+    "name": "New York Islanders at Philadelphia Flyers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "PHI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Disney+",
+     "ESPN+",
+     "Hulu"
+    ]
+   },
+   {
+    "date": "2026-12-05T00:00Z",
+    "id": "401892855",
+    "name": "San Jose Sharks at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "SJ",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "NBC Sports BA",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-07T18:00Z",
+    "id": "401892877",
+    "name": "Colorado Avalanche at New York Islanders",
+    "status": "Final/SO",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "1",
+      "winner": false
+     },
+     {
+      "abbr": "COL",
+      "home": false,
+      "score": "2",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "NHL Net"
+    ]
+   },
+   {
+    "date": "2026-12-11T00:00Z",
+    "id": "401892899",
+    "name": "Calgary Flames at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "CGY",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-12T00:00Z",
+    "id": "401892907",
+    "name": "New York Islanders at Carolina Hurricanes",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "CAR",
+      "home": true,
+      "score": "3",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "CARNHL"
+    ]
+   },
+   {
+    "date": "2026-12-16T02:00Z",
+    "id": "401892940",
+    "name": "New York Islanders at Utah Mammoth",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "UTA",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Utah 16",
+     "Mammoth+"
+    ]
+   },
+   {
+    "date": "2026-12-17T02:00Z",
+    "id": "401892943",
+    "name": "New York Islanders at Colorado Avalanche",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "COL",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "KTVD-TV (My20)",
+     "KUSA-TV (9NEWS)"
+    ]
+   },
+   {
+    "date": "2026-12-19T03:00Z",
+    "id": "401892960",
+    "name": "New York Islanders at Vegas Golden Knights",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "VGK",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Scripps Sports"
+    ]
+   },
+   {
+    "date": "2026-12-21T00:00Z",
+    "id": "401892975",
+    "name": "New York Rangers at New York Islanders",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "4",
+      "winner": true
+     },
+     {
+      "abbr": "NYR",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG",
+     "MSG2"
+    ]
+   },
+   {
+    "date": "2026-12-23T00:00Z",
+    "id": "401892984",
+    "name": "Boston Bruins at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "BOS",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2026-12-27T00:00Z",
+    "id": "401892995",
+    "name": "New York Islanders at Boston Bruins",
+    "status": "12/26 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "BOS",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   },
+   {
+    "date": "2026-12-28T00:00Z",
+    "id": "401893010",
+    "name": "Ottawa Senators at New York Islanders",
+    "status": "12/27 - 7:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "OTT",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG2"
+    ]
+   },
+   {
+    "date": "2026-12-30T21:00Z",
+    "id": "401893030",
+    "name": "Washington Capitals at New York Islanders",
+    "status": "12/30 - 4:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "MNMT"
+    ]
+   },
+   {
+    "date": "2027-01-03T03:00Z",
+    "id": "401893060",
+    "name": "New York Islanders at Seattle Kraken",
+    "status": "1/2 - 10:00 PM EST",
+    "teams": [
+     {
+      "abbr": "SEA",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "MSGSN",
+     "KONG",
+     "Prime Video (Local)"
+    ]
+   }
+  ]
+ },
+ "recent": [],
+ "news": [
+  {
+   "published": "2026-12-25T09:11:44Z",
+   "type": "Preview",
+   "headline": "Bruins bring losing streak into home matchup against the Islanders",
+   "description": "New York Islanders (18-12-7, in the Metropolitan Division) vs. Boston Bruins (19-17-1, in the Atlantic Division)",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/preview?gameId=401892995",
+   "story_id": null
+  }
+ ],
+ "standings_east": [
+  {
+   "team": "CAR",
+   "div": "M",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 36,
+   "w": 27,
+   "l": 6,
+   "otl": 3,
+   "pts": 57,
+   "pct": 0.792,
+   "rw": 23,
+   "gf": 143,
+   "ga": 77,
+   "l10": "7-3-0",
+   "streak": "L1"
+  },
+  {
+   "team": "NJD",
+   "div": "M",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 38,
+   "w": 27,
+   "l": 11,
+   "otl": 0,
+   "pts": 54,
+   "pct": 0.711,
+   "rw": 21,
+   "gf": 152,
+   "ga": 106,
+   "l10": "7-3-0",
+   "streak": "L2"
+  },
+  {
+   "team": "OTT",
+   "div": "A",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 38,
+   "w": 23,
+   "l": 10,
+   "otl": 5,
+   "pts": 51,
+   "pct": 0.671,
+   "rw": 20,
+   "gf": 122,
+   "ga": 104,
+   "l10": "6-2-2",
+   "streak": "W1"
+  },
+  {
+   "team": "FLA",
+   "div": "A",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 37,
+   "w": 21,
+   "l": 11,
+   "otl": 5,
+   "pts": 47,
+   "pct": 0.635,
+   "rw": 18,
+   "gf": 124,
+   "ga": 109,
+   "l10": "6-2-2",
+   "streak": "L1"
+  },
+  {
+   "team": "TBL",
+   "div": "A",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 37,
+   "w": 20,
+   "l": 12,
+   "otl": 5,
+   "pts": 45,
+   "pct": 0.608,
+   "rw": 17,
+   "gf": 115,
+   "ga": 111,
+   "l10": "3-4-3",
+   "streak": "OT1"
+  },
+  {
+   "team": "MTL",
+   "div": "A",
+   "div_seq": 4,
+   "wc_seq": 1,
+   "gp": 38,
+   "w": 18,
+   "l": 12,
+   "otl": 8,
+   "pts": 44,
+   "pct": 0.579,
+   "rw": 12,
+   "gf": 111,
+   "ga": 115,
+   "l10": "4-3-3",
+   "streak": "OT1"
+  },
+  {
+   "team": "BUF",
+   "div": "A",
+   "div_seq": 5,
+   "wc_seq": 2,
+   "gp": 37,
+   "w": 19,
+   "l": 13,
+   "otl": 5,
+   "pts": 43,
+   "pct": 0.581,
+   "rw": 13,
+   "gf": 121,
+   "ga": 121,
+   "l10": "8-2-0",
+   "streak": "W6"
+  },
+  {
+   "team": "NYI",
+   "div": "M",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 37,
+   "w": 18,
+   "l": 12,
+   "otl": 7,
+   "pts": 43,
+   "pct": 0.581,
+   "rw": 12,
+   "gf": 110,
+   "ga": 106,
+   "l10": "5-3-2",
+   "streak": "W3"
+  },
+  {
+   "team": "NYR",
+   "div": "M",
+   "div_seq": 4,
+   "wc_seq": 3,
+   "gp": 38,
+   "w": 19,
+   "l": 16,
+   "otl": 3,
+   "pts": 41,
+   "pct": 0.539,
+   "rw": 18,
+   "gf": 106,
+   "ga": 119,
+   "l10": "4-4-2",
+   "streak": "W1"
+  },
+  {
+   "team": "BOS",
+   "div": "A",
+   "div_seq": 6,
+   "wc_seq": 4,
+   "gp": 37,
+   "w": 19,
+   "l": 17,
+   "otl": 1,
+   "pts": 39,
+   "pct": 0.527,
+   "rw": 14,
+   "gf": 123,
+   "ga": 119,
+   "l10": "3-7-0",
+   "streak": "L4"
+  },
+  {
+   "team": "WSH",
+   "div": "M",
+   "div_seq": 5,
+   "wc_seq": 5,
+   "gp": 34,
+   "w": 19,
+   "l": 15,
+   "otl": 0,
+   "pts": 38,
+   "pct": 0.559,
+   "rw": 17,
+   "gf": 121,
+   "ga": 112,
+   "l10": "7-3-0",
+   "streak": "W1"
+  },
+  {
+   "team": "CBJ",
+   "div": "M",
+   "div_seq": 6,
+   "wc_seq": 6,
+   "gp": 36,
+   "w": 18,
+   "l": 17,
+   "otl": 1,
+   "pts": 37,
+   "pct": 0.514,
+   "rw": 8,
+   "gf": 101,
+   "ga": 117,
+   "l10": "7-3-0",
+   "streak": "W4"
+  },
+  {
+   "team": "PHI",
+   "div": "M",
+   "div_seq": 7,
+   "wc_seq": 7,
+   "gp": 39,
+   "w": 15,
+   "l": 17,
+   "otl": 7,
+   "pts": 37,
+   "pct": 0.474,
+   "rw": 13,
+   "gf": 108,
+   "ga": 123,
+   "l10": "5-4-1",
+   "streak": "OT1"
+  },
+  {
+   "team": "DET",
+   "div": "A",
+   "div_seq": 7,
+   "wc_seq": 8,
+   "gp": 37,
+   "w": 14,
+   "l": 18,
+   "otl": 5,
+   "pts": 33,
+   "pct": 0.446,
+   "rw": 12,
+   "gf": 101,
+   "ga": 115,
+   "l10": "4-4-2",
+   "streak": "W2"
+  },
+  {
+   "team": "PIT",
+   "div": "M",
+   "div_seq": 8,
+   "wc_seq": 9,
+   "gp": 37,
+   "w": 15,
+   "l": 19,
+   "otl": 3,
+   "pts": 33,
+   "pct": 0.446,
+   "rw": 7,
+   "gf": 115,
+   "ga": 127,
+   "l10": "6-3-1",
+   "streak": "L1"
+  },
+  {
+   "team": "TOR",
+   "div": "A",
+   "div_seq": 8,
+   "wc_seq": 10,
+   "gp": 39,
+   "w": 12,
+   "l": 21,
+   "otl": 6,
+   "pts": 30,
+   "pct": 0.385,
+   "rw": 10,
+   "gf": 108,
+   "ga": 133,
+   "l10": "1-7-2",
+   "streak": "L4"
+  }
+ ],
+ "skaters": [
+  {
+   "name": "Matthew Schaefer",
+   "gp": 37,
+   "g": 13,
+   "a": 22,
+   "p": 35,
+   "pm": 0,
+   "ppg": 2,
+   "toi_min": 27.3
+  },
+  {
+   "name": "Bo Horvat",
+   "gp": 35,
+   "g": 13,
+   "a": 16,
+   "p": 29,
+   "pm": -5,
+   "ppg": 5,
+   "toi_min": 20.8
+  },
+  {
+   "name": "Simon Holmstrom",
+   "gp": 37,
+   "g": 12,
+   "a": 13,
+   "p": 25,
+   "pm": 6,
+   "ppg": 1,
+   "toi_min": 18.4
+  },
+  {
+   "name": "Brayden Schenn",
+   "gp": 37,
+   "g": 8,
+   "a": 14,
+   "p": 22,
+   "pm": -4,
+   "ppg": 1,
+   "toi_min": 16.5
+  },
+  {
+   "name": "Victor Eklund",
+   "gp": 37,
+   "g": 9,
+   "a": 9,
+   "p": 18,
+   "pm": 1,
+   "ppg": 2,
+   "toi_min": 14.8
+  },
+  {
+   "name": "Matias Maccelli",
+   "gp": 28,
+   "g": 4,
+   "a": 11,
+   "p": 15,
+   "pm": 0,
+   "ppg": 0,
+   "toi_min": 14.9
+  },
+  {
+   "name": "Emil Heineman",
+   "gp": 37,
+   "g": 5,
+   "a": 10,
+   "p": 15,
+   "pm": 14,
+   "ppg": 1,
+   "toi_min": 15.7
+  },
+  {
+   "name": "Jean-Gabriel Pageau",
+   "gp": 34,
+   "g": 4,
+   "a": 9,
+   "p": 13,
+   "pm": 0,
+   "ppg": 0,
+   "toi_min": 15.5
+  },
+  {
+   "name": "Mathew Barzal",
+   "gp": 19,
+   "g": 4,
+   "a": 9,
+   "p": 13,
+   "pm": 2,
+   "ppg": 1,
+   "toi_min": 18.2
+  },
+  {
+   "name": "Ondrej Palat",
+   "gp": 37,
+   "g": 5,
+   "a": 7,
+   "p": 12,
+   "pm": -3,
+   "ppg": 0,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Anthony Duclair",
+   "gp": 26,
+   "g": 7,
+   "a": 4,
+   "p": 11,
+   "pm": -9,
+   "ppg": 1,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Tony DeAngelo",
+   "gp": 33,
+   "g": 3,
+   "a": 7,
+   "p": 10,
+   "pm": -6,
+   "ppg": 0,
+   "toi_min": 18.5
+  },
+  {
+   "name": "Logan Stanley",
+   "gp": 34,
+   "g": 1,
+   "a": 9,
+   "p": 10,
+   "pm": 5,
+   "ppg": 0,
+   "toi_min": 20.9
+  },
+  {
+   "name": "Kyle Palmieri",
+   "gp": 23,
+   "g": 4,
+   "a": 5,
+   "p": 9,
+   "pm": 2,
+   "ppg": 0,
+   "toi_min": 16.1
+  },
+  {
+   "name": "Casey Cizikas",
+   "gp": 37,
+   "g": 2,
+   "a": 5,
+   "p": 7,
+   "pm": 8,
+   "ppg": 0,
+   "toi_min": 12.1
+  },
+  {
+   "name": "Ben Hutton",
+   "gp": 22,
+   "g": 2,
+   "a": 5,
+   "p": 7,
+   "pm": 10,
+   "ppg": 0,
+   "toi_min": 15.8
+  }
+ ],
+ "goalies": [
+  {
+   "name": "Semyon Varlamov",
+   "gp": 14,
+   "rec": "4-4-4",
+   "sv": 0.895,
+   "gaa": 2.89
+  },
+  {
+   "name": "Ilya Sorokin",
+   "gp": 26,
+   "rec": "14-8-3",
+   "sv": 0.918,
+   "gaa": 2.41
+  }
+ ]
+}
