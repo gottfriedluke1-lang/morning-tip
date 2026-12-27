@@ -1,0 +1,1297 @@
+{
+ "schedule": {
+  "record": "10-5",
+  "last": [
+   {
+    "date": "2026-09-13T20:25Z",
+    "id": "401872927",
+    "name": "Green Bay Packers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "39",
+      "winner": true
+     },
+     {
+      "abbr": "GB",
+      "home": false,
+      "score": "22",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-09-20T17:00Z",
+    "id": "401872937",
+    "name": "Minnesota Vikings at Chicago Bears",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "CHI",
+      "home": true,
+      "score": "3",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "9",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-09-27T20:05Z",
+    "id": "401872959",
+    "name": "Minnesota Vikings at Tampa Bay Buccaneers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "TB",
+      "home": true,
+      "score": "16",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-04T20:05Z",
+    "id": "401872974",
+    "name": "Miami Dolphins at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "15",
+      "winner": true
+     },
+     {
+      "abbr": "MIA",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-11T17:00Z",
+    "id": "401872987",
+    "name": "Minnesota Vikings at New Orleans Saints",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NO",
+      "home": true,
+      "score": "13",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-25T17:00Z",
+    "id": "401873014",
+    "name": "Indianapolis Colts at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "16",
+      "winner": true
+     },
+     {
+      "abbr": "IND",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-11-01T18:00Z",
+    "id": "401873030",
+    "name": "Minnesota Vikings at Detroit Lions",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "DET",
+      "home": true,
+      "score": "19",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "15",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-10T01:15Z",
+    "id": "401873051",
+    "name": "Buffalo Bills at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "6",
+      "winner": false
+     },
+     {
+      "abbr": "BUF",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   {
+    "date": "2026-11-15T18:00Z",
+    "id": "401873060",
+    "name": "Minnesota Vikings at Green Bay Packers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "GB",
+      "home": true,
+      "score": "10",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "30",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-23T01:20Z",
+    "id": "401873077",
+    "name": "Minnesota Vikings at San Francisco 49ers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "SF",
+      "home": true,
+      "score": "35",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-11-29T18:00Z",
+    "id": "401873084",
+    "name": "Atlanta Falcons at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "28",
+      "winner": true
+     },
+     {
+      "abbr": "ATL",
+      "home": false,
+      "score": "14",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-12-06T21:25Z",
+    "id": "401873106",
+    "name": "Carolina Panthers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "30",
+      "winner": true
+     },
+     {
+      "abbr": "CAR",
+      "home": false,
+      "score": "17",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-12-11T01:15Z",
+    "id": "401873109",
+    "name": "Minnesota Vikings at New England Patriots",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NE",
+      "home": true,
+      "score": "9",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Prime Video"
+    ]
+   },
+   {
+    "date": "2026-12-21T01:20Z",
+    "id": "401873138",
+    "name": "Detroit Lions at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "24",
+      "winner": false
+     },
+     {
+      "abbr": "DET",
+      "home": false,
+      "score": "27",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-12-27T01:00Z",
+    "id": "401873147",
+    "name": "Washington Commanders at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "10",
+      "winner": false
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": "17",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "NFL Net"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2027-01-03T18:00Z",
+    "id": "401873163",
+    "name": "Minnesota Vikings at New York Jets",
+    "status": "1/3 - 1:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYJ",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2027-01-10T05:00Z",
+    "id": "401873173",
+    "name": "Chicago Bears at Minnesota Vikings",
+    "status": "TBD",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "CHI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": []
+   }
+  ]
+ },
+ "recent": [
+  {
+   "game": {
+    "date": "2026-12-27T01:00Z",
+    "id": "401873147",
+    "name": "Washington Commanders at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "10",
+      "winner": false
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": "17",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "NFL Net"
+    ]
+   },
+   "headline": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+   "recap": "MINNEAPOLIS -- — The Washington Commanders added two more takeaways to their NFL -leading total, and this time their defense got the late stop they needed. The Minnesota Vikings were winning like that just a few weeks ago, but now they're in quite a rut. Jayden Daniels threw a tiebreaking 22-yard touchdown pass to Antonio Williams with 6:25 left, as the Commanders bounced back from a crushing loss to beat the Vikings 17-10 on Saturday night and stay alive in the NFC East race for at least another week. “It was going to take everybody finding a way,” coach Dan Quinn said. With first-year defensive coordinator Daronte Jones besting his mentor Brian Flores, after previously serving as defensive backs coach for the Vikings and their revered defensive coordinator, the Commanders (7-7-1) forced two turnovers inside the 10. K'Lavon Chaisson intercepted a pass by Kirk Cousins at the goal line that was deflected three times, including one by linebacker Sonny Styles , and the Commanders took over with 1:47 remaining and ran out the clock. Styles, enhancing his bid for the NFL Defensive Rookie of the Year award, had nine tackles and a forced fumble that T.J. Hockenson coughed up in the third quarter before Daniel Ekuale recovered it for Washington at the 8. Daniels took four sacks but deftly took care of the ball and completed 13 of 19 passes for 218 yards, and Jacory Croskey-Merritt rushed 23 times for 128 yards and a touchdown to cap the opening possession of the second half after the Commanders trailed 10-0. Losses this month to the lowly Titans and Falcons have derailed them in the division race , entering the week two games behind the Giants. But this was a well-rounded and well-timed performance in a difficult place to play, giving Quinn and the Commanders some good vibes to take into the final two weeks. “We’ve just got to keep fighting,” said Daniels, who reinjured his elbow at Minnesota last year in a 31-0 loss . “You don’t ride the waves of emotions. You can have the highest highs and lowest lows, but it's all about getting back to the process.” After allowing the Falcons to drive 80 yards in seven plays for a touchdown and 2-point conversion with 25 seconds left, the Commanders were on the verge of repeating the same fate. Cousins hit Jordan Addison for 12 yards on a fourth-and-5 curl route and Myles Price for 23 yards on a back-shoulder fade as he went out of bounds to set up first-and-goal from the 7. But the Vikings went back to the air on the next play",
+   "videos": [
+    {
+     "title": "Commanders score 17 unanswered points to stun Vikings 17-10",
+     "url": "https://www.espn.com/video/clip/_/id/50888941/commanders-score-17-unanswered-points-stun-vikings17-10"
+    },
+    {
+     "title": "Kirk Cousins plows in for a Minnesota TD",
+     "url": "https://www.espn.com/video/clip/_/id/50887980/kirk-cousins-plows-minnesota-td"
+    },
+    {
+     "title": "Justin Jefferson reaches 1,000 yards for seventh straight season",
+     "url": "https://www.espn.com/video/clip/_/id/50888192/justin-jefferson-reaches-1000-yards-seventh-straight-season"
+    }
+   ]
+  }
+ ],
+ "standings": [
+  {
+   "name": "National Football Conference",
+   "rows": [
+    {
+     "team": "San Francisco 49ers",
+     "abbr": "SF",
+     "clincher": "z",
+     "differential": "+148",
+     "gamesBehind": "-",
+     "losses": "1",
+     "playoffSeed": "1",
+     "pointDifferential": "+148",
+     "pointsAgainst": "279",
+     "pointsFor": "427",
+     "streak": "W7",
+     "ties": "0",
+     "winPercent": ".929",
+     "wins": "13",
+     "clinchDivisionDate": "2026-12-13",
+     "clinchPlayoffDate": "2026-12-13",
+     "divisionLosses": "0",
+     "divisionRecord": "5-0",
+     "divisionTies": "0.000",
+     "divisionWins": "5.000",
+     "lockedDivRank": "1",
+     "overall": "13-1",
+     "Home": "8-0",
+     "Road": "5-1",
+     "vs. Div.": "5-0",
+     "vs. Conf.": "9-1"
+    },
+    {
+     "team": "Carolina Panthers",
+     "abbr": "CAR",
+     "clincher": "z",
+     "differential": "+32",
+     "gamesBehind": "5",
+     "losses": "6",
+     "playoffSeed": "4",
+     "pointDifferential": "+32",
+     "pointsAgainst": "374",
+     "pointsFor": "406",
+     "streak": "W2",
+     "ties": "0",
+     "winPercent": ".571",
+     "wins": "8",
+     "clinchDivisionDate": "2026-12-20",
+     "clinchPlayoffDate": "2026-12-20",
+     "divisionLosses": "1",
+     "divisionRecord": "4-1",
+     "divisionTies": "0.000",
+     "divisionWins": "4.000",
+     "lockedDivRank": "1",
+     "overall": "8-6",
+     "Home": "4-3",
+     "Road": "4-3",
+     "vs. Div.": "4-1",
+     "vs. Conf.": "6-4"
+    },
+    {
+     "team": "Chicago Bears",
+     "abbr": "CHI",
+     "clincher": "x",
+     "differential": "+89",
+     "gamesBehind": "1.5",
+     "losses": "3",
+     "playoffSeed": "2",
+     "pointDifferential": "+89",
+     "pointsAgainst": "317",
+     "pointsFor": "406",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".800",
+     "wins": "12",
+     "clinchPlayoffDate": "2026-12-25",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "12-3",
+     "Home": "7-1",
+     "Road": "5-2",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "8-2"
+    },
+    {
+     "team": "Detroit Lions",
+     "abbr": "DET",
+     "clincher": "x",
+     "differential": "+82",
+     "gamesBehind": "2",
+     "losses": "3",
+     "playoffSeed": "5",
+     "pointDifferential": "+82",
+     "pointsAgainst": "319",
+     "pointsFor": "401",
+     "streak": "W3",
+     "ties": "0",
+     "winPercent": ".786",
+     "wins": "11",
+     "clinchPlayoffDate": "2026-12-25",
+     "divisionLosses": "1",
+     "divisionRecord": "3-1",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "11-3",
+     "Home": "7-1",
+     "Road": "4-2",
+     "vs. Div.": "3-1",
+     "vs. Conf.": "7-2"
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "abbr": "TB",
+     "clincher": "e",
+     "differential": "-7",
+     "gamesBehind": "8",
+     "losses": "9",
+     "playoffSeed": "11",
+     "pointDifferential": "-7",
+     "pointsAgainst": "323",
+     "pointsFor": "316",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".357",
+     "wins": "5",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "eliminatedDate": "2026-12-20",
+     "lockedDivRank": "0",
+     "overall": "5-9",
+     "Home": "2-6",
+     "Road": "3-3",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "3-6"
+    },
+    {
+     "team": "Dallas Cowboys",
+     "abbr": "DAL",
+     "clincher": "e",
+     "differential": "-9",
+     "gamesBehind": "8",
+     "losses": "9",
+     "playoffSeed": "12",
+     "pointDifferential": "-9",
+     "pointsAgainst": "417",
+     "pointsFor": "408",
+     "streak": "L3",
+     "ties": "0",
+     "winPercent": ".357",
+     "wins": "5",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "eliminatedDate": "2026-12-20",
+     "lockedDivRank": "0",
+     "overall": "5-9",
+     "Home": "2-5",
+     "Road": "3-4",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "2-8"
+    },
+    {
+     "team": "Atlanta Falcons",
+     "abbr": "ATL",
+     "clincher": "e",
+     "differential": "-92",
+     "gamesBehind": "9",
+     "losses": "10",
+     "playoffSeed": "13",
+     "pointDifferential": "-92",
+     "pointsAgainst": "354",
+     "pointsFor": "262",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".286",
+     "wins": "4",
+     "divisionLosses": "2",
+     "divisionRecord": "1-2",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-13",
+     "lockedDivRank": "0",
+     "overall": "4-10",
+     "Home": "1-6",
+     "Road": "3-4",
+     "vs. Div.": "1-2",
+     "vs. Conf.": "4-5"
+    },
+    {
+     "team": "Arizona Cardinals",
+     "abbr": "ARI",
+     "clincher": "e",
+     "differential": "-162",
+     "gamesBehind": "9",
+     "losses": "10",
+     "playoffSeed": "14",
+     "pointDifferential": "-162",
+     "pointsAgainst": "423",
+     "pointsFor": "261",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".286",
+     "wins": "4",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-07",
+     "lockedDivRank": "4",
+     "overall": "4-10",
+     "Home": "1-6",
+     "Road": "3-4",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "3-7"
+    },
+    {
+     "team": "New Orleans Saints",
+     "abbr": "NO",
+     "clincher": "e",
+     "differential": "-70",
+     "gamesBehind": "9",
+     "losses": "10",
+     "playoffSeed": "15",
+     "pointDifferential": "-70",
+     "pointsAgainst": "381",
+     "pointsFor": "311",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".286",
+     "wins": "4",
+     "divisionLosses": "3",
+     "divisionRecord": "1-3",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-13",
+     "lockedDivRank": "0",
+     "overall": "4-10",
+     "Home": "1-6",
+     "Road": "3-4",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "2-7"
+    },
+    {
+     "team": "Philadelphia Eagles",
+     "abbr": "PHI",
+     "clincher": "e",
+     "differential": "-109",
+     "gamesBehind": "9.5",
+     "losses": "11",
+     "playoffSeed": "16",
+     "pointDifferential": "-109",
+     "pointsAgainst": "383",
+     "pointsFor": "274",
+     "streak": "L4",
+     "ties": "0",
+     "winPercent": ".267",
+     "wins": "4",
+     "divisionLosses": "3",
+     "divisionRecord": "2-3",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "eliminatedDate": "2026-12-19",
+     "lockedDivRank": "0",
+     "overall": "4-11",
+     "Home": "2-7",
+     "Road": "2-4",
+     "vs. Div.": "2-3",
+     "vs. Conf.": "2-8"
+    },
+    {
+     "team": "Minnesota Vikings",
+     "abbr": "MIN",
+     "differential": "+43",
+     "gamesBehind": "3.5",
+     "losses": "5",
+     "playoffSeed": "6",
+     "pointDifferential": "+43",
+     "pointsAgainst": "245",
+     "pointsFor": "288",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".667",
+     "wins": "10",
+     "divisionLosses": "2",
+     "divisionRecord": "3-2",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "10-5",
+     "Home": "5-3",
+     "Road": "5-2",
+     "vs. Div.": "3-2",
+     "vs. Conf.": "7-4"
+    },
+    {
+     "team": "Seattle Seahawks",
+     "abbr": "SEA",
+     "differential": "+114",
+     "gamesBehind": "3.5",
+     "losses": "5",
+     "playoffSeed": "7",
+     "pointDifferential": "+114",
+     "pointsAgainst": "245",
+     "pointsFor": "359",
+     "streak": "W4",
+     "ties": "0",
+     "winPercent": ".667",
+     "wins": "10",
+     "divisionLosses": "2",
+     "divisionRecord": "3-2",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "2",
+     "overall": "10-5",
+     "Home": "7-2",
+     "Road": "3-3",
+     "vs. Div.": "3-2",
+     "vs. Conf.": "6-4"
+    },
+    {
+     "team": "New York Giants",
+     "abbr": "NYG",
+     "differential": "-14",
+     "gamesBehind": "4.5",
+     "losses": "5",
+     "playoffSeed": "3",
+     "pointDifferential": "-14",
+     "pointsAgainst": "328",
+     "pointsFor": "314",
+     "streak": "W1",
+     "ties": "1",
+     "winPercent": ".607",
+     "wins": "8",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "8-5-1",
+     "Home": "5-3",
+     "Road": "3-2-1",
+     "vs. Div.": "2-1-1",
+     "vs. Conf.": "3-5-1"
+    },
+    {
+     "team": "Los Angeles Rams",
+     "abbr": "LAR",
+     "differential": "+52",
+     "gamesBehind": "5.5",
+     "losses": "7",
+     "playoffSeed": "8",
+     "pointDifferential": "+52",
+     "pointsAgainst": "287",
+     "pointsFor": "339",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".533",
+     "wins": "8",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "3",
+     "overall": "8-7",
+     "Home": "4-4",
+     "Road": "4-3",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "6-4"
+    },
+    {
+     "team": "Green Bay Packers",
+     "abbr": "GB",
+     "differential": "+21",
+     "gamesBehind": "5.5",
+     "losses": "7",
+     "playoffSeed": "9",
+     "pointDifferential": "+21",
+     "pointsAgainst": "335",
+     "pointsFor": "356",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".533",
+     "wins": "8",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "4",
+     "overall": "8-7",
+     "Home": "4-3",
+     "Road": "4-4",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "5-6"
+    },
+    {
+     "team": "Washington Commanders",
+     "abbr": "WSH",
+     "differential": "-13",
+     "gamesBehind": "6",
+     "losses": "7",
+     "playoffSeed": "10",
+     "pointDifferential": "-13",
+     "pointsAgainst": "338",
+     "pointsFor": "325",
+     "streak": "W1",
+     "ties": "1",
+     "winPercent": ".500",
+     "wins": "7",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "7-7-1",
+     "Home": "4-3-1",
+     "Road": "3-4",
+     "vs. Div.": "2-2-1",
+     "vs. Conf.": "5-5-1"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-27T07:12:36Z",
+   "type": "HeadlineNews",
+   "headline": "Sonny Styles sparks another victory, as Commanders stay alive in NFC East",
+   "description": "For the second time in three weeks, Washington linebacker Sonny Styles made significant plays that impacted a win -- this time resulting in a 17-10 victory over the Minnesota Vikings that kept the 7-7-1 Commanders' playoff hopes alive.",
+   "byline": "John Keim",
+   "url": "https://www.espn.com/nfl/story/_/id/50889784/commanders-laud-sonny-styles-fueling-upset-vikings",
+   "story_id": "50889784",
+   "story": {
+    "headline": "Sonny Styles sparks another victory, as Commanders stay alive in NFC East",
+    "byline": "John Keim",
+    "published": "2026-12-27T07:12:36Z",
+    "text": "MINNEAPOLIS -- The Washington Commanders ' playoff hopes remain alive in part because of a decision made in late April: They drafted linebacker Sonny Styles . For the second time in three weeks, Styles made significant plays that impacted a win -- this time resulting in a 17-10 victory over the Minnesota Vikings . His forced fumble in the red zone prevented one potential touchdown and he tipped another pass that led to an interception by linebacker K'Lavon Chaisson to clinch the win. The Commanders improved to 7-7-1 and could move to a game of first-place New York in the NFC East if the Giants lose at Detroit on Monday night. Washington plays at Jacksonville in Week 17. When asked about the roller-coaster season the Commanders have had -- starting out 1-4-1; beating teams with winning records and losing to struggling teams -- quarterback Jayden Daniels said, \"We're on to Jacksonville.\" The Commanders will head to Florida with lingering playoff hopes in part because of Styles. He not only tipped the ball that Chaisson grabbed, but in the third quarter he forced a fumble by tight end T.J. Hockenson at the Washington 11-yard line that teammate Daniel Ekuale recovered at the 8. Last week, Styles returned a fumble recovery 58 yards for a touchdown in a loss to Atlanta -- and finished with 20 tackles. A week earlier he intercepted Houston quarterback C.J. Stroud 's pass and returned the ball 33 yards to set up a tying touchdown in the fourth quarter of a win. \"Just out there having fun, doing what I'm coached to do,\" Styles said. \"A lot of times when you do the right thing, our coaches put us in position to make plays. You just have to make them.\" Styles has become a key leader on Washington's defense all season -- and has called the defensive signals along with linebacker Frankie Luvu -- which is what the Commanders hoped would happen after drafting him seventh. He leads the Commanders in total tackles (139) and solo (63) and also has forced two fumbles, recovered another and intercepted two passes. He's second in tackles for a loss. \"I always say to find a guy that's easy to play with,\" Luvu said. \"He's one of them guys.\" But it has been the timeliness of his plays as well -- both turnovers cost the Vikings points. \"He's seeing the ball clearly,\" Washington coach Dan Quinn said of Styles. \"I thought the punchout tonight was incredible. ... This was one where he had to really fight for, and I really admire that about him.\" On the interception, quarterback Kirk Cousins tried to connect with Hockenson -- wide open in the back of the end zone. But the ball was initially tipped by Ekuale, rushing at Cousins. From there, Styles' length helped -- he's 6-foot-4 -- as he lunged back into the path of the ball and tipped it up. Chaisson was running from the other direction and grabbed the ball. \"It was a surreal moment,\" Chaisson said. \"I was so nervous,\" Styles said. \"I tipped it and I looked around for the ball like, 'Where is it? Where is it?' I thought someone else caught it for a second so I was glad he caught it.\" Because of those big plays -- and thanks to an offense that rushed for 144 yards, with 128 by Jacory Croskey-Merritt -- the Commanders continue to show their resiliency. The winning points came on a third-and-11 pass to rookie Antonio Williams , who ran 22 yards for a touchdown. Washington has now won four in a row after a loss. It has beaten Seattle, Minnesota, Cincinnati and the New York Giants . The Commanders also have lost to Indi",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-27T07:22:34Z",
+   "type": "HeadlineNews",
+   "headline": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
+   "description": "Vikings fans booed Kirk Cousins and the offense after his late interception cost Minnesota a second straight chance to clinch a playoff berth in the 17-10 loss.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
+   "story_id": "50889752",
+   "story": {
+    "headline": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
+    "byline": "Kevin Seifert",
+    "published": "2026-12-27T07:22:34Z",
+    "text": "MINNEAPOLIS -- For the second consecutive week, Kirk Cousins was explaining an interception that cost the Minnesota Vikings a chance to win a game and clinch a playoff berth. Cousins' misfire at the goal line Saturday night sealed the Washington Commanders ' 17-10 victory at U.S. Bank Stadium, where an angry crowd loudly booed him and the rest of the Vikings' offense. Some fans gathered above a tunnel to make sure coach Kevin O'Connell heard them as he departed the field, a wild postgame scene for a team that began the season 6-0 and is one of five in the NFC with at least 10 wins. \"Totally understand it,\" O'Connell said of the crowd reaction. \"It makes you feel terrible. We've got the greatest fans in the world. The environment we have here once again was phenomenal tonight. Over the last couple of weeks, we've wasted two opportunities of having that environment. And I get it, totally understand it, and I think everybody in our locker room understands it. The expectations we have for ourselves are just as high as the disappointment of our fans.\" In Week 15, the Detroit Lions secured a 27-24 victory when Cousins called the wrong protection scheme and threw an interception with two unblocked rushers bearing down on him. Saturday night, the Vikings had first-and-goal at the Commanders' 7-yard line with 1:52 remaining. O'Connell said he had \"a decision to make\" on whether to kick the extra point or go for the win with a 2-point conversion if the Vikings scored. He never had to make it. O'Connell called a play-action pass, and tight end T.J. Hockenson broke wide open in the back of the end zone. But Cousins tried to thread the ball between two Washington defenders, linebacker Sonny Styles and safety Jeremy Reaves . The pass was tipped into the air and intercepted by linebacker K'Lavon Chaisson . Cousins, who has thrown an NFL-leading 17 interceptions this season, including nine in the seven games since he joined the Vikings, was left wondering if he should have put more air under his throw. \"I tried to knife the ball in as opposed to throwing a lollipop ball,\" Cousins said. \"I felt like, based on the practice reps we took, if I had touched it over, that window might close. So I felt like I needed to throw it on a normal trajectory. And the thought I had leaving it when it got tipped was, 'Should I have just touched it over because he was so open?' But all my feel on the play was this ball has to be driven. So that was what I tried to do was to drive it into that window.\" The Vikings opened Saturday's game with a clear emphasis on the run after Cousins' costly interceptions against the Lions. For only the fifth time in 83 games since taking over as Vikings coach in 2022, O'Connell called more runs (18) than passes (15) in the first half. Running backs Aaron Jones Sr . and Jordan Mason combined for 92 yards on 16 carries in the half. But the Vikings ran just eight times thereafter, compared with 22 passes. O'Connell said the play that resulted in Cousins' interception was designed to look like a run, with two tight ends on the field and a play-action fake. \"They brought, obviously, it looked like a run pressure,\" O'Connell said, \"which allowed T.J. to be pretty open in the back of the end zone.\" Asked why he got away from the run in the second half as the Vikings went a season-high seven consecutive possessions without scoring, O'Connell said there was \"nothing leading away from it.\" He noted that the Vikings had 26 runs and 26 passes enterin",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-27T05:05:38Z",
+   "type": "Story",
+   "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
+   "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of both games Saturday.",
+   "byline": "NFL Nation",
+   "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+   "story_id": "50867730",
+   "story": {
+    "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
+    "byline": "NFL Nation",
+    "published": "2026-12-27T05:05:38Z",
+    "text": "After one game on Christmas Eve and three on Christmas Day, the Cincinnati Bengals routed the Indianapolis Colts to kick off the weekend NFL action. Samaje Perine led a rejuvenated Bengals ground game, and Anthony Richardson Sr . became the first player with five turnovers in a game this season. In the nightcap Saturday, the Washington Commanders helped their playoff hopes with a comeback win over the Minnesota Vikings . Our NFL Nation reporters react to all the action, answering lingering questions coming out of each game. Fantasy football analysts Matt Bowen and Tristan Cockcroft also have fantasy takeaways from each matchup. Let's get to it with the biggest lessons from the weekend. Jump to: CIN-IND Catch up on Thursday-Friday: LAR-SEA | BUF-DEN GB-CHI | HOU-TEN Washington 17, Minnesota 10 Catch up on the action: Box score | Recap Commanders Does Washington really have a chance to make the playoffs? Yes, especially if the Giants lose at Detroit on Monday night. That would leave the Commanders one game out of first place with two to play. But they likely need to beat Jacksonville (away) and Dallas (home) to have a shot. The confounding part is that the Commanders have beaten Seattle, Cincinnati and Minnesota with a road win over the Giants. The Commanders have also lost to Indianapolis, Tennessee and Atlanta. But one thing they've done is respond, and Saturday's win gave them their fourth straight victory after a loss this season. Most surprising performance: Running back Jacory Croskey-Merritt rushed for 128 yards on 23 carries against the NFL's 12th-best run defense. The Commanders used two- and three-tight end sets on 46 of their 53 plays and wore down the Vikings -- as was their plan. Croskey-Merritt ran with patience and vision, but the run blocking was good. -- John Keim Next game: at Jaguars (Saturday, 4:30 p.m. ET) Vikings Are we sure the Vikings will make the playoffs? In the biggest picture, the Vikings are a 10-win team in a conference that has only five teams with more than eight wins. It would take quite a surge from the Rams and/or Packers to overtake them, even if the Vikings don't win another game. But the Vikings have now missed two consecutive chances to clinch with a victory. They are 4-5 after a 6-0 start and, at the very least, aren't performing at a playoff level as the postseason approaches. Fans at U.S. Bank Stadium booed loudly throughout the second half, directed mostly at the offense, and the tension around the team is high. Trend to watch: For only the fifth time in 83 games under coach Kevin O'Connell, the Vikings had more designed runs (18) than dropbacks (15) in the first half Saturday, a dramatic response to their inability to protect quarterback Kirk Cousins in a loss last week to the Detroit Lions . It worked at times, but ultimately, the Vikings set a season high with seven consecutive scoreless drives -- two of which ended in red zone turnovers -- after taking a 10-0 lead. -- Kevin Seifert Next game: at Jets (Sunday, 1 p.m. ET) Fantasy football takeaway: Commanders RB Jacory Croskey-Merritt scored a season-high 21.2 points in Saturday night's win. Croskey-Merritt was decisive and physical with the ball versus a tough Minnesota defensive front, rushing 23 times for 128 yards and a touchdown and adding one reception for 14 yards. The Jaguars' run defense looms next week (No. 1 versus opposing running backs), however, Croskey-Merritt has rushed for at least 100 yards in two of his past three games, and",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-27T05:55:32Z",
+   "type": "Recap",
+   "headline": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+   "description": "— The Washington Commanders added two more takeaways to their NFL -leading total, and this time their defense got the late stop they needed.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873147",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-27T05:36:12Z",
+   "type": "Media",
+   "headline": "Commanders score 17 unanswered points to stun Vikings 17-10",
+   "description": "Commanders score 17 unanswered points to stun Vikings 17-10",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50888941/commanders-score-17-unanswered-points-stun-vikings17-10",
+   "story_id": "50888941"
+  },
+  {
+   "published": "2026-12-26T19:59:29Z",
+   "type": "Story",
+   "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "description": "NFL players set the tone in Week 16 by arriving in style.",
+   "byline": "ESPN Staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+   "story_id": "50875482",
+   "story": {
+    "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+    "byline": "ESPN Staff",
+    "published": "2026-12-26T19:59:29Z",
+    "text": "The holiday season is in full swing, and NFL players are dressing for the occasion and the elements in Week 16. A packed slate of games stretching from Christmas Eve through Monday night offers plenty of opportunities for players to put their personal spin on holiday fashion, whether that means embracing festive colors or giving classic winter staples a luxurious twist. From a rainy Christmas Eve in Philadelphia to a chilly Christmas Day in Chicago, weather could dictate some wardrobe decisions. Expect plenty of coats, cozy knitwear and bold accessories as players navigate the final weeks of the regular season. Here are the best arrivals from Week 16. Saturday vibes Ski masks and heavy layers were the name of the game in Minneapolis, with below-freezing temperatures present. Matching the cold winter whiteout look, Vikings wide receiver Justin Jefferson arrived in an all-white fit complete with a neck full of jewelry. Ahead of their 4:30 p.m. kickoff against the Indianapolis Colts , Cincinnati Bengals quarterback Joe Burrow strutted into Lucas Oil Stadium in relaxed-fit beige trousers with a navy double-breasted blazer over a white t-shirt. Christmas Day drip A group of Los Angeles Rams players arrived suited and booted before facing the Seattle Seahawks on the road, while defensive end Kobie Turner wore a festive sweater and glasses. Seattle players kept it simple as offensive lineman Josh Jones rocked a Santa Claus hat. D.J. Moore went quarter-zip Santa mode before his Buffalo Bills took on the Denver Broncos . After saying he didn't let his kids believe in Santa Claus , it's only appropriate that Green Bay Packers linebacker Micah Parsons came dressed in a Grinch mask for the first Christmas Day game. Meanwhile, Chicago Bears QB Caleb Williams came with an all-black drip. Christmas Eve style Will Anderson Jr . embraced a warm color palette ahead of the Texans ' Christmas Eve matchup against the Eagles . The edge rusher layered a chocolate brown overcoat over a red zippered top, rounding out the look with a knit beanie, distressed light-wash denim and dark brown loafers.",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-27T00:45:06Z",
+   "type": "Eticket",
+   "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+   "description": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+   "byline": null,
+   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+   "story_id": "50725352"
+  },
+  {
+   "published": "2026-12-26T17:55:41Z",
+   "type": "Story",
+   "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+   "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals",
+   "story_id": "50845192",
+   "story": {
+    "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+    "byline": "ESPN",
+    "published": "2026-12-26T17:55:41Z",
+    "text": "Week 16 features five straight days of NFL football, with the Houston Texans visiting the Philadelphia Eagles kicking it off on Christmas Eve, with the Texans winning but the Eagles covering as 7-point underdogs. Friday's Christmas Day lineup gave us a blockbuster trio of games with playoff implications, starting with the Chicago Bears beating the Green Bay Packers but not covering the spread, the Buffalo Bills shocking the Denver Broncos with a late touchdown to win the game and cover as 3-point road favorites, and the Seattle Seahawks winning and covering against the preseason Super Bowl favorite Los Angeles Rams , all but eliminating their division rival from even making the playoffs. Saturday's schedule features two games, and Sunday's slate is highlighted by a matchup between the Super Bowl favorite San Francisco 49ers and the Kansas City Chiefs . The week wraps up with the NFC East-leading New York Giants visiting the Detroit Lions on \"Monday Night Football\" (8:15 p.m. ET on ESPN/ABC ). Here's a look at the odds for every game. Note: Odds by DraftKings and subject to change . All times Eastern. Jump to: CIN-IND | WSH-MIN | TB-ATL | LAC-MIA CAR-PIT | NE-NYJ | CLE-BAL | ARI-NO TEN-LV | SF-KC | JAX-DAL | NYG-DET Cincinnati Bengals -9.5 vs. Indianapolis Colts Saturday, 4:30 p.m., NFL Net Moneyline: Bengals (-469); Colts (+363) Total: 53.5; Opened: 52.5 FPI favorite: Bengals by 4.5 with a 67% probability to win the game outright Washington Commanders vs. Minnesota Vikings -7 Saturday, 8 p.m., NFL Net Moneyline: Commanders (+276); Vikings (-344) Total: 42.5; Opened: 46.5 FPI favorite: Vikings by 5.6 with a 71% probability to win the game outright Tampa Bay Buccaneers -3 vs. Atlanta Falcons Sunday, 1 p.m., CBS Moneyline: Buccaneers (-173); Falcons (+146) Total: 41.5; Opened: 45.5 FPI favorite: Buccaneers by 6.9 with a 76% probability to win the game outright Los Angeles Chargers -4.5 vs. Miami Dolphins Sunday, 1 p.m., Fox Moneyline: Chargers (-214); Dolphins (+178) Total: 42.5; Opened: 44.5 FPI favorite: Chargers by 2 with a 58% probability to win the game outright Carolina Panthers -3 vs. Pittsburgh Steelers Sunday, 1 p.m., Fox Moneyline: Panthers (-150); Steelers (+127) Total: 42.5; Opened: 41.5 FPI favorite: Panthers by 4 with a 66% probability to win the game outright New England Patriots vs. New York Jets -2.5 Sunday, 1 p.m., CBS Moneyline: Patriots (+117); Jets (-138) Total: 40.5; Opened: 41.5 FPI favorite: Patriots by 1.1 with a 54% probability to win the game outright Cleveland Browns vs. Baltimore Ravens -3 Sunday, 1 p.m., CBS Moneyline: Browns (+133); Ravens (-157) Total: 41.5; Opened: 43.5 FPI favorite: Ravens by 2.2 with a 58% probability to win the game outright Arizona Cardinals vs. New Orleans Saints -6.5 Sunday, 1 p.m., Fox Moneyline: Cardinals (+225); Saints (-275) Total: 45.5; Opened: 44.5 FPI favorite: Saints by 6.9 with a 76% probability to win the game outright Tennessee Titans vs. Las Vegas Raiders -3 Sunday, 4:05 p.m., Fox Moneyline: Titans (+132); Raiders (-157) Total: 51.5; Opened: 43.5 FPI favorite: Titans by 0.9 with a 54% probability to win the game outright San Francisco 49ers -2.5 vs. Kansas City Chiefs Sunday, 4:25 p.m., CBS Moneyline: 49ers (-157); Chiefs (+132) Total: 46.5; Opened: 46.5 FPI favorite: 49ers by 2.6 with a 60% probability to win the game outright Jacksonville Jaguars -3.5 vs. Dallas Cowboys Sunday, 8:20 p.m., NBC Moneyline: Jaguars (-212); Cowboys (+176) Total: 55.5; Opened: 51.5 FPI favorit",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-26T14:16:32Z",
+   "type": "Story",
+   "headline": "Best bets and top prop plays for Saturday's Commanders-Vikings game",
+   "description": "Odds, analysis and picks to help you bet Commanders-Vikings on Saturday night.",
+   "byline": "Pamela Maldonado",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50873046/nfl-week-16-odds-commanders-vikings-betting-preview",
+   "story_id": "50873046"
+  },
+  {
+   "published": "2026-12-26T13:20:13Z",
+   "type": "Story",
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+   "description": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "story_id": "49794361"
+  },
+  {
+   "published": "2026-12-26T03:38:28Z",
+   "type": "Story",
+   "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+   "description": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
+   "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+   "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+   "story_id": "50849746"
+  },
+  {
+   "published": "2026-12-26T01:58:35Z",
+   "type": "Story",
+   "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+   "description": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+   "byline": "Anthony Gharib",
+   "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+   "story_id": "50860890"
+  },
+  {
+   "published": "2026-12-26T03:40:13Z",
+   "type": "Story",
+   "headline": "NFL Christmas Day, Week 16 predictions: Upsets, stat lines, TD scorers, more",
+   "description": "Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
+   "byline": "Matt Bowen, Pamela Maldonado, Ben Solak and Seth Walder",
+   "url": "https://www.espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026",
+   "story_id": "50867345"
+  }
+ ],
+ "league_news": [
+  {
+   "published": "2026-12-27T11:44:36Z",
+   "type": "Story",
+   "headline": "Best bets and top prop plays for Sunday night's Jaguars-Cowboys game",
+   "description": "Odds, analysis and recommended plays to help you bet Sunday night's Jaguars-Cowboys game.",
+   "byline": "Pamela Maldonado",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50672943/nfl-week-16-odds-jaguars-cowboys-betting-preview-props",
+   "story_id": "50672943"
+  },
+  {
+   "published": "2026-12-27T11:00:02Z",
+   "type": "Story",
+   "headline": "Top 10 iconic Super Bowl photos: John Elway, Joe Namath, David Tyree, more",
+   "description": "The greatest moments captured in photos, including a pair each from the Patriots and Steelers. Who's No. 1?",
+   "byline": "NFL Nation",
+   "url": "https://www.espn.com/nfl/story/_/id/50874631/top-10-iconic-photos-super-bowl-history-helmet-catch",
+   "story_id": "50874631"
+  },
+  {
+   "published": "2026-12-27T11:00:03Z",
+   "type": "Story",
+   "headline": "Opponents praise Jets' Bailey as he inches closer to Kearse's rookie sack record",
+   "description": "The No. 2 pick needs two sacks in three games to equal Kearse's 14.5 sacks set in 1999.",
+   "byline": "Rich Cimini",
+   "url": "https://www.espn.com/nfl/story/_/id/50876133/david-bailey-pursues-jevon-kearse-rookie-sack-record",
+   "story_id": "50876133"
+  },
+  {
+   "published": "2026-12-27T11:00:30Z",
+   "type": "Story",
+   "headline": "Patriots-Jets features two breakout rookie LBs: Gabe Jacas and David Bailey",
+   "description": "Bailey is up for Defensive Rookie of the Year, but Jacas has been a key part of the Patriots' defense with 5.5 sacks.",
+   "byline": "Mike Reiss",
+   "url": "https://www.espn.com/nfl/story/_/id/50885376/patriots-jets-week-16-gabe-jacas-david-bailey",
+   "story_id": "50885376"
+  },
+  {
+   "published": "2026-12-27T07:12:36Z",
+   "type": "HeadlineNews",
+   "headline": "Sonny Styles sparks another victory, as Commanders stay alive in NFC East",
+   "description": "For the second time in three weeks, Washington linebacker Sonny Styles made significant plays that impacted a win -- this time resulting in a 17-10 victory over the Minnesota Vikings that kept the 7-7-1 Commanders' playoff hopes alive.",
+   "byline": "John Keim",
+   "url": "https://www.espn.com/nfl/story/_/id/50889784/commanders-laud-sonny-styles-fueling-upset-vikings",
+   "story_id": "50889784"
+  },
+  {
+   "published": "2026-12-27T07:22:34Z",
+   "type": "HeadlineNews",
+   "headline": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
+   "description": "Vikings fans booed Kirk Cousins and the offense after his late interception cost Minnesota a second straight chance to clinch a playoff berth in the 17-10 loss.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
+   "story_id": "50889752"
+  },
+  {
+   "published": "2026-12-27T05:05:38Z",
+   "type": "Story",
+   "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
+   "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of both games Saturday.",
+   "byline": "NFL Nation",
+   "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+   "story_id": "50867730"
+  },
+  {
+   "published": "2026-12-27T05:55:32Z",
+   "type": "Recap",
+   "headline": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+   "description": "— The Washington Commanders added two more takeaways to their NFL -leading total, and this time their defense got the late stop they needed.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873147",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-27T05:36:12Z",
+   "type": "Media",
+   "headline": "Commanders score 17 unanswered points to stun Vikings 17-10",
+   "description": "Commanders score 17 unanswered points to stun Vikings 17-10",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50888941/commanders-score-17-unanswered-points-stun-vikings17-10",
+   "story_id": "50888941"
+  },
+  {
+   "published": "2026-12-27T04:31:52Z",
+   "type": "HeadlineNews",
+   "headline": "Anthony Richardson's progress stalls in Colts' turnover-filled loss to Bengals",
+   "description": "Indianapolis quarterback Anthony Richardson Sr., making his fourth start of the season, authored a five-turnover game in a 41-23 loss to the Cincinnati Bengals on Saturday, but he told reporters afterward he does not plan to back down and change his game.",
+   "byline": "Stephen Holder",
+   "url": "https://www.espn.com/nfl/story/_/id/50888793/colts-qb-richardson-keep-trying-turnover-laced-loss",
+   "story_id": "50888793"
+  },
+  {
+   "published": "2026-12-27T03:46:05Z",
+   "type": "HeadlineNews",
+   "headline": "Samaje Perine sparks Bengals' win with career performance",
+   "description": "Samaje Perine rushed for a career-high 137 yards and had two total touchdowns to help key the Bengals' 41-23 win over the Colts on Saturday.",
+   "byline": "Ben Baby",
+   "url": "https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance",
+   "story_id": "50888491"
+  },
+  {
+   "published": "2026-12-27T01:42:32Z",
+   "type": "Recap",
+   "headline": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts",
+   "description": "— When the Cincinnati Bengals needed a boost Saturday night, Samaje Perine provided a jolt of energy.",
+   "byline": null,
+   "url": "http://www.espn.com/nfl/recap?gameId=401873145",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-26T19:59:29Z",
+   "type": "Story",
+   "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "description": "NFL players set the tone in Week 16 by arriving in style.",
+   "byline": "ESPN Staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+   "story_id": "50875482"
+  },
+  {
+   "published": "2026-12-27T05:36:34Z",
+   "type": "Media",
+   "headline": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
+   "description": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50887739/game-highlights",
+   "story_id": "50887739"
+  },
+  {
+   "published": "2026-12-27T00:45:06Z",
+   "type": "Eticket",
+   "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+   "description": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+   "byline": null,
+   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+   "story_id": "50725352"
+  },
+  {
+   "published": "2026-12-27T00:47:11Z",
+   "type": "HeadlineNews",
+   "headline": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt",
+   "description": "Bengals defensive end Shemar Stewart went down with a left knee injury and cornerback Dax Hill left with a concussion in Saturday's game against the Colts.",
+   "byline": "Ben Baby",
+   "url": "https://www.espn.com/nfl/story/_/id/50887446/bengals-shemar-stewart-exits-colts-left-knee-injury",
+   "story_id": "50887446"
+  },
+  {
+   "published": "2026-12-27T00:25:33Z",
+   "type": "HeadlineNews",
+   "headline": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
+   "description": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, before a fumble in his team's 24-20 loss to the Buffalo Bills on Friday.",
+   "byline": "Jeff Legwold",
+   "url": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
+   "story_id": "50887067"
+  },
+  {
+   "published": "2026-12-27T01:06:40Z",
+   "type": "HeadlineNews",
+   "headline": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
+   "description": "The New York Giants, who are closing in on an NFC East title, will be without their three top cornerbacks Monday night against the potent Detroit Lions after Deonte Banks and Paulson Adebo were ruled out because of injuries.",
+   "byline": "Jordan Raanan",
+   "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+   "story_id": "50886865"
+  },
+  {
+   "published": "2026-12-26T21:24:43Z",
+   "type": "HeadlineNews",
+   "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+   "description": "Bengals running back Chase Brown is inactive for Saturday's game against the Colts, and Samaje Perine will serve as the primary option in the backfield.",
+   "byline": "Ben Baby",
+   "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+   "story_id": "50886237"
+  },
+  {
+   "published": "2026-12-26T20:28:39Z",
+   "type": "Story",
+   "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
+   "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+   "byline": "Michael F. Florio",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-26T20:21:14Z",
+   "type": "HeadlineNews",
+   "headline": "Panthers activate veteran lineman Ickey Ekwonu from PUP list",
+   "description": "Panthers left tackle Ickey Ekwonu has made his long-awaited return to the 53-man roster in time for Sunday's road matchup against the Steelers.",
+   "byline": "Mike Kaye",
+   "url": "https://www.espn.com/nfl/story/_/id/50885837/panthers-activate-veteran-lineman-ickey-ekwonu-pup-list",
+   "story_id": "50885837"
+  },
+  {
+   "published": "2026-12-26T19:07:58Z",
+   "type": "HeadlineNews",
+   "headline": "Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record",
+   "description": "Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid.",
+   "byline": "Rich Cimini",
+   "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
+   "story_id": "50885422"
+  },
+  {
+   "published": "2026-12-26T18:29:56Z",
+   "type": "HeadlineNews",
+   "headline": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
+   "description": "Steelers tight end Pat Freiermuth has been downgraded to out for Sunday's game against the Panthers with knee and hamstring injuries.",
+   "byline": "Brooke Pryor",
+   "url": "https://www.espn.com/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring",
+   "story_id": "50885262"
+  },
+  {
+   "published": "2026-12-26T17:55:41Z",
+   "type": "Story",
+   "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+   "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals",
+   "story_id": "50845192"
+  },
+  {
+   "published": "2026-12-26T17:47:50Z",
+   "type": "Story",
+   "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "description": "Build a winning DFS lineup with our DraftKings NFL Week 16 cheat sheet identifying the best stacks and values",
+   "byline": null,
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50874333/draftkings-nfl-dfs-values-week-16",
+   "story_id": "50874333"
+  },
+  {
+   "published": "2026-12-26T17:44:28Z",
+   "type": "Story",
+   "headline": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
+   "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
+   "story_id": "50857690"
+  },
+  {
+   "published": "2026-12-26T17:05:21Z",
+   "type": "Story",
+   "headline": "Fantasy football flex and superflex rankings for Week 16",
+   "description": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+   "byline": "Eric Karabell",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+   "story_id": "50850544"
+  },
+  {
+   "published": "2026-12-26T17:06:07Z",
+   "type": "Story",
+   "headline": "Fantasy football rankings Week 16: PPR and superflex",
+   "description": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+   "byline": "ESPN Fantasy",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-26T17:01:30Z",
+   "type": "Story",
+   "headline": "Fantasy football rankings for Week 16: Wide receiver",
+   "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+   "byline": "ESPN Fantasy",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-26T17:01:48Z",
+   "type": "Story",
+   "headline": "Fantasy football rankings for Week 16: Running back",
+   "description": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+   "byline": "ESPN Fantasy",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
+   "story_id": null
+  }
+ ]
+}

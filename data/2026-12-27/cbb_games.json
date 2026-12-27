@@ -1,0 +1,327 @@
+{
+ "yesterday": [],
+ "today": [
+  {
+   "id": "401925784",
+   "date": "2026-12-27T19:00Z",
+   "name": "Cleary University Cougars at Duquesne Dukes",
+   "status": "12/27 - 2:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "128438",
+    "name": "Cleary University",
+    "short": "Cleary",
+    "abbr": "CLRY",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Caleb Pennyfeather",
+      "value": "24.0",
+      "espn_id": "5242548"
+     },
+     "reboundsPerGame": {
+      "name": "Tim Kewley",
+      "value": "6.0",
+      "espn_id": "5185965"
+     },
+     "assistsPerGame": {
+      "name": "Isaiah Bailey",
+      "value": "4.0",
+      "espn_id": "5318587"
+     }
+    }
+   },
+   "home": {
+    "id": "2184",
+    "name": "Duquesne",
+    "short": "Duquesne",
+    "abbr": "DUQ",
+    "conf_id": "3",
+    "rank": null,
+    "record": "8-5",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 155,
+     "team": "Duquesne",
+     "conf": "A10",
+     "rec": "8-5",
+     "adjoe": 108.8,
+     "oe_rank": 149,
+     "adjde": 108.9,
+     "de_rank": 192
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Yoav Berman",
+      "value": "13.4",
+      "espn_id": "5240006"
+     },
+     "reboundsPerGame": {
+      "name": "Kerem Konan",
+      "value": "8.4",
+      "espn_id": "5311955"
+     },
+     "assistsPerGame": {
+      "name": "Yoav Berman",
+      "value": "3.5",
+      "espn_id": "5240006"
+     }
+    }
+   }
+  },
+  {
+   "id": "401911260",
+   "date": "2026-12-27T20:00Z",
+   "name": "Missouri Baptist Spartans at Saint Louis Billikens",
+   "status": "12/27 - 3:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2880",
+    "name": "Missouri Baptist",
+    "short": "Missouri Bapt",
+    "abbr": "MOBU",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jaxon Hardaway",
+      "value": "11.0",
+      "espn_id": "5472677"
+     },
+     "reboundsPerGame": {
+      "name": "Nehemiah Lewis",
+      "value": "4.0",
+      "espn_id": "5320282"
+     },
+     "assistsPerGame": {
+      "name": "Jayden Banks",
+      "value": "2.0",
+      "espn_id": "5472674"
+     }
+    }
+   },
+   "home": {
+    "id": "139",
+    "name": "Saint Louis",
+    "short": "Saint Louis",
+    "abbr": "SLU",
+    "conf_id": "3",
+    "rank": null,
+    "record": "9-4",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 75,
+     "team": "Saint Louis",
+     "conf": "A10",
+     "rec": "9-4",
+     "adjoe": 117.1,
+     "oe_rank": 51,
+     "adjde": 104.1,
+     "de_rank": 100
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Amari McCottry",
+      "value": "13.5",
+      "espn_id": "5239707"
+     },
+     "reboundsPerGame": {
+      "name": "Kellen Thames",
+      "value": "6.1",
+      "espn_id": "5105980"
+     },
+     "assistsPerGame": {
+      "name": "Quentin Jones",
+      "value": "4.5",
+      "espn_id": "5175171"
+     }
+    }
+   }
+  },
+  {
+   "id": "401928799",
+   "date": "2026-12-27T20:30Z",
+   "name": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "status": "12/27 - 3:30 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [],
+   "note": "",
+   "away": {
+    "id": "3158",
+    "name": "Our Lady of the Lake",
+    "short": "Lady of Lake",
+    "abbr": "OLLU",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Santiago Ochoa",
+      "value": "12.0",
+      "espn_id": "5259030"
+     },
+     "reboundsPerGame": {
+      "name": "Maleek Clark",
+      "value": "4.0",
+      "espn_id": "5320373"
+     },
+     "assistsPerGame": {
+      "name": "Arlind Kohnjuhi",
+      "value": "5.0",
+      "espn_id": "5471902"
+     }
+    }
+   },
+   "home": {
+    "id": "2534",
+    "name": "Sam Houston",
+    "short": "Sam Houston",
+    "abbr": "SHSU",
+    "conf_id": "11",
+    "rank": null,
+    "record": "7-6",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 123,
+     "team": "Sam Houston St.",
+     "conf": "CUSA",
+     "rec": "7-6",
+     "adjoe": 108.7,
+     "oe_rank": 153,
+     "adjde": 104.7,
+     "de_rank": 112
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jacobe Coleman",
+      "value": "15.4",
+      "espn_id": "5241724"
+     },
+     "reboundsPerGame": {
+      "name": "Enel St. Bernard",
+      "value": "6.5",
+      "espn_id": "5313861"
+     },
+     "assistsPerGame": {
+      "name": "Justin Begg",
+      "value": "5.2",
+      "espn_id": "5060702"
+     }
+    }
+   }
+  },
+  {
+   "id": "401920083",
+   "date": "2026-12-27T21:00Z",
+   "name": "McDaniel Green Terror at George Mason Patriots",
+   "status": "12/27 - 4:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "14632",
+    "name": "McDaniel",
+    "short": "McDaniel",
+    "abbr": "MCD",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Kyle Harvin",
+      "value": "15.0",
+      "espn_id": "5467148"
+     },
+     "reboundsPerGame": {
+      "name": "Bruce Black",
+      "value": "5.0",
+      "espn_id": "5467142"
+     },
+     "assistsPerGame": {
+      "name": "Dallas George",
+      "value": "3.0",
+      "espn_id": "5467144"
+     }
+    }
+   },
+   "home": {
+    "id": "2244",
+    "name": "George Mason",
+    "short": "George Mason",
+    "abbr": "GMU",
+    "conf_id": "3",
+    "rank": null,
+    "record": "11-2",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 84,
+     "team": "George Mason",
+     "conf": "A10",
+     "rec": "11-2",
+     "adjoe": 109.3,
+     "oe_rank": 145,
+     "adjde": 99.2,
+     "de_rank": 41
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Baraka Okojie",
+      "value": "12.5",
+      "espn_id": "5174594"
+     },
+     "reboundsPerGame": {
+      "name": "Brayden O'Connor",
+      "value": "4.4",
+      "espn_id": "5107269"
+     },
+     "assistsPerGame": {
+      "name": "Baraka Okojie",
+      "value": "4.5",
+      "espn_id": "5174594"
+     }
+    }
+   }
+  }
+ ]
+}
