@@ -1,0 +1,112 @@
+{
+ "https://www.sports-reference.com/cbb/coaches/alan-huss-1.html": {
+  "name": "Alan Huss",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/josh-schertz-1.html": {
+  "name": "Josh Schertz",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/ryan-miller-4.html": {
+  "name": "Ryan Miller",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/chris-caputo-1.html": {
+  "name": "Chris Caputo",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/mike-magpayo-1.html": {
+  "name": "Mike Magpayo",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/jeff-capel-1.html": {
+  "name": "Jeff Capel",
+  "sub": "Head coach · Pittsburgh",
+  "facts": [
+   [
+    "Record",
+    "13-1"
+   ],
+   [
+    "Torvik",
+    "#64 · offense #89 · defense #48"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/niko-medved-1.html": {
+  "name": "Niko Medved",
+  "sub": "Head coach · Minnesota",
+  "facts": [
+   [
+    "Record",
+    "9-4"
+   ],
+   [
+    "Torvik",
+    "#58 · offense #72 · defense #56"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html": {
+  "name": "Jerrod Calhoun",
+  "sub": "Head coach · Cincinnati",
+  "facts": [
+   [
+    "Record",
+    "12-1"
+   ],
+   [
+    "Torvik",
+    "#32 · offense #53 · defense #25"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/takayo-siddle-1.html": {
+  "name": "Takayo Siddle",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html": {
+  "name": "Kevin Willard",
+  "sub": "Head coach · Villanova",
+  "facts": [
+   [
+    "Record",
+    "9-4"
+   ],
+   [
+    "Torvik",
+    "#49 · offense #90 · defense #33"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/tommy-lloyd-1.html": {
+  "name": "Tommy Lloyd",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/kelvin-sampson-1.html": {
+  "name": "Kelvin Sampson",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/tony-skinn-1.html": {
+  "name": "Tony Skinn",
+  "sub": "Head coach · George Mason",
+  "facts": [
+   [
+    "Record",
+    "11-2"
+   ],
+   [
+    "Torvik",
+    "#84 · offense #145 · defense #41"
+   ]
+  ]
+ }
+}
