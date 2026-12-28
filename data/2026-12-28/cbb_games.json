@@ -1,0 +1,3264 @@
+{
+ "yesterday": [
+  {
+   "id": "401925784",
+   "date": "2026-12-27T19:00Z",
+   "name": "Cleary University Cougars at Duquesne Dukes",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "128438",
+    "name": "Cleary University",
+    "short": "Cleary",
+    "abbr": "CLRY",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "77",
+    "winner": false,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "points": {
+      "name": "Zane Kemp",
+      "value": "22",
+      "espn_id": "5318584"
+     },
+     "rebounds": {
+      "name": "Zane Kemp",
+      "value": "8",
+      "espn_id": "5318584"
+     },
+     "assists": {
+      "name": "Zane Kemp",
+      "value": "3",
+      "espn_id": "5318584"
+     },
+     "rating": {
+      "name": "Zane Kemp",
+      "value": "22 PTS, 8 REB",
+      "espn_id": "5318584"
+     }
+    }
+   },
+   "home": {
+    "id": "2184",
+    "name": "Duquesne",
+    "short": "Duquesne",
+    "abbr": "DUQ",
+    "conf_id": "3",
+    "rank": null,
+    "record": "9-5",
+    "score": "100",
+    "winner": true,
+    "home": true,
+    "torvik": {
+     "rank": 155,
+     "team": "Duquesne",
+     "conf": "A10",
+     "rec": "9-5",
+     "adjoe": 108.8,
+     "oe_rank": 149,
+     "adjde": 108.9,
+     "de_rank": 191
+    },
+    "leaders": {
+     "points": {
+      "name": "Tarence Guinyard",
+      "value": "29",
+      "espn_id": "5243000"
+     },
+     "rebounds": {
+      "name": "Stephen Olowoniyi",
+      "value": "17",
+      "espn_id": "5176335"
+     },
+     "assists": {
+      "name": "Tarence Guinyard",
+      "value": "7",
+      "espn_id": "5243000"
+     },
+     "rating": {
+      "name": "Tarence Guinyard",
+      "value": "29 PTS, 7 AST",
+      "espn_id": "5243000"
+     }
+    }
+   }
+  },
+  {
+   "id": "401911260",
+   "date": "2026-12-27T20:00Z",
+   "name": "Missouri Baptist Spartans at Saint Louis Billikens",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2880",
+    "name": "Missouri Baptist",
+    "short": "Missouri Bapt",
+    "abbr": "MOBU",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "62",
+    "winner": false,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "points": {
+      "name": "Drew Kegerreis",
+      "value": "12",
+      "espn_id": "5241660"
+     },
+     "rebounds": {
+      "name": "Ismael Isidor",
+      "value": "6",
+      "espn_id": "5472679"
+     },
+     "assists": {
+      "name": "Isaiah Dixon",
+      "value": "2",
+      "espn_id": "5320280"
+     },
+     "rating": {
+      "name": "Tristan Wiggins",
+      "value": "12 PTS",
+      "espn_id": "5320275"
+     }
+    }
+   },
+   "home": {
+    "id": "139",
+    "name": "Saint Louis",
+    "short": "Saint Louis",
+    "abbr": "SLU",
+    "conf_id": "3",
+    "rank": null,
+    "record": "10-4",
+    "score": "104",
+    "winner": true,
+    "home": true,
+    "torvik": {
+     "rank": 75,
+     "team": "Saint Louis",
+     "conf": "A10",
+     "rec": "10-4",
+     "adjoe": 117.1,
+     "oe_rank": 51,
+     "adjde": 104.1,
+     "de_rank": 101
+    },
+    "leaders": {
+     "points": {
+      "name": "Trey Green",
+      "value": "16",
+      "espn_id": "4711258"
+     },
+     "rebounds": {
+      "name": "Jax Kerr",
+      "value": "10",
+      "espn_id": "5236225"
+     },
+     "assists": {
+      "name": "Kellen Thames",
+      "value": "5",
+      "espn_id": "5105980"
+     },
+     "rating": {
+      "name": "Kellen Thames",
+      "value": "14 PTS, 3 STL",
+      "espn_id": "5105980"
+     }
+    }
+   }
+  },
+  {
+   "id": "401928799",
+   "date": "2026-12-27T20:30Z",
+   "name": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [],
+   "note": "",
+   "away": {
+    "id": "3158",
+    "name": "Our Lady of the Lake",
+    "short": "Lady of Lake",
+    "abbr": "OLLU",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "70",
+    "winner": false,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "points": {
+      "name": "Arlind Kohnjuhi",
+      "value": "18",
+      "espn_id": "5471902"
+     },
+     "rebounds": {
+      "name": "Martez James",
+      "value": "5",
+      "espn_id": "5471898"
+     },
+     "assists": {
+      "name": "Arlind Kohnjuhi",
+      "value": "2",
+      "espn_id": "5471902"
+     },
+     "rating": {
+      "name": "Arlind Kohnjuhi",
+      "value": "18 PTS",
+      "espn_id": "5471902"
+     }
+    }
+   },
+   "home": {
+    "id": "2534",
+    "name": "Sam Houston",
+    "short": "Sam Houston",
+    "abbr": "SHSU",
+    "conf_id": "11",
+    "rank": null,
+    "record": "8-6",
+    "score": "94",
+    "winner": true,
+    "home": true,
+    "torvik": {
+     "rank": 123,
+     "team": "Sam Houston St.",
+     "conf": "CUSA",
+     "rec": "8-6",
+     "adjoe": 108.7,
+     "oe_rank": 153,
+     "adjde": 104.7,
+     "de_rank": 112
+    },
+    "leaders": {
+     "points": {
+      "name": "Matt Dann",
+      "value": "23",
+      "espn_id": "5314534"
+     },
+     "rebounds": {
+      "name": "Matt Dann",
+      "value": "13",
+      "espn_id": "5314534"
+     },
+     "assists": {
+      "name": "Justin Begg",
+      "value": "9",
+      "espn_id": "5060702"
+     },
+     "rating": {
+      "name": "Matt Dann",
+      "value": "23 PTS, 13 REB",
+      "espn_id": "5314534"
+     }
+    }
+   }
+  },
+  {
+   "id": "401920083",
+   "date": "2026-12-27T21:00Z",
+   "name": "McDaniel Green Terror at George Mason Patriots",
+   "status": "Final",
+   "completed": true,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "14632",
+    "name": "McDaniel",
+    "short": "McDaniel",
+    "abbr": "MCD",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "33",
+    "winner": false,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "points": {
+      "name": "Ryan Shaffer",
+      "value": "11",
+      "espn_id": "5467146"
+     },
+     "rebounds": {
+      "name": "Ryan Shaffer",
+      "value": "3",
+      "espn_id": "5467146"
+     },
+     "assists": {
+      "name": "Kyle Harvin",
+      "value": "1",
+      "espn_id": "5467148"
+     },
+     "rating": {
+      "name": "Ryan Shaffer",
+      "value": "11 PTS",
+      "espn_id": "5467146"
+     }
+    }
+   },
+   "home": {
+    "id": "2244",
+    "name": "George Mason",
+    "short": "George Mason",
+    "abbr": "GMU",
+    "conf_id": "3",
+    "rank": null,
+    "record": "12-2",
+    "score": "93",
+    "winner": true,
+    "home": true,
+    "torvik": {
+     "rank": 84,
+     "team": "George Mason",
+     "conf": "A10",
+     "rec": "12-2",
+     "adjoe": 109.3,
+     "oe_rank": 145,
+     "adjde": 99.2,
+     "de_rank": 41
+    },
+    "leaders": {
+     "points": {
+      "name": "Shane Pendergrass",
+      "value": "20",
+      "espn_id": "5308445"
+     },
+     "rebounds": {
+      "name": "Michael Marcus Jr.",
+      "value": "10",
+      "espn_id": "5239587"
+     },
+     "assists": {
+      "name": "Brayden O'Connor",
+      "value": "7",
+      "espn_id": "5107269"
+     },
+     "rating": {
+      "name": "Makhai Valentine",
+      "value": "18 PTS, 6 REB",
+      "espn_id": "5241390"
+     }
+    }
+   }
+  }
+ ],
+ "today": [
+  {
+   "id": "401926823",
+   "date": "2026-12-28T17:00Z",
+   "name": "Cairn Highlanders at Drexel Dragons",
+   "status": "12/28 - 12:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "FloSports"
+   ],
+   "note": "",
+   "away": {
+    "id": "429",
+    "name": "Cairn",
+    "short": "Cairn",
+    "abbr": "CAIR",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {}
+   },
+   "home": {
+    "id": "2182",
+    "name": "Drexel",
+    "short": "Drexel",
+    "abbr": "DREX",
+    "conf_id": "10",
+    "rank": null,
+    "record": "7-6",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 243,
+     "team": "Drexel",
+     "conf": "CAA",
+     "rec": "7-6",
+     "adjoe": 101.3,
+     "oe_rank": 285,
+     "adjde": 108.6,
+     "de_rank": 181
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Amaree Abram",
+      "value": "12.0",
+      "espn_id": "5105544"
+     },
+     "reboundsPerGame": {
+      "name": "Panagiotis Pagonis",
+      "value": "6.5",
+      "espn_id": "5313581"
+     },
+     "assistsPerGame": {
+      "name": "LaDricus Pittman",
+      "value": "3.8",
+      "espn_id": "5458733"
+     }
+    }
+   }
+  },
+  {
+   "id": "401919767",
+   "date": "2026-12-28T17:00Z",
+   "name": "Manhattanville Valiants at Fairleigh Dickinson Knights",
+   "status": "12/28 - 12:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "NEC Front Row"
+   ],
+   "note": "",
+   "away": {
+    "id": "2879",
+    "name": "Manhattanville",
+    "short": "Mahattanville",
+    "abbr": "MNHV",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {}
+   },
+   "home": {
+    "id": "161",
+    "name": "Fairleigh Dickinson",
+    "short": "FDU",
+    "abbr": "FDU",
+    "conf_id": "19",
+    "rank": null,
+    "record": "8-6",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 289,
+     "team": "Fairleigh Dickinson",
+     "conf": "NEC",
+     "rec": "8-6",
+     "adjoe": 101.2,
+     "oe_rank": 293,
+     "adjde": 112.4,
+     "de_rank": 274
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "David Jevtic",
+      "value": "12.4",
+      "espn_id": "5313937"
+     },
+     "reboundsPerGame": {
+      "name": "David Jevtic",
+      "value": "5.4",
+      "espn_id": "5313937"
+     },
+     "assistsPerGame": {
+      "name": "JR Jacobs",
+      "value": "3.9",
+      "espn_id": "5107884"
+     }
+    }
+   }
+  },
+  {
+   "id": "401923267",
+   "date": "2026-12-28T18:00Z",
+   "name": "St. Thomas (FL) Bobcats at Florida Atlantic Owls",
+   "status": "12/28 - 1:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "606",
+    "name": "St. Thomas (FL)",
+    "short": "St Thomas FL",
+    "abbr": "STFL",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 148,
+     "team": "St. Thomas",
+     "conf": "Sum",
+     "rec": "9-8",
+     "adjoe": 111.9,
+     "oe_rank": 104,
+     "adjde": 111.4,
+     "de_rank": 247
+    },
+    "leaders": {}
+   },
+   "home": {
+    "id": "2226",
+    "name": "Florida Atlantic",
+    "short": "FAU",
+    "abbr": "FAU",
+    "conf_id": "62",
+    "rank": null,
+    "record": "7-6",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 164,
+     "team": "Florida Atlantic",
+     "conf": "Amer",
+     "rec": "7-6",
+     "adjoe": 110.6,
+     "oe_rank": 120,
+     "adjde": 111.5,
+     "de_rank": 251
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Kanaan Carlyle",
+      "value": "20.0",
+      "espn_id": "4683761"
+     },
+     "reboundsPerGame": {
+      "name": "Josh Harris",
+      "value": "10.1",
+      "espn_id": "5239996"
+     },
+     "assistsPerGame": {
+      "name": "Felipe Quinones",
+      "value": "6.2",
+      "espn_id": "5144553"
+     }
+    }
+   }
+  },
+  {
+   "id": "401927356",
+   "date": "2026-12-28T19:00Z",
+   "name": "Truett McConnell Bears at North Carolina Central Eagles",
+   "status": "12/28 - 2:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [],
+   "note": "",
+   "away": {
+    "id": "3245",
+    "name": "Truett McConnell",
+    "short": "Truett McCnnll",
+    "abbr": "TMCN",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {}
+   },
+   "home": {
+    "id": "2428",
+    "name": "North Carolina Central",
+    "short": "NC Central",
+    "abbr": "NCCU",
+    "conf_id": "16",
+    "rank": null,
+    "record": "3-12",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 358,
+     "team": "North Carolina Central",
+     "conf": "MEAC",
+     "rec": "3-12",
+     "adjoe": 94.8,
+     "oe_rank": 350,
+     "adjde": 115.2,
+     "de_rank": 334
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Cristian Sanon",
+      "value": "12.7",
+      "espn_id": "5460715"
+     },
+     "reboundsPerGame": {
+      "name": "Tyler Mason",
+      "value": "5.4",
+      "espn_id": "5313401"
+     },
+     "assistsPerGame": {
+      "name": "Darius Kane",
+      "value": "4.9",
+      "espn_id": "5460709"
+     }
+    }
+   }
+  },
+  {
+   "id": "401922289",
+   "date": "2026-12-28T19:00Z",
+   "name": "Virginia Lynchburg Dragons at South Carolina Upstate Spartans",
+   "status": "12/28 - 2:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "3229",
+    "name": "Virginia Lynchburg",
+    "short": "VA Lynchburg",
+    "abbr": "VUL",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jacob Newman",
+      "value": "13.7",
+      "espn_id": "5254946"
+     },
+     "reboundsPerGame": {
+      "name": "Mohamed Diaby",
+      "value": "8.1",
+      "espn_id": "5469206"
+     },
+     "assistsPerGame": {
+      "name": "Jacob Newman",
+      "value": "2.0",
+      "espn_id": "5254946"
+     }
+    }
+   },
+   "home": {
+    "id": "2908",
+    "name": "South Carolina Upstate",
+    "short": "SC Upstate",
+    "abbr": "UPST",
+    "conf_id": "6",
+    "rank": null,
+    "record": "5-10",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 353,
+     "team": "USC Upstate",
+     "conf": "BSth",
+     "rec": "5-10",
+     "adjoe": 94.7,
+     "oe_rank": 351,
+     "adjde": 113.0,
+     "de_rank": 285
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Miles Webb",
+      "value": "13.9",
+      "espn_id": "5106611"
+     },
+     "reboundsPerGame": {
+      "name": "Miles Webb",
+      "value": "6.4",
+      "espn_id": "5106611"
+     },
+     "assistsPerGame": {
+      "name": "Amont'e Allen-Johnson",
+      "value": "3.7",
+      "espn_id": "5176711"
+     }
+    }
+   }
+  },
+  {
+   "id": "401922216",
+   "date": "2026-12-28T19:00Z",
+   "name": "Florida Tech Panthers at Florida Gulf Coast Eagles",
+   "status": "12/28 - 2:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "53",
+    "name": "Florida Tech",
+    "short": "Florida Tech",
+    "abbr": "FIT",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {}
+   },
+   "home": {
+    "id": "526",
+    "name": "Florida Gulf Coast",
+    "short": "FGCU",
+    "abbr": "FGCU",
+    "conf_id": "46",
+    "rank": null,
+    "record": "6-8",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 221,
+     "team": "Florida Gulf Coast",
+     "conf": "ASun",
+     "rec": "6-8",
+     "adjoe": 106.6,
+     "oe_rank": 199,
+     "adjde": 111.8,
+     "de_rank": 256
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Chase Konieczny",
+      "value": "17.5",
+      "espn_id": "5313661"
+     },
+     "reboundsPerGame": {
+      "name": "Bryson Lucas",
+      "value": "5.5",
+      "espn_id": "5458814"
+     },
+     "assistsPerGame": {
+      "name": "Turk Brown III",
+      "value": "4.9",
+      "espn_id": "5458817"
+     }
+    }
+   }
+  },
+  {
+   "id": "401920884",
+   "date": "2026-12-28T19:00Z",
+   "name": "Fort Lauderdale Eagles at Jacksonville Dolphins",
+   "status": "12/28 - 2:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "123362",
+    "name": "Fort Lauderdale",
+    "short": "Ft Lauderdale",
+    "abbr": "UFTL",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Juwan Dawes",
+      "value": "12.0",
+      "espn_id": "5464282"
+     },
+     "reboundsPerGame": {
+      "name": "Juwan Dawes",
+      "value": "5.0",
+      "espn_id": "5464282"
+     },
+     "assistsPerGame": {
+      "name": "Jagger Ruiz",
+      "value": "3.0",
+      "espn_id": "5464277"
+     }
+    }
+   },
+   "home": {
+    "id": "294",
+    "name": "Jacksonville",
+    "short": "Jacksonville",
+    "abbr": "JAX",
+    "conf_id": "46",
+    "rank": null,
+    "record": "4-10",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 241,
+     "team": "Jacksonville",
+     "conf": "ASun",
+     "rec": "4-10",
+     "adjoe": 106.8,
+     "oe_rank": 193,
+     "adjde": 114.1,
+     "de_rank": 314
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jamie Phillips Jr.",
+      "value": "18.3",
+      "espn_id": "5240016"
+     },
+     "reboundsPerGame": {
+      "name": "James Morrow",
+      "value": "4.1",
+      "espn_id": "5179094"
+     },
+     "assistsPerGame": {
+      "name": "Caleb Williams",
+      "value": "3.1",
+      "espn_id": "5243035"
+     }
+    }
+   }
+  },
+  {
+   "id": "401911269",
+   "date": "2026-12-28T19:00Z",
+   "name": "Roberts Wesleyan Redhawks at St. Bonaventure Bonnies",
+   "status": "12/28 - 2:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "128531",
+    "name": "Roberts Wesleyan",
+    "short": "Roberts Wslyn",
+    "abbr": "RWC",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jordan Brown",
+      "value": "13.0",
+      "espn_id": "5317528"
+     },
+     "reboundsPerGame": {
+      "name": "Spencer Glenn",
+      "value": "4.0",
+      "espn_id": "5184892"
+     },
+     "assistsPerGame": {
+      "name": "Spencer Glenn",
+      "value": "3.0",
+      "espn_id": "5184892"
+     }
+    }
+   },
+   "home": {
+    "id": "179",
+    "name": "St. Bonaventure",
+    "short": "St Bonaventure",
+    "abbr": "SBU",
+    "conf_id": "3",
+    "rank": null,
+    "record": "9-4",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 113,
+     "team": "St. Bonaventure",
+     "conf": "A10",
+     "rec": "9-4",
+     "adjoe": 110.6,
+     "oe_rank": 122,
+     "adjde": 105.1,
+     "de_rank": 119
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Benjamin Bill",
+      "value": "15.7",
+      "espn_id": "5458305"
+     },
+     "reboundsPerGame": {
+      "name": "Benjamin Bill",
+      "value": "7.1",
+      "espn_id": "5458305"
+     },
+     "assistsPerGame": {
+      "name": "Taj Au-Duke",
+      "value": "3.8",
+      "espn_id": "5240933"
+     }
+    }
+   }
+  },
+  {
+   "id": "401928393",
+   "date": "2026-12-28T20:00Z",
+   "name": "College of Biblical Studies Ambassadors at Grambling Tigers",
+   "status": "12/28 - 3:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [],
+   "note": "",
+   "away": {
+    "id": "128256",
+    "name": "College of Biblical Studies",
+    "short": "Biblical Stud",
+    "abbr": "CBS",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Odis Carter Jr.",
+      "value": "20.5",
+      "espn_id": "5247433"
+     },
+     "reboundsPerGame": {
+      "name": "Samuel Johnson",
+      "value": "6.0",
+      "espn_id": "5465542"
+     },
+     "assistsPerGame": {
+      "name": "Samuel Cole",
+      "value": "3.0",
+      "espn_id": "5247071"
+     }
+    }
+   },
+   "home": {
+    "id": "2755",
+    "name": "Grambling",
+    "short": "Grambling",
+    "abbr": "GRAM",
+    "conf_id": "26",
+    "rank": null,
+    "record": "7-6",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 277,
+     "team": "Grambling St.",
+     "conf": "SWAC",
+     "rec": "7-6",
+     "adjoe": 100.3,
+     "oe_rank": 304,
+     "adjde": 109.9,
+     "de_rank": 212
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Isaiah Howard",
+      "value": "14.4",
+      "espn_id": "5247673"
+     },
+     "reboundsPerGame": {
+      "name": "Mekhi Fitts",
+      "value": "5.9",
+      "espn_id": "5314748"
+     },
+     "assistsPerGame": {
+      "name": "Dwayne Pierce",
+      "value": "4.2",
+      "espn_id": "5312174"
+     }
+    }
+   }
+  },
+  {
+   "id": "401928363",
+   "date": "2026-12-28T20:00Z",
+   "name": "Southern New Orleans Knights at Southern Jaguars",
+   "status": "12/28 - 3:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "SWAC TV"
+   ],
+   "note": "",
+   "away": {
+    "id": "2573",
+    "name": "Southern New Orleans",
+    "short": "Southern NO",
+    "abbr": "SUNO",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 305,
+     "team": "Southern",
+     "conf": "SWAC",
+     "rec": "2-11",
+     "adjoe": 102.5,
+     "oe_rank": 266,
+     "adjde": 115.3,
+     "de_rank": 335
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jaylon Hicks",
+      "value": "16.0",
+      "espn_id": "5177537"
+     },
+     "reboundsPerGame": {
+      "name": "Jaylon Hicks",
+      "value": "8.0",
+      "espn_id": "5177537"
+     },
+     "assistsPerGame": {
+      "name": "Jaylon Hicks",
+      "value": "2.0",
+      "espn_id": "5177537"
+     }
+    }
+   },
+   "home": {
+    "id": "2582",
+    "name": "Southern",
+    "short": "Southern",
+    "abbr": "SOU",
+    "conf_id": "26",
+    "rank": null,
+    "record": "2-11",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 305,
+     "team": "Southern",
+     "conf": "SWAC",
+     "rec": "2-11",
+     "adjoe": 102.5,
+     "oe_rank": 266,
+     "adjde": 115.3,
+     "de_rank": 335
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Cam Amboree",
+      "value": "9.4",
+      "espn_id": "5108073"
+     },
+     "reboundsPerGame": {
+      "name": "R'Chaun King",
+      "value": "3.4",
+      "espn_id": "5313402"
+     },
+     "assistsPerGame": {
+      "name": "Cam Amboree",
+      "value": "3.2",
+      "espn_id": "5108073"
+     }
+    }
+   }
+  },
+  {
+   "id": "401925716",
+   "date": "2026-12-28T20:00Z",
+   "name": "Morris Hornets at Winthrop Eagles",
+   "status": "12/28 - 3:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "571",
+    "name": "Morris",
+    "short": "Morris",
+    "abbr": "MRRS",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Demetrius Brown",
+      "value": "12.0",
+      "espn_id": "5471386"
+     },
+     "reboundsPerGame": {
+      "name": "Julian Miller",
+      "value": "6.0",
+      "espn_id": "5247548"
+     },
+     "assistsPerGame": {
+      "name": "Troy Butler",
+      "value": "4.0",
+      "espn_id": "5319678"
+     }
+    }
+   },
+   "home": {
+    "id": "2737",
+    "name": "Winthrop",
+    "short": "Winthrop",
+    "abbr": "WIN",
+    "conf_id": "6",
+    "rank": null,
+    "record": "4-11",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 278,
+     "team": "Winthrop",
+     "conf": "BSth",
+     "rec": "4-11",
+     "adjoe": 107.3,
+     "oe_rank": 186,
+     "adjde": 117.7,
+     "de_rank": 357
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Keshawn Fisher",
+      "value": "15.9",
+      "espn_id": "5313182"
+     },
+     "reboundsPerGame": {
+      "name": "Seifeldin Hendawy",
+      "value": "7.3",
+      "espn_id": "5239628"
+     },
+     "assistsPerGame": {
+      "name": "Keshawn Fisher",
+      "value": "3.3",
+      "espn_id": "5313182"
+     }
+    }
+   }
+  },
+  {
+   "id": "401926866",
+   "date": "2026-12-28T22:00Z",
+   "name": "Columbia (SC) Fighting Koalas at UNC Wilmington Seahawks",
+   "status": "12/28 - 5:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "FloSports"
+   ],
+   "note": "",
+   "away": {
+    "id": "130401",
+    "name": "Columbia (SC)",
+    "short": "Columbia (SC)",
+    "abbr": "CCSC",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 188,
+     "team": "Columbia",
+     "conf": "Ivy",
+     "rec": "9-4",
+     "adjoe": 107.9,
+     "oe_rank": 170,
+     "adjde": 110.4,
+     "de_rank": 224
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Zach Smith",
+      "value": "14.0",
+      "espn_id": "5259051"
+     },
+     "reboundsPerGame": {
+      "name": "Chandler O'Bannon",
+      "value": "7.0",
+      "espn_id": "5259043"
+     },
+     "assistsPerGame": {
+      "name": "Jordyn McKeen",
+      "value": "4.0",
+      "espn_id": "5322136"
+     }
+    }
+   },
+   "home": {
+    "id": "350",
+    "name": "UNC Wilmington",
+    "short": "UNC Wilmington",
+    "abbr": "UNCW",
+    "conf_id": "10",
+    "rank": null,
+    "record": "12-1",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 105,
+     "team": "UNC Wilmington",
+     "conf": "CAA",
+     "rec": "12-1",
+     "adjoe": 116.7,
+     "oe_rank": 55,
+     "adjde": 109.2,
+     "de_rank": 200
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Patrick Wessler",
+      "value": "20.2",
+      "espn_id": "4838717"
+     },
+     "reboundsPerGame": {
+      "name": "Patrick Wessler",
+      "value": "12.6",
+      "espn_id": "4838717"
+     },
+     "assistsPerGame": {
+      "name": "Tahlan Pettway",
+      "value": "4.2",
+      "espn_id": "5315245"
+     }
+    }
+   }
+  },
+  {
+   "id": "401922053",
+   "date": "2026-12-28T22:00Z",
+   "name": "Lynchburg Hornets at Longwood Lancers",
+   "status": "12/28 - 5:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2355",
+    "name": "Lynchburg",
+    "short": "Lynchburg",
+    "abbr": "LYBG",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {}
+   },
+   "home": {
+    "id": "2344",
+    "name": "Longwood",
+    "short": "Longwood",
+    "abbr": "LONG",
+    "conf_id": "6",
+    "rank": null,
+    "record": "8-7",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 240,
+     "team": "Longwood",
+     "conf": "BSth",
+     "rec": "8-7",
+     "adjoe": 107.7,
+     "oe_rank": 177,
+     "adjde": 115.0,
+     "de_rank": 328
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jaylen Benard",
+      "value": "15.5",
+      "espn_id": "5175669"
+     },
+     "reboundsPerGame": {
+      "name": "Jaylen Benard",
+      "value": "6.7",
+      "espn_id": "5175669"
+     },
+     "assistsPerGame": {
+      "name": "MJ Williams",
+      "value": "3.3",
+      "espn_id": "5313634"
+     }
+    }
+   }
+  },
+  {
+   "id": "401917590",
+   "date": "2026-12-28T22:00Z",
+   "name": "Evergreen State Geoducks at Portland Pilots",
+   "status": "12/28 - 5:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2866",
+    "name": "Evergreen State",
+    "short": "Evergreen",
+    "abbr": "ESC",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Tyler No",
+      "value": "7.0",
+      "espn_id": "5250398"
+     },
+     "reboundsPerGame": {
+      "name": "Marcell Roberts",
+      "value": "5.0",
+      "espn_id": "5472467"
+     },
+     "assistsPerGame": {
+      "name": "Jordan Smalls",
+      "value": "3.0",
+      "espn_id": "5320257"
+     }
+    }
+   },
+   "home": {
+    "id": "2501",
+    "name": "Portland",
+    "short": "Portland",
+    "abbr": "PORT",
+    "conf_id": "29",
+    "rank": null,
+    "record": "7-8",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 214,
+     "team": "Portland",
+     "conf": "WCC",
+     "rec": "7-8",
+     "adjoe": 103.3,
+     "oe_rank": 253,
+     "adjde": 107.9,
+     "de_rank": 167
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jaxon Olvera",
+      "value": "15.7",
+      "espn_id": "5240934"
+     },
+     "reboundsPerGame": {
+      "name": "Timo George",
+      "value": "5.3",
+      "espn_id": "5314717"
+     },
+     "assistsPerGame": {
+      "name": "Kaia Isaac",
+      "value": "3.1",
+      "espn_id": "5314859"
+     }
+    }
+   }
+  },
+  {
+   "id": "401911388",
+   "date": "2026-12-28T22:00Z",
+   "name": "Charleston Southern Buccaneers at Old Dominion Monarchs",
+   "status": "12/28 - 5:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2127",
+    "name": "Charleston Southern",
+    "short": "Charleston So",
+    "abbr": "CHSO",
+    "conf_id": "6",
+    "rank": null,
+    "record": "7-8",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 298,
+     "team": "Charleston Southern",
+     "conf": "BSth",
+     "rec": "7-8",
+     "adjoe": 100.2,
+     "oe_rank": 305,
+     "adjde": 112.4,
+     "de_rank": 272
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Anthony Ruffolo",
+      "value": "20.9",
+      "espn_id": "5456892"
+     },
+     "reboundsPerGame": {
+      "name": "Lase Olalere",
+      "value": "7.4",
+      "espn_id": "5175655"
+     },
+     "assistsPerGame": {
+      "name": "Anthony Ruffolo",
+      "value": "4.4",
+      "espn_id": "5456892"
+     }
+    }
+   },
+   "home": {
+    "id": "295",
+    "name": "Old Dominion",
+    "short": "Old Dominion",
+    "abbr": "ODU",
+    "conf_id": "27",
+    "rank": null,
+    "record": "10-4",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 135,
+     "team": "Old Dominion",
+     "conf": "SB",
+     "rec": "10-4",
+     "adjoe": 109.5,
+     "oe_rank": 139,
+     "adjde": 107.4,
+     "de_rank": 152
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Zacch Wiggins",
+      "value": "14.9",
+      "espn_id": "5313179"
+     },
+     "reboundsPerGame": {
+      "name": "Kylan Howze",
+      "value": "6.4",
+      "espn_id": "5313671"
+     },
+     "assistsPerGame": {
+      "name": "Khoi Thurmon",
+      "value": "3.1",
+      "espn_id": "5177709"
+     }
+    }
+   }
+  },
+  {
+   "id": "401926861",
+   "date": "2026-12-28T23:00Z",
+   "name": "Johns Hopkins Blue Jays at Towson Tigers",
+   "status": "12/28 - 6:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "FloSports"
+   ],
+   "note": "",
+   "away": {
+    "id": "118",
+    "name": "Johns Hopkins",
+    "short": "Johns Hopkins",
+    "abbr": "JHU",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {}
+   },
+   "home": {
+    "id": "119",
+    "name": "Towson",
+    "short": "Towson",
+    "abbr": "TOW",
+    "conf_id": "10",
+    "rank": null,
+    "record": "7-6",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 154,
+     "team": "Towson",
+     "conf": "CAA",
+     "rec": "7-6",
+     "adjoe": 101.5,
+     "oe_rank": 281,
+     "adjde": 101.6,
+     "de_rank": 71
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Zion Stanford",
+      "value": "13.8",
+      "espn_id": "5175067"
+     },
+     "reboundsPerGame": {
+      "name": "Jaquan Womack",
+      "value": "5.9",
+      "espn_id": "5312322"
+     },
+     "assistsPerGame": {
+      "name": "Christian Doerr",
+      "value": "2.4",
+      "espn_id": "5242550"
+     }
+    }
+   }
+  },
+  {
+   "id": "401921041",
+   "date": "2026-12-29T00:00Z",
+   "name": "Jackson State Tigers at Ole Miss Rebels",
+   "status": "12/28 - 7:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "SECN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2296",
+    "name": "Jackson State",
+    "short": "Jackson St",
+    "abbr": "JKST",
+    "conf_id": "26",
+    "rank": null,
+    "record": "2-11",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 321,
+     "team": "Jackson St.",
+     "conf": "SWAC",
+     "rec": "2-11",
+     "adjoe": 97.7,
+     "oe_rank": 330,
+     "adjde": 111.2,
+     "de_rank": 241
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Mike Williams",
+      "value": "13.6",
+      "espn_id": "5314764"
+     },
+     "reboundsPerGame": {
+      "name": "Nikk Williams",
+      "value": "3.8",
+      "espn_id": "5319553"
+     },
+     "assistsPerGame": {
+      "name": "Daeshun Ruffin",
+      "value": "2.2",
+      "espn_id": "4432638"
+     }
+    }
+   },
+   "home": {
+    "id": "145",
+    "name": "Ole Miss",
+    "short": "Ole Miss",
+    "abbr": "MISS",
+    "conf_id": "23",
+    "rank": 19,
+    "record": "12-1",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 20,
+     "team": "Mississippi",
+     "conf": "SEC",
+     "rec": "12-1",
+     "adjoe": 118.3,
+     "oe_rank": 37,
+     "adjde": 94.4,
+     "de_rank": 10
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Adam Clark",
+      "value": "14.7",
+      "espn_id": "5177275"
+     },
+     "reboundsPerGame": {
+      "name": "Santiago Trouet",
+      "value": "5.4",
+      "espn_id": "5176444"
+     },
+     "assistsPerGame": {
+      "name": "Adam Clark",
+      "value": "4.9",
+      "espn_id": "5177275"
+     }
+    }
+   }
+  },
+  {
+   "id": "401911400",
+   "date": "2026-12-29T00:00Z",
+   "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "status": "12/28 - 7:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "SEC Network"
+   ],
+   "note": "",
+   "away": {
+    "id": "2241",
+    "name": "Gardner-Webb",
+    "short": "Gardner-Webb",
+    "abbr": "GWEB",
+    "conf_id": "6",
+    "rank": null,
+    "record": "4-10",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 342,
+     "team": "Gardner Webb",
+     "conf": "BSth",
+     "rec": "4-10",
+     "adjoe": 100.3,
+     "oe_rank": 303,
+     "adjde": 117.7,
+     "de_rank": 358
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Seth Brown",
+      "value": "15.2",
+      "espn_id": "5316030"
+     },
+     "reboundsPerGame": {
+      "name": "Sam Nosakhare",
+      "value": "7.1",
+      "espn_id": "5311610"
+     },
+     "assistsPerGame": {
+      "name": "Mikhail Pocknett",
+      "value": "1.7",
+      "espn_id": "5180962"
+     }
+    }
+   },
+   "home": {
+    "id": "96",
+    "name": "Kentucky",
+    "short": "Kentucky",
+    "abbr": "UK",
+    "conf_id": "23",
+    "rank": 25,
+    "record": "10-3",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 45,
+     "team": "Kentucky",
+     "conf": "SEC",
+     "rec": "10-3",
+     "adjoe": 119.9,
+     "oe_rank": 27,
+     "adjde": 102.1,
+     "de_rank": 76
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Malachi Moreno",
+      "value": "16.3",
+      "espn_id": "5101849"
+     },
+     "reboundsPerGame": {
+      "name": "Malachi Moreno",
+      "value": "9.8",
+      "espn_id": "5101849"
+     },
+     "assistsPerGame": {
+      "name": "Zoom Diallo",
+      "value": "3.4",
+      "espn_id": "5060705"
+     }
+    }
+   }
+  },
+  {
+   "id": "401930569",
+   "date": "2026-12-29T00:00Z",
+   "name": "Mobile Rams at South Alabama Jaguars",
+   "status": "12/28 - 7:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2920",
+    "name": "Mobile",
+    "short": "Mobile",
+    "abbr": "MOBL",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {}
+   },
+   "home": {
+    "id": "6",
+    "name": "South Alabama",
+    "short": "South Alabama",
+    "abbr": "USA",
+    "conf_id": "27",
+    "rank": null,
+    "record": "7-7",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 249,
+     "team": "South Alabama",
+     "conf": "SB",
+     "rec": "7-7",
+     "adjoe": 106.1,
+     "oe_rank": 207,
+     "adjde": 114.1,
+     "de_rank": 313
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jalen Langsy",
+      "value": "19.3",
+      "espn_id": "5461606"
+     },
+     "reboundsPerGame": {
+      "name": "Stephen Williams",
+      "value": "7.7",
+      "espn_id": "5313202"
+     },
+     "assistsPerGame": {
+      "name": "Diego Roman",
+      "value": "3.0",
+      "espn_id": "5461609"
+     }
+    }
+   }
+  },
+  {
+   "id": "401929454",
+   "date": "2026-12-29T00:00Z",
+   "name": "Notre Dame (MD) Gators at James Madison Dukes",
+   "status": "12/28 - 7:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "128342",
+    "name": "Notre Dame (MD)",
+    "short": "Notre Dame MD",
+    "abbr": "NDMD",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 59,
+     "team": "Notre Dame",
+     "conf": "ACC",
+     "rec": "11-3",
+     "adjoe": 119.5,
+     "oe_rank": 30,
+     "adjde": 104.6,
+     "de_rank": 109
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Junior Tutuwan",
+      "value": "18.0",
+      "espn_id": "5468219"
+     },
+     "reboundsPerGame": {
+      "name": "Jahbreco Dacosta",
+      "value": "6.0",
+      "espn_id": "5186036"
+     },
+     "assistsPerGame": {
+      "name": "LeTre Yawn",
+      "value": "4.0",
+      "espn_id": "5468212"
+     }
+    }
+   },
+   "home": {
+    "id": "256",
+    "name": "James Madison",
+    "short": "James Madison",
+    "abbr": "JMU",
+    "conf_id": "27",
+    "rank": null,
+    "record": "10-4",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 116,
+     "team": "James Madison",
+     "conf": "SB",
+     "rec": "10-4",
+     "adjoe": 111.5,
+     "oe_rank": 108,
+     "adjde": 106.3,
+     "de_rank": 134
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Brandon Lee",
+      "value": "20.0",
+      "espn_id": "5311833"
+     },
+     "reboundsPerGame": {
+      "name": "Preston Fowler",
+      "value": "7.4",
+      "espn_id": "5313096"
+     },
+     "assistsPerGame": {
+      "name": "K.J. Windham",
+      "value": "3.0",
+      "espn_id": "5101650"
+     }
+    }
+   }
+  },
+  {
+   "id": "401928350",
+   "date": "2026-12-29T00:00Z",
+   "name": "Columbia International Rams at Presbyterian Blue Hose",
+   "status": "12/28 - 7:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "3242",
+    "name": "Columbia International",
+    "short": "Columbia Int'l",
+    "abbr": "CIU",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Kendrick Jackson",
+      "value": "11.0",
+      "espn_id": "5466860"
+     },
+     "reboundsPerGame": {
+      "name": "KJ Anderson",
+      "value": "6.0",
+      "espn_id": "5318017"
+     },
+     "assistsPerGame": {
+      "name": "Johnny Whysong",
+      "value": "2.0",
+      "espn_id": "5182725"
+     }
+    }
+   },
+   "home": {
+    "id": "2506",
+    "name": "Presbyterian",
+    "short": "Presbyterian",
+    "abbr": "PRES",
+    "conf_id": "6",
+    "rank": null,
+    "record": "6-8",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 232,
+     "team": "Presbyterian",
+     "conf": "BSth",
+     "rec": "6-8",
+     "adjoe": 105.9,
+     "oe_rank": 214,
+     "adjde": 112.0,
+     "de_rank": 261
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Carl Parrish",
+      "value": "15.5",
+      "espn_id": "5175672"
+     },
+     "reboundsPerGame": {
+      "name": "Jaylen Peterson",
+      "value": "6.3",
+      "espn_id": "5107524"
+     },
+     "assistsPerGame": {
+      "name": "Triston Wilson",
+      "value": "5.4",
+      "espn_id": "5241606"
+     }
+    }
+   }
+  },
+  {
+   "id": "401920421",
+   "date": "2026-12-29T00:00Z",
+   "name": "Pfeiffer Falcons at High Point Panthers",
+   "status": "12/28 - 7:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2945",
+    "name": "Pfeiffer",
+    "short": "Pfeiffer",
+    "abbr": "PFEI",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Drake Stewart",
+      "value": "12.0",
+      "espn_id": "5248067"
+     },
+     "reboundsPerGame": {
+      "name": "Mikayle Oliphant",
+      "value": "5.0",
+      "espn_id": "5325332"
+     },
+     "assistsPerGame": {
+      "name": "Drake Stewart",
+      "value": "2.0",
+      "espn_id": "5248067"
+     }
+    }
+   },
+   "home": {
+    "id": "2272",
+    "name": "High Point",
+    "short": "High Point",
+    "abbr": "HPU",
+    "conf_id": "6",
+    "rank": null,
+    "record": "14-1",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 70,
+     "team": "High Point",
+     "conf": "BSth",
+     "rec": "14-1",
+     "adjoe": 113.8,
+     "oe_rank": 83,
+     "adjde": 100.5,
+     "de_rank": 59
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "CJ Brown",
+      "value": "13.9",
+      "espn_id": "5183925"
+     },
+     "reboundsPerGame": {
+      "name": "Cam'Ron Fletcher",
+      "value": "6.2",
+      "espn_id": "4432182"
+     },
+     "assistsPerGame": {
+      "name": "CJ Brown",
+      "value": "3.9",
+      "espn_id": "5183925"
+     }
+    }
+   }
+  },
+  {
+   "id": "401921138",
+   "date": "2026-12-29T00:30Z",
+   "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "status": "12/28 - 7:30 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2400",
+    "name": "Mississippi Valley State",
+    "short": "Miss Valley St",
+    "abbr": "MVSU",
+    "conf_id": "26",
+    "rank": null,
+    "record": "0-12",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 338,
+     "team": "Mississippi Valley St.",
+     "conf": "SWAC",
+     "rec": "0-12",
+     "adjoe": 95.1,
+     "oe_rank": 345,
+     "adjde": 111.1,
+     "de_rank": 240
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Tymias Williams",
+      "value": "11.8",
+      "espn_id": "5462515"
+     },
+     "reboundsPerGame": {
+      "name": "Tymias Williams",
+      "value": "6.2",
+      "espn_id": "5462515"
+     },
+     "assistsPerGame": {
+      "name": "Eli Pippins",
+      "value": "4.1",
+      "espn_id": "5462512"
+     }
+    }
+   },
+   "home": {
+    "id": "2641",
+    "name": "Texas Tech",
+    "short": "Texas Tech",
+    "abbr": "TTU",
+    "conf_id": "8",
+    "rank": 16,
+    "record": "9-3",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 22,
+     "team": "Texas Tech",
+     "conf": "B12",
+     "rec": "9-3",
+     "adjoe": 117.3,
+     "oe_rank": 48,
+     "adjde": 94.0,
+     "de_rank": 8
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Dra Gibbs-Lawhorn",
+      "value": "14.1",
+      "espn_id": "4711259"
+     },
+     "reboundsPerGame": {
+      "name": "Jamichael Stillwell",
+      "value": "8.3",
+      "espn_id": "5241667"
+     },
+     "assistsPerGame": {
+      "name": "Cruz Davis",
+      "value": "4.6",
+      "espn_id": "5107198"
+     }
+    }
+   }
+  },
+  {
+   "id": "401928803",
+   "date": "2026-12-29T00:30Z",
+   "name": "Bethel (TN) Wildcats at Western Kentucky Hilltoppers",
+   "status": "12/28 - 7:30 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2064",
+    "name": "Bethel (TN)",
+    "short": "Bethel (TN)",
+    "abbr": "BTTN",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {}
+   },
+   "home": {
+    "id": "98",
+    "name": "Western Kentucky",
+    "short": "Western KY",
+    "abbr": "WKU",
+    "conf_id": "11",
+    "rank": null,
+    "record": "9-4",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 99,
+     "team": "Western Kentucky",
+     "conf": "CUSA",
+     "rec": "9-4",
+     "adjoe": 111.7,
+     "oe_rank": 105,
+     "adjde": 103.4,
+     "de_rank": 95
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Teagan Moore",
+      "value": "21.1",
+      "espn_id": "5176780"
+     },
+     "reboundsPerGame": {
+      "name": "Armelo Boone",
+      "value": "5.8",
+      "espn_id": "5313164"
+     },
+     "assistsPerGame": {
+      "name": "Sharron Young",
+      "value": "4.7",
+      "espn_id": "5241470"
+     }
+    }
+   }
+  },
+  {
+   "id": "401917946",
+   "date": "2026-12-29T00:30Z",
+   "name": "Stetson Hatters at Central Arkansas Bears",
+   "status": "12/28 - 7:30 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "56",
+    "name": "Stetson",
+    "short": "Stetson",
+    "abbr": "STET",
+    "conf_id": "46",
+    "rank": null,
+    "record": "4-10",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 285,
+     "team": "Stetson",
+     "conf": "ASun",
+     "rec": "4-10",
+     "adjoe": 106.2,
+     "oe_rank": 204,
+     "adjde": 117.5,
+     "de_rank": 355
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Collin Kuhl",
+      "value": "18.1",
+      "espn_id": "5176799"
+     },
+     "reboundsPerGame": {
+      "name": "Collin Kuhl",
+      "value": "6.2",
+      "espn_id": "5176799"
+     },
+     "assistsPerGame": {
+      "name": "Thiago Sucatzky",
+      "value": "6.3",
+      "espn_id": "5312336"
+     }
+    }
+   },
+   "home": {
+    "id": "2110",
+    "name": "Central Arkansas",
+    "short": "C Arkansas",
+    "abbr": "CARK",
+    "conf_id": "30",
+    "rank": null,
+    "record": "10-4",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 139,
+     "team": "Central Arkansas",
+     "conf": "UAC",
+     "rec": "10-4",
+     "adjoe": 108.2,
+     "oe_rank": 160,
+     "adjde": 107.1,
+     "de_rank": 146
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Ty Robinson",
+      "value": "17.2",
+      "espn_id": "5239780"
+     },
+     "reboundsPerGame": {
+      "name": "Ty Robinson",
+      "value": "4.1",
+      "espn_id": "5239780"
+     },
+     "assistsPerGame": {
+      "name": "Ty Robinson",
+      "value": "2.8",
+      "espn_id": "5239780"
+     }
+    }
+   }
+  },
+  {
+   "id": "401906799",
+   "date": "2026-12-29T00:30Z",
+   "name": "Campbell Fighting Camels at Mississippi State Bulldogs",
+   "status": "12/28 - 7:30 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "SECN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2097",
+    "name": "Campbell",
+    "short": "Campbell",
+    "abbr": "CAM",
+    "conf_id": "10",
+    "rank": null,
+    "record": "6-7",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 178,
+     "team": "Campbell",
+     "conf": "CAA",
+     "rec": "6-7",
+     "adjoe": 111.5,
+     "oe_rank": 109,
+     "adjde": 113.4,
+     "de_rank": 299
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Lance Waddles",
+      "value": "18.3",
+      "espn_id": "5107275"
+     },
+     "reboundsPerGame": {
+      "name": "Nordin Kapic",
+      "value": "5.8",
+      "espn_id": "5112189"
+     },
+     "assistsPerGame": {
+      "name": "AJ Wright Jr.",
+      "value": "5.5",
+      "espn_id": "5191663"
+     }
+    }
+   },
+   "home": {
+    "id": "344",
+    "name": "Mississippi State",
+    "short": "Mississippi St",
+    "abbr": "MSST",
+    "conf_id": "23",
+    "rank": null,
+    "record": "9-4",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 56,
+     "team": "Mississippi St.",
+     "conf": "SEC",
+     "rec": "9-4",
+     "adjoe": 116.4,
+     "oe_rank": 59,
+     "adjde": 101.5,
+     "de_rank": 68
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Josh Hubbard",
+      "value": "17.8",
+      "espn_id": "4895740"
+     },
+     "reboundsPerGame": {
+      "name": "Tristan Reed",
+      "value": "7.5",
+      "espn_id": "5210911"
+     },
+     "assistsPerGame": {
+      "name": "Josh Hubbard",
+      "value": "3.5",
+      "espn_id": "4895740"
+     }
+    }
+   }
+  },
+  {
+   "id": "401921814",
+   "date": "2026-12-29T01:00Z",
+   "name": "Washington State Cougars at LSU Tigers",
+   "status": "12/28 - 8:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "SECN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "265",
+    "name": "Washington State",
+    "short": "Washington St",
+    "abbr": "WSU",
+    "conf_id": "21",
+    "rank": null,
+    "record": "6-9",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 153,
+     "team": "Washington St.",
+     "conf": "P12",
+     "rec": "6-9",
+     "adjoe": 107.5,
+     "oe_rank": 181,
+     "adjde": 107.5,
+     "de_rank": 155
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Jaylen Harrell",
+      "value": "11.7",
+      "espn_id": "5144104"
+     },
+     "reboundsPerGame": {
+      "name": "Ronnie Harrison",
+      "value": "6.7",
+      "espn_id": "5241435"
+     },
+     "assistsPerGame": {
+      "name": "Lazerek Houston",
+      "value": "4.0",
+      "espn_id": "5460883"
+     }
+    }
+   },
+   "home": {
+    "id": "99",
+    "name": "LSU",
+    "short": "LSU",
+    "abbr": "LSU",
+    "conf_id": "23",
+    "rank": 4,
+    "record": "12-0",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 25,
+     "team": "LSU",
+     "conf": "SEC",
+     "rec": "13-0",
+     "adjoe": 123.5,
+     "oe_rank": 6,
+     "adjde": 100.3,
+     "de_rank": 53
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Donovan Dent",
+      "value": "15.3",
+      "espn_id": "5107782"
+     },
+     "reboundsPerGame": {
+      "name": "Michael Ruzic",
+      "value": "7.1",
+      "espn_id": "5458830"
+     },
+     "assistsPerGame": {
+      "name": "Donovan Dent",
+      "value": "8.5",
+      "espn_id": "5107782"
+     }
+    }
+   }
+  },
+  {
+   "id": "401927870",
+   "date": "2026-12-29T01:00Z",
+   "name": "Benedictine Mesa Redhawks at Northern Arizona Lumberjacks",
+   "status": "12/28 - 8:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "110031",
+    "name": "Benedictine Mesa",
+    "short": "B'tine Mesa",
+    "abbr": "BENU",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {}
+   },
+   "home": {
+    "id": "2464",
+    "name": "Northern Arizona",
+    "short": "N Arizona",
+    "abbr": "NAU",
+    "conf_id": "5",
+    "rank": null,
+    "record": "5-8",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 230,
+     "team": "Northern Arizona",
+     "conf": "BSky",
+     "rec": "5-8",
+     "adjoe": 109.7,
+     "oe_rank": 135,
+     "adjde": 115.9,
+     "de_rank": 343
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Lucas Toukam",
+      "value": "16.3",
+      "espn_id": "5308449"
+     },
+     "reboundsPerGame": {
+      "name": "Tamiel Green",
+      "value": "7.3",
+      "espn_id": "5455845"
+     },
+     "assistsPerGame": {
+      "name": "Chris Komin",
+      "value": "4.1",
+      "espn_id": "5313239"
+     }
+    }
+   }
+  },
+  {
+   "id": "401923398",
+   "date": "2026-12-29T01:00Z",
+   "name": "Brescia Bearcats at Southern Indiana Screaming Eagles",
+   "status": "12/28 - 8:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2855",
+    "name": "Brescia",
+    "short": "Brescia",
+    "abbr": "BRES",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Ty Price",
+      "value": "16.0",
+      "espn_id": "5101773"
+     },
+     "reboundsPerGame": {
+      "name": "Eugene Bryant",
+      "value": "5.7",
+      "espn_id": "5467238"
+     },
+     "assistsPerGame": {
+      "name": "Ty Price",
+      "value": "3.0",
+      "espn_id": "5101773"
+     }
+    }
+   },
+   "home": {
+    "id": "88",
+    "name": "Southern Indiana",
+    "short": "S Indiana",
+    "abbr": "USI",
+    "conf_id": "20",
+    "rank": null,
+    "record": "5-9",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 327,
+     "team": "Southern Indiana",
+     "conf": "OVC",
+     "rec": "5-9",
+     "adjoe": 97.7,
+     "oe_rank": 331,
+     "adjde": 112.1,
+     "de_rank": 263
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Kaden Brown",
+      "value": "10.2",
+      "espn_id": "5177219"
+     },
+     "reboundsPerGame": {
+      "name": "Yuto Yamanouchi-Williams",
+      "value": "4.7",
+      "espn_id": "5108086"
+     },
+     "assistsPerGame": {
+      "name": "Afan Trnka",
+      "value": "2.8",
+      "espn_id": "5243002"
+     }
+    }
+   }
+  },
+  {
+   "id": "401922258",
+   "date": "2026-12-29T01:00Z",
+   "name": "West Florida Argonauts at Tarleton State Texans",
+   "status": "12/28 - 8:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2697",
+    "name": "West Florida",
+    "short": "West Florida",
+    "abbr": "UWF",
+    "conf_id": "46",
+    "rank": null,
+    "record": "4-11",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 350,
+     "team": "West Florida",
+     "conf": "ASun",
+     "rec": "4-11",
+     "adjoe": 99.8,
+     "oe_rank": 310,
+     "adjde": 118.7,
+     "de_rank": 360
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "DJ Shine",
+      "value": "17.3",
+      "espn_id": "5186457"
+     },
+     "reboundsPerGame": {
+      "name": "Isaiah Alexander",
+      "value": "4.9",
+      "espn_id": "5105686"
+     },
+     "assistsPerGame": {
+      "name": "DJ Shine",
+      "value": "3.0",
+      "espn_id": "5186457"
+     }
+    }
+   },
+   "home": {
+    "id": "2627",
+    "name": "Tarleton State",
+    "short": "Tarleton St",
+    "abbr": "TAR",
+    "conf_id": "30",
+    "rank": null,
+    "record": "9-5",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 220,
+     "team": "Tarleton St.",
+     "conf": "UAC",
+     "rec": "9-5",
+     "adjoe": 103.8,
+     "oe_rank": 241,
+     "adjde": 108.8,
+     "de_rank": 187
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Franck Emmou",
+      "value": "13.0",
+      "espn_id": "5174858"
+     },
+     "reboundsPerGame": {
+      "name": "Leroy Kelly IV",
+      "value": "6.6",
+      "espn_id": "5144089"
+     },
+     "assistsPerGame": {
+      "name": "Franck Emmou",
+      "value": "3.8",
+      "espn_id": "5174858"
+     }
+    }
+   }
+  },
+  {
+   "id": "401917959",
+   "date": "2026-12-29T01:00Z",
+   "name": "UT Southern Firehawks at Austin Peay Governors",
+   "status": "12/28 - 8:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2370",
+    "name": "UT Southern",
+    "short": "UT Southern",
+    "abbr": "UTSO",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 305,
+     "team": "Southern",
+     "conf": "SWAC",
+     "rec": "2-11",
+     "adjoe": 102.5,
+     "oe_rank": 266,
+     "adjde": 115.3,
+     "de_rank": 335
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Joel Bulis",
+      "value": "18.0",
+      "espn_id": "5477695"
+     },
+     "reboundsPerGame": {
+      "name": "Antonio Cochran",
+      "value": "8.0",
+      "espn_id": "5318955"
+     },
+     "assistsPerGame": {
+      "name": "Latarious Brewer",
+      "value": "2.0",
+      "espn_id": "5318958"
+     }
+    }
+   },
+   "home": {
+    "id": "2046",
+    "name": "Austin Peay",
+    "short": "Austin Peay",
+    "abbr": "APSU",
+    "conf_id": "30",
+    "rank": null,
+    "record": "5-8",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 231,
+     "team": "Austin Peay",
+     "conf": "UAC",
+     "rec": "5-8",
+     "adjoe": 102.0,
+     "oe_rank": 276,
+     "adjde": 107.8,
+     "de_rank": 162
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Zyree Collins",
+      "value": "23.7",
+      "espn_id": "5312885"
+     },
+     "reboundsPerGame": {
+      "name": "Rashaud Marshall",
+      "value": "6.7",
+      "espn_id": "5060699"
+     },
+     "assistsPerGame": {
+      "name": "Zyree Collins",
+      "value": "4.1",
+      "espn_id": "5312885"
+     }
+    }
+   }
+  },
+  {
+   "id": "401906814",
+   "date": "2026-12-29T01:00Z",
+   "name": "UL Monroe Warhawks at Oklahoma Sooners",
+   "status": "12/28 - 8:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "SECN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "2433",
+    "name": "UL Monroe",
+    "short": "UL Monroe",
+    "abbr": "ULM",
+    "conf_id": "27",
+    "rank": null,
+    "record": "3-11",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 323,
+     "team": "Louisiana Monroe",
+     "conf": "SB",
+     "rec": "3-11",
+     "adjoe": 100.0,
+     "oe_rank": 309,
+     "adjde": 113.8,
+     "de_rank": 307
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Dayjaun Anderson",
+      "value": "18.1",
+      "espn_id": "5177218"
+     },
+     "reboundsPerGame": {
+      "name": "Dayjaun Anderson",
+      "value": "5.8",
+      "espn_id": "5177218"
+     },
+     "assistsPerGame": {
+      "name": "Phillip Tillman",
+      "value": "2.8",
+      "espn_id": "5461632"
+     }
+    }
+   },
+   "home": {
+    "id": "201",
+    "name": "Oklahoma",
+    "short": "Oklahoma",
+    "abbr": "OU",
+    "conf_id": "23",
+    "rank": null,
+    "record": "8-5",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 81,
+     "team": "Oklahoma",
+     "conf": "SEC",
+     "rec": "8-5",
+     "adjoe": 112.2,
+     "oe_rank": 99,
+     "adjde": 101.2,
+     "de_rank": 65
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Xzayvier Brown",
+      "value": "15.2",
+      "espn_id": "5174633"
+     },
+     "reboundsPerGame": {
+      "name": "Derrion Reid",
+      "value": "5.3",
+      "espn_id": "5095155"
+     },
+     "assistsPerGame": {
+      "name": "Xzayvier Brown",
+      "value": "4.5",
+      "espn_id": "5174633"
+     }
+    }
+   }
+  },
+  {
+   "id": "401909749",
+   "date": "2026-12-29T02:00Z",
+   "name": "Incarnate Word Cardinals at Arizona Wildcats",
+   "status": "12/28 - 9:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "truTV"
+   ],
+   "note": "",
+   "away": {
+    "id": "2916",
+    "name": "Incarnate Word",
+    "short": "Incarnate Word",
+    "abbr": "UIW",
+    "conf_id": "25",
+    "rank": null,
+    "record": "2-12",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 328,
+     "team": "Incarnate Word",
+     "conf": "Slnd",
+     "rec": "2-12",
+     "adjoe": 95.4,
+     "oe_rank": 343,
+     "adjde": 109.9,
+     "de_rank": 210
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Godswill Erheriene",
+      "value": "13.4",
+      "espn_id": "5101686"
+     },
+     "reboundsPerGame": {
+      "name": "Godswill Erheriene",
+      "value": "7.6",
+      "espn_id": "5101686"
+     },
+     "assistsPerGame": {
+      "name": "Mekhi Connor",
+      "value": "4.2",
+      "espn_id": "5243019"
+     }
+    }
+   },
+   "home": {
+    "id": "12",
+    "name": "Arizona",
+    "short": "Arizona",
+    "abbr": "ARIZ",
+    "conf_id": "8",
+    "rank": 11,
+    "record": "11-2",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 5,
+     "team": "Arizona",
+     "conf": "B12",
+     "rec": "11-2",
+     "adjoe": 124.4,
+     "oe_rank": 4,
+     "adjde": 95.1,
+     "de_rank": 13
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Motiejus Krivas",
+      "value": "21.3",
+      "espn_id": "5174954"
+     },
+     "reboundsPerGame": {
+      "name": "Motiejus Krivas",
+      "value": "10.6",
+      "espn_id": "5174954"
+     },
+     "assistsPerGame": {
+      "name": "Ivan Kharchenkov",
+      "value": "5.1",
+      "espn_id": "5311896"
+     }
+    }
+   }
+  },
+  {
+   "id": "401922027",
+   "date": "2026-12-29T02:00Z",
+   "name": "Northwest Indian RedHawks at Idaho State Bengals",
+   "status": "12/28 - 9:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "ESPN+"
+   ],
+   "note": "",
+   "away": {
+    "id": "3218",
+    "name": "Northwest Indian",
+    "short": "NW Indian",
+    "abbr": "NWIC",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Keenan Kahoekapu",
+      "value": "10.3",
+      "espn_id": "5247808"
+     },
+     "reboundsPerGame": {
+      "name": "Keenan Kahoekapu",
+      "value": "3.3",
+      "espn_id": "5247808"
+     },
+     "assistsPerGame": {
+      "name": "Tyasin Burns",
+      "value": "3.0",
+      "espn_id": "5247798"
+     }
+    }
+   },
+   "home": {
+    "id": "304",
+    "name": "Idaho State",
+    "short": "Idaho St",
+    "abbr": "IDST",
+    "conf_id": "5",
+    "rank": null,
+    "record": "4-9",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 310,
+     "team": "Idaho St.",
+     "conf": "BSky",
+     "rec": "4-9",
+     "adjoe": 101.9,
+     "oe_rank": 277,
+     "adjde": 114.9,
+     "de_rank": 326
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "MaCarhy Morris",
+      "value": "15.8",
+      "espn_id": "5455832"
+     },
+     "reboundsPerGame": {
+      "name": "Malachi Johnson",
+      "value": "8.0",
+      "espn_id": "5455836"
+     },
+     "assistsPerGame": {
+      "name": "MaCarhy Morris",
+      "value": "4.6",
+      "espn_id": "5455832"
+     }
+    }
+   }
+  },
+  {
+   "id": "401911530",
+   "date": "2026-12-29T02:00Z",
+   "name": "Pacific Union Pioneers at UC Davis Aggies",
+   "status": "12/28 - 9:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "MW+"
+   ],
+   "note": "",
+   "away": {
+    "id": "594",
+    "name": "Pacific Union",
+    "short": "Pacific Union",
+    "abbr": "PUC",
+    "conf_id": null,
+    "rank": null,
+    "record": "",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": null,
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Kaden Bean",
+      "value": "11.0",
+      "espn_id": "5324789"
+     },
+     "reboundsPerGame": {
+      "name": "German Kudashov",
+      "value": "4.0",
+      "espn_id": "5324801"
+     },
+     "assistsPerGame": {
+      "name": "Diego Sharp",
+      "value": "1.0",
+      "espn_id": "5471872"
+     }
+    }
+   },
+   "home": {
+    "id": "302",
+    "name": "UC Davis",
+    "short": "UC Davis",
+    "abbr": "UCD",
+    "conf_id": "44",
+    "rank": null,
+    "record": "8-5",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 197,
+     "team": "UC Davis",
+     "conf": "MWC",
+     "rec": "8-5",
+     "adjoe": 103.7,
+     "oe_rank": 242,
+     "adjde": 106.8,
+     "de_rank": 144
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Connor Sevilla",
+      "value": "13.1",
+      "espn_id": "5176386"
+     },
+     "reboundsPerGame": {
+      "name": "Jalen Stokes",
+      "value": "6.0",
+      "espn_id": "5254339"
+     },
+     "assistsPerGame": {
+      "name": "Chase Rawlins",
+      "value": "3.5",
+      "espn_id": "5313000"
+     }
+    }
+   }
+  },
+  {
+   "id": "401924726",
+   "date": "2026-12-29T03:00Z",
+   "name": "Cornell Big Red at Washington Huskies",
+   "status": "12/28 - 10:00 PM EST",
+   "completed": false,
+   "neutral": false,
+   "tv": [
+    "NBCSN"
+   ],
+   "note": "",
+   "away": {
+    "id": "172",
+    "name": "Cornell",
+    "short": "Cornell",
+    "abbr": "COR",
+    "conf_id": "12",
+    "rank": null,
+    "record": "8-5",
+    "score": "0",
+    "winner": null,
+    "home": false,
+    "torvik": {
+     "rank": 199,
+     "team": "Cornell",
+     "conf": "Ivy",
+     "rec": "8-5",
+     "adjoe": 107.6,
+     "oe_rank": 178,
+     "adjde": 110.9,
+     "de_rank": 238
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "Mateen Rafiq",
+      "value": "12.3",
+      "espn_id": "5241717"
+     },
+     "reboundsPerGame": {
+      "name": "Quinn Gibson",
+      "value": "5.9",
+      "espn_id": "5460045"
+     },
+     "assistsPerGame": {
+      "name": "Kaspar Sepp",
+      "value": "4.8",
+      "espn_id": "5176404"
+     }
+    }
+   },
+   "home": {
+    "id": "264",
+    "name": "Washington",
+    "short": "Washington",
+    "abbr": "WASH",
+    "conf_id": "7",
+    "rank": null,
+    "record": "7-6",
+    "score": "0",
+    "winner": null,
+    "home": true,
+    "torvik": {
+     "rank": 98,
+     "team": "Washington",
+     "conf": "B10",
+     "rec": "7-6",
+     "adjoe": 114.1,
+     "oe_rank": 81,
+     "adjde": 105.3,
+     "de_rank": 123
+    },
+    "leaders": {
+     "pointsPerGame": {
+      "name": "LeJuan Watts",
+      "value": "17.7",
+      "espn_id": "5107312"
+     },
+     "reboundsPerGame": {
+      "name": "LeJuan Watts",
+      "value": "6.7",
+      "espn_id": "5107312"
+     },
+     "assistsPerGame": {
+      "name": "Ryan Beasley",
+      "value": "4.4",
+      "espn_id": "5176425"
+     }
+    }
+   }
+  }
+ ]
+}
