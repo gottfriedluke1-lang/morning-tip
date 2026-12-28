@@ -1,0 +1,165 @@
+{
+ "https://www.sports-reference.com/cbb/coaches/flynn-clayman-2.html": {
+  "name": "Flynn Clayman",
+  "sub": "Head coach · High Point",
+  "facts": [
+   [
+    "Record",
+    "14-1"
+   ],
+   [
+    "Torvik",
+    "#70 · offense #83 · defense #59"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/buzz-williams-1.html": {
+  "name": "Buzz Williams",
+  "sub": "Head coach",
+  "facts": []
+ },
+ "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html": {
+  "name": "Kevin Willard",
+  "sub": "Head coach · Villanova",
+  "facts": [
+   [
+    "Record",
+    "9-4"
+   ],
+   [
+    "Torvik",
+    "#49 · offense #90 · defense #32"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/mark-pope-1.html": {
+  "name": "Mark Pope",
+  "sub": "Head coach · Kentucky",
+  "facts": [
+   [
+    "Record",
+    "10-3"
+   ],
+   [
+    "Torvik",
+    "#45 · offense #27 · defense #76"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html": {
+  "name": "Jerrod Calhoun",
+  "sub": "Head coach · Cincinnati",
+  "facts": [
+   [
+    "Record",
+    "12-1"
+   ],
+   [
+    "Torvik",
+    "#32 · offense #53 · defense #25"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/coaches/niko-medved-1.html": {
+  "name": "Niko Medved",
+  "sub": "Head coach · Minnesota",
+  "facts": [
+   [
+    "Record",
+    "9-4"
+   ],
+   [
+    "Torvik",
+    "#58 · offense #72 · defense #57"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/tarence-guinyard-1.html": {
+  "name": "Tarence Guinyard",
+  "sub": "Guard · Senior · Duquesne Dukes",
+  "facts": [
+   [
+    "Size",
+    "6' 2\" / 170 lbs"
+   ],
+   [
+    "From",
+    "Tampa, FL"
+   ],
+   [
+    "2026-27",
+    "29.0 pts · 3.0 reb · 7.0 ast · 50.0 FG% · 36.4 3P% (1 gp)"
+   ],
+   [
+    "Last night",
+    "29 pts, 3 reb, 7 ast, 10-20 FG, 4-11 3PT in 35 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/shane-pendergrass-1.html": {
+  "name": "Shane Pendergrass",
+  "sub": "Forward · Freshman · George Mason Patriots",
+  "facts": [
+   [
+    "Size",
+    "6' 8\""
+   ],
+   [
+    "From",
+    "Upper Marlboro, MD"
+   ],
+   [
+    "2026-27",
+    "7.9 pts · 3.4 reb · 0.5 ast · 41.5 FG% · 28.6 3P% (14 gp)"
+   ],
+   [
+    "Last night",
+    "20 pts, 3 reb, 0 ast, 9-13 FG, 2-5 3PT in 16 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/kellen-thames-1.html": {
+  "name": "Kellen Thames",
+  "sub": "Guard · Senior · Saint Louis Billikens",
+  "facts": [
+   [
+    "Size",
+    "6' 6\" / 210 lbs"
+   ],
+   [
+    "From",
+    "St. Louis, MO"
+   ],
+   [
+    "2026-27",
+    "13.3 pts · 5.8 reb · 1.8 ast · 72.6 FG% · 25.0 3P% (14 gp)"
+   ],
+   [
+    "Last night",
+    "14 pts, 2 reb, 5 ast, 7-10 FG, 0-2 3PT in 20 min"
+   ]
+  ]
+ },
+ "https://www.sports-reference.com/cbb/players/matt-dann-1.html": {
+  "name": "Matt Dann",
+  "sub": "Forward · Sophomore · Sam Houston Bearkats",
+  "facts": [
+   [
+    "Size",
+    "7' 1\" / 245 lbs"
+   ],
+   [
+    "From",
+    "Oakville, ON"
+   ],
+   [
+    "2026-27",
+    "6.7 pts · 4.8 reb · 0.4 ast · 74.1 FG% · 0.0 3P% (13 gp)"
+   ],
+   [
+    "Last night",
+    "23 pts, 13 reb, 1 ast, 11-15 FG, 0-0 3PT in 18 min"
+   ]
+  ]
+ }
+}
