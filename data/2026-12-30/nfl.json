@@ -1,0 +1,1228 @@
+{
+ "schedule": {
+  "record": "10-5",
+  "last": [
+   {
+    "date": "2026-09-13T20:25Z",
+    "id": "401872927",
+    "name": "Green Bay Packers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "39",
+      "winner": true
+     },
+     {
+      "abbr": "GB",
+      "home": false,
+      "score": "22",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-09-20T17:00Z",
+    "id": "401872937",
+    "name": "Minnesota Vikings at Chicago Bears",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "CHI",
+      "home": true,
+      "score": "3",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "9",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-09-27T20:05Z",
+    "id": "401872959",
+    "name": "Minnesota Vikings at Tampa Bay Buccaneers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "TB",
+      "home": true,
+      "score": "16",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-04T20:05Z",
+    "id": "401872974",
+    "name": "Miami Dolphins at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "15",
+      "winner": true
+     },
+     {
+      "abbr": "MIA",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-11T17:00Z",
+    "id": "401872987",
+    "name": "Minnesota Vikings at New Orleans Saints",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NO",
+      "home": true,
+      "score": "13",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-10-25T17:00Z",
+    "id": "401873014",
+    "name": "Indianapolis Colts at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "16",
+      "winner": true
+     },
+     {
+      "abbr": "IND",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-11-01T18:00Z",
+    "id": "401873030",
+    "name": "Minnesota Vikings at Detroit Lions",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "DET",
+      "home": true,
+      "score": "19",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "15",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-10T01:15Z",
+    "id": "401873051",
+    "name": "Buffalo Bills at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "6",
+      "winner": false
+     },
+     {
+      "abbr": "BUF",
+      "home": false,
+      "score": "23",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   {
+    "date": "2026-11-15T18:00Z",
+    "id": "401873060",
+    "name": "Minnesota Vikings at Green Bay Packers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "GB",
+      "home": true,
+      "score": "10",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "30",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-11-23T01:20Z",
+    "id": "401873077",
+    "name": "Minnesota Vikings at San Francisco 49ers",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "SF",
+      "home": true,
+      "score": "35",
+      "winner": true
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-11-29T18:00Z",
+    "id": "401873084",
+    "name": "Atlanta Falcons at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "28",
+      "winner": true
+     },
+     {
+      "abbr": "ATL",
+      "home": false,
+      "score": "14",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "Fox"
+    ]
+   },
+   {
+    "date": "2026-12-06T21:25Z",
+    "id": "401873106",
+    "name": "Carolina Panthers at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "30",
+      "winner": true
+     },
+     {
+      "abbr": "CAR",
+      "home": false,
+      "score": "17",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2026-12-11T01:15Z",
+    "id": "401873109",
+    "name": "Minnesota Vikings at New England Patriots",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NE",
+      "home": true,
+      "score": "9",
+      "winner": false
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": "10",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "Prime Video"
+    ]
+   },
+   {
+    "date": "2026-12-21T01:20Z",
+    "id": "401873138",
+    "name": "Detroit Lions at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "24",
+      "winner": false
+     },
+     {
+      "abbr": "DET",
+      "home": false,
+      "score": "27",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "NBC"
+    ]
+   },
+   {
+    "date": "2026-12-27T01:00Z",
+    "id": "401873147",
+    "name": "Washington Commanders at Minnesota Vikings",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": "10",
+      "winner": false
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": "17",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "NFL Net"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2027-01-03T18:00Z",
+    "id": "401873163",
+    "name": "Minnesota Vikings at New York Jets",
+    "status": "1/3 - 1:00 PM EST",
+    "teams": [
+     {
+      "abbr": "NYJ",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "MIN",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "CBS"
+    ]
+   },
+   {
+    "date": "2027-01-10T05:00Z",
+    "id": "401873173",
+    "name": "Chicago Bears at Minnesota Vikings",
+    "status": "TBD",
+    "teams": [
+     {
+      "abbr": "MIN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "CHI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": []
+   }
+  ]
+ },
+ "recent": [],
+ "standings": [
+  {
+   "name": "National Football Conference",
+   "rows": [
+    {
+     "team": "San Francisco 49ers",
+     "abbr": "SF",
+     "clincher": "z",
+     "differential": "+137",
+     "gamesBehind": "-",
+     "losses": "2",
+     "playoffSeed": "1",
+     "pointDifferential": "+137",
+     "pointsAgainst": "299",
+     "pointsFor": "436",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".867",
+     "wins": "13",
+     "clinchDivisionDate": "2026-12-13",
+     "clinchPlayoffDate": "2026-12-13",
+     "divisionLosses": "0",
+     "divisionRecord": "5-0",
+     "divisionTies": "0.000",
+     "divisionWins": "5.000",
+     "lockedDivRank": "1",
+     "overall": "13-2",
+     "Home": "8-0",
+     "Road": "5-2",
+     "vs. Div.": "5-0",
+     "vs. Conf.": "9-1"
+    },
+    {
+     "team": "Carolina Panthers",
+     "abbr": "CAR",
+     "clincher": "z",
+     "differential": "+42",
+     "gamesBehind": "4",
+     "losses": "6",
+     "playoffSeed": "3",
+     "pointDifferential": "+42",
+     "pointsAgainst": "380",
+     "pointsFor": "422",
+     "streak": "W3",
+     "ties": "0",
+     "winPercent": ".600",
+     "wins": "9",
+     "clinchDivisionDate": "2026-12-20",
+     "clinchPlayoffDate": "2026-12-20",
+     "divisionLosses": "1",
+     "divisionRecord": "4-1",
+     "divisionTies": "0.000",
+     "divisionWins": "4.000",
+     "lockedDivRank": "1",
+     "overall": "9-6",
+     "Home": "4-3",
+     "Road": "5-3",
+     "vs. Div.": "4-1",
+     "vs. Conf.": "6-4"
+    },
+    {
+     "team": "Chicago Bears",
+     "abbr": "CHI",
+     "clincher": "x",
+     "differential": "+89",
+     "gamesBehind": "1",
+     "losses": "3",
+     "playoffSeed": "2",
+     "pointDifferential": "+89",
+     "pointsAgainst": "317",
+     "pointsFor": "406",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".800",
+     "wins": "12",
+     "clinchPlayoffDate": "2026-12-25",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "12-3",
+     "Home": "7-1",
+     "Road": "5-2",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "8-2"
+    },
+    {
+     "team": "Detroit Lions",
+     "abbr": "DET",
+     "clincher": "x",
+     "differential": "+89",
+     "gamesBehind": "1",
+     "losses": "3",
+     "playoffSeed": "5",
+     "pointDifferential": "+89",
+     "pointsAgainst": "329",
+     "pointsFor": "418",
+     "streak": "W4",
+     "ties": "0",
+     "winPercent": ".800",
+     "wins": "12",
+     "clinchPlayoffDate": "2026-12-25",
+     "divisionLosses": "1",
+     "divisionRecord": "3-1",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "12-3",
+     "Home": "8-1",
+     "Road": "4-2",
+     "vs. Div.": "3-1",
+     "vs. Conf.": "8-2"
+    },
+    {
+     "team": "Tampa Bay Buccaneers",
+     "abbr": "TB",
+     "clincher": "e",
+     "differential": "+10",
+     "gamesBehind": "7",
+     "losses": "9",
+     "playoffSeed": "11",
+     "pointDifferential": "+10",
+     "pointsAgainst": "332",
+     "pointsFor": "342",
+     "streak": "W1",
+     "ties": "0",
+     "winPercent": ".400",
+     "wins": "6",
+     "divisionLosses": "2",
+     "divisionRecord": "3-2",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "eliminatedDate": "2026-12-20",
+     "lockedDivRank": "0",
+     "overall": "6-9",
+     "Home": "2-6",
+     "Road": "4-3",
+     "vs. Div.": "3-2",
+     "vs. Conf.": "4-6"
+    },
+    {
+     "team": "New Orleans Saints",
+     "abbr": "NO",
+     "clincher": "e",
+     "differential": "-45",
+     "gamesBehind": "8",
+     "losses": "10",
+     "playoffSeed": "12",
+     "pointDifferential": "-45",
+     "pointsAgainst": "397",
+     "pointsFor": "352",
+     "streak": "W2",
+     "ties": "0",
+     "winPercent": ".333",
+     "wins": "5",
+     "divisionLosses": "3",
+     "divisionRecord": "1-3",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-13",
+     "lockedDivRank": "0",
+     "overall": "5-10",
+     "Home": "2-6",
+     "Road": "3-4",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "3-7"
+    },
+    {
+     "team": "Dallas Cowboys",
+     "abbr": "DAL",
+     "clincher": "e",
+     "differential": "-15",
+     "gamesBehind": "8",
+     "losses": "10",
+     "playoffSeed": "13",
+     "pointDifferential": "-15",
+     "pointsAgainst": "447",
+     "pointsFor": "432",
+     "streak": "L4",
+     "ties": "0",
+     "winPercent": ".333",
+     "wins": "5",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "eliminatedDate": "2026-12-20",
+     "lockedDivRank": "0",
+     "overall": "5-10",
+     "Home": "2-6",
+     "Road": "3-4",
+     "vs. Div.": "2-2",
+     "vs. Conf.": "2-8"
+    },
+    {
+     "team": "Atlanta Falcons",
+     "abbr": "ATL",
+     "clincher": "e",
+     "differential": "-109",
+     "gamesBehind": "9",
+     "losses": "11",
+     "playoffSeed": "14",
+     "pointDifferential": "-109",
+     "pointsAgainst": "380",
+     "pointsFor": "271",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".267",
+     "wins": "4",
+     "divisionLosses": "3",
+     "divisionRecord": "1-3",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-13",
+     "lockedDivRank": "0",
+     "overall": "4-11",
+     "Home": "1-7",
+     "Road": "3-4",
+     "vs. Div.": "1-3",
+     "vs. Conf.": "4-6"
+    },
+    {
+     "team": "Arizona Cardinals",
+     "abbr": "ARI",
+     "clincher": "e",
+     "differential": "-187",
+     "gamesBehind": "9",
+     "losses": "11",
+     "playoffSeed": "15",
+     "pointDifferential": "-187",
+     "pointsAgainst": "464",
+     "pointsFor": "277",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".267",
+     "wins": "4",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "eliminatedDate": "2026-12-07",
+     "lockedDivRank": "4",
+     "overall": "4-11",
+     "Home": "1-6",
+     "Road": "3-5",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "3-8"
+    },
+    {
+     "team": "Philadelphia Eagles",
+     "abbr": "PHI",
+     "clincher": "e",
+     "differential": "-109",
+     "gamesBehind": "9",
+     "losses": "11",
+     "playoffSeed": "16",
+     "pointDifferential": "-109",
+     "pointsAgainst": "383",
+     "pointsFor": "274",
+     "streak": "L4",
+     "ties": "0",
+     "winPercent": ".267",
+     "wins": "4",
+     "divisionLosses": "3",
+     "divisionRecord": "2-3",
+     "divisionTies": "0.000",
+     "divisionWins": "2.000",
+     "eliminatedDate": "2026-12-19",
+     "lockedDivRank": "0",
+     "overall": "4-11",
+     "Home": "2-7",
+     "Road": "2-4",
+     "vs. Div.": "2-3",
+     "vs. Conf.": "2-8"
+    },
+    {
+     "team": "Minnesota Vikings",
+     "abbr": "MIN",
+     "differential": "+43",
+     "gamesBehind": "3",
+     "losses": "5",
+     "playoffSeed": "6",
+     "pointDifferential": "+43",
+     "pointsAgainst": "245",
+     "pointsFor": "288",
+     "streak": "L2",
+     "ties": "0",
+     "winPercent": ".667",
+     "wins": "10",
+     "divisionLosses": "2",
+     "divisionRecord": "3-2",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "0",
+     "overall": "10-5",
+     "Home": "5-3",
+     "Road": "5-2",
+     "vs. Div.": "3-2",
+     "vs. Conf.": "7-4"
+    },
+    {
+     "team": "Seattle Seahawks",
+     "abbr": "SEA",
+     "differential": "+114",
+     "gamesBehind": "3",
+     "losses": "5",
+     "playoffSeed": "7",
+     "pointDifferential": "+114",
+     "pointsAgainst": "245",
+     "pointsFor": "359",
+     "streak": "W4",
+     "ties": "0",
+     "winPercent": ".667",
+     "wins": "10",
+     "divisionLosses": "2",
+     "divisionRecord": "3-2",
+     "divisionTies": "0.000",
+     "divisionWins": "3.000",
+     "lockedDivRank": "2",
+     "overall": "10-5",
+     "Home": "7-2",
+     "Road": "3-3",
+     "vs. Div.": "3-2",
+     "vs. Conf.": "6-4"
+    },
+    {
+     "team": "New York Giants",
+     "abbr": "NYG",
+     "differential": "-21",
+     "gamesBehind": "4.5",
+     "losses": "6",
+     "playoffSeed": "4",
+     "pointDifferential": "-21",
+     "pointsAgainst": "345",
+     "pointsFor": "324",
+     "streak": "L1",
+     "ties": "1",
+     "winPercent": ".567",
+     "wins": "8",
+     "divisionLosses": "1",
+     "divisionRecord": "2-1-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "8-6-1",
+     "Home": "5-3",
+     "Road": "3-3-1",
+     "vs. Div.": "2-1-1",
+     "vs. Conf.": "3-6-1"
+    },
+    {
+     "team": "Los Angeles Rams",
+     "abbr": "LAR",
+     "differential": "+52",
+     "gamesBehind": "5",
+     "losses": "7",
+     "playoffSeed": "8",
+     "pointDifferential": "+52",
+     "pointsAgainst": "287",
+     "pointsFor": "339",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".533",
+     "wins": "8",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "3",
+     "overall": "8-7",
+     "Home": "4-4",
+     "Road": "4-3",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "6-4"
+    },
+    {
+     "team": "Green Bay Packers",
+     "abbr": "GB",
+     "differential": "+21",
+     "gamesBehind": "5",
+     "losses": "7",
+     "playoffSeed": "9",
+     "pointDifferential": "+21",
+     "pointsAgainst": "335",
+     "pointsFor": "356",
+     "streak": "L1",
+     "ties": "0",
+     "winPercent": ".533",
+     "wins": "8",
+     "divisionLosses": "4",
+     "divisionRecord": "1-4",
+     "divisionTies": "0.000",
+     "divisionWins": "1.000",
+     "lockedDivRank": "4",
+     "overall": "8-7",
+     "Home": "4-3",
+     "Road": "4-4",
+     "vs. Div.": "1-4",
+     "vs. Conf.": "5-6"
+    },
+    {
+     "team": "Washington Commanders",
+     "abbr": "WSH",
+     "differential": "-13",
+     "gamesBehind": "5.5",
+     "losses": "7",
+     "playoffSeed": "10",
+     "pointDifferential": "-13",
+     "pointsAgainst": "338",
+     "pointsFor": "325",
+     "streak": "W1",
+     "ties": "1",
+     "winPercent": ".500",
+     "wins": "7",
+     "divisionLosses": "2",
+     "divisionRecord": "2-2-1",
+     "divisionTies": "1.000",
+     "divisionWins": "2.000",
+     "lockedDivRank": "0",
+     "overall": "7-7-1",
+     "Home": "4-3-1",
+     "Road": "3-4",
+     "vs. Div.": "2-2-1",
+     "vs. Conf.": "5-5-1"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "published": "2026-12-30T11:00:00Z",
+   "type": "Story",
+   "headline": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
+   "description": "Cousins' bad plays at critical times means the Vikings are searching for answers as the postseason nears.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
+   "story_id": "50914950",
+   "story": {
+    "headline": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
+    "byline": "Kevin Seifert",
+    "published": "2026-12-30T11:00:00Z",
+    "text": "EAGAN, Minn. -- Since his return to the Minnesota Vikings last month, quarterback Kirk Cousins has revealed a series of pithy quotes he has encountered during his career. Most recently it was this one, which he attributed to legendary coach Bill Belichick but might have originated from Hall of Fame coach Chuck Noll: To win in this league, you first have to not lose. \"What he's saying,\" Cousins explained recently, \"is you first have to not have the critical errors. When those get removed, you're always going to give yourself a chance. I've lived that so many times, where you see the truth of that.\" There might not be a better way to explain what has happened to Cousins and the Vikings during a stretch that has scuttled their chance to win the NFC North and left them still seeking a playoff berth with two weeks remaining in the season. During their past three games, which includes a one-point victory over the New England Patriots followed by losses to the Detroit Lions and Washington Commanders , Cousins has committed an NFL-high six turnovers. Interspersed among more productive plays, those mistakes put the Patriots in position for an upset and clinched victories for the Lions and Commanders. After making 14 in-season quarterback changes during his five-year tenure in Minnesota, coach Kevin O'Connell issued a strong endorsement this week of Cousins' overall play -- noting the impact of his mistakes but also emphasizing that he has completed nearly 73% of his passes during that stretch -- and called on the rest of the team to rally around him. \"Those plays have been massive,\" O'Connell said. \"Those plays have been huge, and Kirk knows that. But he's done a lot of really good things ... as far as getting our offense to a place where we feel like when we put the run and pass phase together [and] we execute on the weighty downs and get touchdowns in the red zone, our offense will put our team in position to ... go win a game. \"That's what the rest of the way is going to be about. We've played a lot of guys at the quarterback position this year. Kirk has done a lot of really good things since we were fortunate enough to get him. Now we need all those guys, every guy in the huddle, regardless of the phase: offense, defense or special teams. We need those guys to have plans where they can be at their best and then the execution to follow. So, it's all of us putting that all together.\" A pocket passer throughout his career, Cousins has taken an enormous beating. In the past three games alone, opponents have sacked him 11 times -- tied for third most in the NFL -- and he has been hit on a league-high 32 pass plays in the pocket. His performance as games have progressed reflects the cumulative impact. In the first quarters of those games, Cousins has the NFL's fifth-highest expected points (EPA) added per dropback (0.40) in the NFL. Over the final three quarters, that ranking drops to No. 32 (-0.19). Against the Patriots, Cousins threw two passes wildly up for grabs when faced with pressure, and he did the same on a game-clinching interception the following week against the Lions. And after getting the Vikings in position for a potential game-tying field goal Saturday night against the Commanders, Cousins tried to throw the ball through multiple defenders with defensive lineman Daniel Ekuale bearing down. O'Connell attempted to mitigate that pressure with a run-heavy game plan against the Commanders, including runs on 10 of their first 13 plays. H",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-29T20:57:24Z",
+   "type": "Story",
+   "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+   "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+   "byline": "Doug Greenberg",
+   "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+   "story_id": "47809892",
+   "story": {
+    "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+    "byline": "Doug Greenberg",
+    "published": "2026-12-29T20:57:24Z",
+    "text": "As the NFL regular season comes down the homestretch, the Super Bowl contenders are starting to come into focus, with nine teams showing titles odds of 19-1 or shorter. Leading the way are the San Francisco 49ers at +260 and the Buffalo Bills at +400, who got closer to each other after the 49ers lost and the Bills won in Week 16. The Jacksonville Jaguars (+800) and Chicago Bears (+830) also managed to improve in the Super Bowl odds week over week, both from +850. The biggest improver of the week was the red-hot Seattle Seahawks , who jumped from 14-1 to +1150 after a key victory over the Los Angeles Rams . The Rams are nearly eliminated from playoff contention and are 350-1 for the Super Bowl -- a shocking collapse from the +500 favorite odds they had to start the campaign. Other big fallers this week include the Minnesota Vikings (22-1 to 30-1) and New York Giants (45-1 to 60-1), while the Carolina Panthers continue to improve, going from 35-1 to 30-1 week over week. Note: You can find odds for the major awards here . All odds by DraftKings and subject to change.",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-29T19:19:07Z",
+   "type": "Story",
+   "headline": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
+   "description": "It's possible all 14 playoff spots could be secured in Week 17, as well as the 1-seeds in both conferences. Here's how it could all happen.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17",
+   "story_id": "50910070",
+   "story": {
+    "headline": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
+    "byline": "ESPN staff",
+    "published": "2026-12-29T19:19:07Z",
+    "text": "It's Week 17 , and there are seven NFL playoff spots up for grabs . During Week 16 of the 2026 regular season , three teams locked up postseason berths -- the Bears, Broncos and Lions. They joined the 49ers, Bills, Jaguars and Panthers, who were all already in. Week 17 is where things could get really interesting. There's a chance all 14 playoff spots could be set by Monday night, which has never happened before the final week of the season since the playoffs expanded to 12 teams in 1990 (before later expanding to 14), per ESPN Research. How can that happen? And how can the AFC's Bills and NFC's 49ers secure 1-seeds this weekend? Let's take a look at team-by-team clinching scenarios, including a head-to-head battle for the NFC North title. More NFL playoff race coverage: Projecting the final seeding FPI ratings for every team Projected 2027 draft order Week 17 playoff-clinching scenarios in the AFC Buffalo Bills (13-2) The matchup: at Dolphins on Sunday (1 p.m. ET, CBS) How the Bills can clinch the No. 1 seed and home-field advantage: Win OR Jaguars loss vs. Commanders Cincinnati Bengals (10-5) The matchup: vs. Ravens on Thursday (8:15 p.m. ET, Prime Video) How the Bengals can clinch a playoff berth and the AFC North: Win OR Browns loss vs. Colts plus Steelers loss at Titans How the Bengals can clinch just a playoff berth: Patriots loss vs. Broncos OR Browns loss vs. Colts OR Steelers loss at Titans Denver Broncos (11-4) The matchup: at Patriots on Sunday (8:20 p.m. ET, NBC) How the Broncos can clinch the AFC West: Chiefs loss at Chargers Kansas City Chiefs (10-5) The matchup: at Chargers on Saturday (8 p.m. ET, Peacock) How the Chiefs can clinch a playoff berth: Win OR Browns loss vs. Colts OR Steelers loss at Titans OR Patriots loss vs. Broncos New England Patriots (8-7) The matchup: vs. Broncos on Sunday (8:20 p.m. ET, NBC) How the Patriots can clinch a playoff berth: Win plus Browns loss vs. Colts Pittsburgh Steelers (8-6-1) The matchup: at Titans on Sunday (1 p.m. ET, CBS) How the Steelers can clinch a playoff berth: Win plus Browns loss vs. Colts OR Win plus Patriots loss vs. Broncos Week 17 playoff-clinching scenarios in the NFC Chicago Bears (12-3) The matchup : vs. Lions on Sunday (4:25 p.m. ET, Fox) How the Bears can clinch the NFC North : Win Detroit Lions (12-3) The matchup: at Bears on Sunday (4:25 p.m. ET, Fox) How the Lions can clinch the NFC North: Win Minnesota Vikings (10-5) The matchup : at Jets on Sunday (1 p.m. ET, CBS) How the Vikings can clinch a playoff berth : Win OR Rams loss at Buccaneers OR Seahawks loss at Panthers New York Giants (8-6-1) The matchup: at Cowboys on Sunday (1 p.m. ET, Fox) How the Giants can clinch a playoff berth and the NFC East: Win plus Commanders loss at Jaguars Seattle Seahawks (10-5) The matchup: at Panthers on Sunday (1 p.m. ET, CBS) How the Seahawks can clinch a playoff berth: Win OR Packers loss vs. Texans San Francisco 49ers (13-2) The matchup: vs. Eagles on Sunday (4:25 p.m. ET, Fox) How the 49ers can clinch the No. 1 seed and home-field advantage: Win plus Lions-Bears tie NFL playoff matchups as things stand AFC (7) New England Patriots at (2) Denver Broncos (6) Pittsburgh Steelers at (3) Jacksonville Jaguars (5) Kansas City Chiefs at (4) Cincinnati Bengals Wild-card round bye: (1) Buffalo Bills NFC (7) Seattle Seahawks at (2) Chicago Bears (6) Minnesota Vikings at (3) Carolina Panthers (5) Detroit Lions at (4) New York Giants Wild-card round bye: (1) San Francisco 49ers",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-29T17:47:57Z",
+   "type": "HeadlineNews",
+   "headline": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
+   "description": "First-time eligibles Ben Roethlisberger, Adrian Peterson, Rob Gronkowski and Richard Sherman are among the 13 ex-players in the running for the HOF's 2027 class.",
+   "byline": "Jeff Legwold",
+   "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists",
+   "story_id": "50910655",
+   "story": {
+    "headline": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
+    "byline": "Jeff Legwold",
+    "published": "2026-12-29T17:47:57Z",
+    "text": "Ben Roethlisberger , Adrian Peterson , Rob Gronkowski and Richard Sherman are the first-time eligible players who are among the list of 13 former players who will be considered for the Pro Football Hall of Fame's Class of 2027. The Hall announced the list Tuesday. The Hall of Fame selection committee, which consists of a 28-person panel (25 voting members and three alternates), will now consider 15 candidates in all -- the 13 former players as well as a coach and contributor nominee -- in the coming weeks for the Hall's Class of 2027 at an annual meeting. At the final selection meeting, the committee will reduce the list of candidates from 15 to 10 to seven. Selectors then may vote for six of the seven. Any candidate receiving 80% approval would be elected to the Hall's Class of 2027. An enshrinement class could have anywhere between three and seven members, with the most likely class size being four or five. The Hall's Class of 2027 will be announced Feb. 13, during the \"NFL Honors'' show in Los Angeles and enshrined Aug. 7 in Canton, Ohio. It was announced last month that New England Patriots owner Robert Kraft and former Patriots head coach Bill Belichick advanced to the final round of voting as the contributor and coach nominees, respectively. Roethlisberger played 18 seasons for the Pittsburgh Steelers , where he was a two-time Super Bowl champion and a six-time Pro Bowl selection. Peterson, who played for six teams after a decade with the Minnesota Vikings and is the league's fifth all-time leading rusher (14,918 yards), was a seven-time Pro Bowl selection and the league MVP in 2012, when he rushed for 2,097 yards, only eight short of the single-season record. Gronkowski, a four-time Super Bowl winner during New England's championship runs, was a five-time Pro Bowl selection in his 11 seasons, a first-team All-Pro four times and selected to the 2010s All-Decade team. Sherman starred for the Seattle Seahawks ' \"Legion of Boom\" secondary that powered the team to a victory in Super Bowl XLVIII after a season in which he led the NFL in interceptions with eight. He was a first-team All-Pro three times and a five-time Pro Bowl selection. The other former players who have advanced this year to the final stage of the selection process are: offensive linemen Willie Anderson, Jahri Evans and Marshal Yanda; quarterback Ken Anderson; wide receiver Torry Holt; tight end Jason Witten; safety Darren Woodson; defensive lineman Kevin Williams and outside linebacker Terrell Suggs. Most notable among the former players who did not advance to the final stage of the selection process this time around were Eli Manning, Reggie Wayne and L.C. Greenwood. Greenwood and Wayne have each made it to the final stage of the selection process seven times previously and Manning has made it to the final stage twice previously. Ken Anderson, Willie Anderson, Evans, Holt, Suggs, Williams, Witten, Woodson and Yanda each made it the final round of the selection process last year, but were not selected for the Hall's Class of '26. Under the revamped guidelines of the Hall's selection process, announced earlier this year, there is no longer a \"seniors'' category or a \"modern-era'' category for players. All former players from all eras are considered, and voted upon, together.",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-29T20:07:34Z",
+   "type": "Eticket",
+   "headline": "Live tracking 2026 NFL playoff picture post-Week 16: Bracket, seeds, draft order",
+   "description": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+   "byline": null,
+   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+   "story_id": "50725352"
+  },
+  {
+   "published": "2026-12-29T15:52:36Z",
+   "type": "Story",
+   "headline": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
+   "description": "How does every NFL team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
+   "byline": "NFL Nation",
+   "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
+   "story_id": "50902208",
+   "story": {
+    "headline": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
+    "byline": "NFL Nation",
+    "published": "2026-12-29T15:52:36Z",
+    "text": "The Week 16 slate featured plenty of exciting results, and a few rookies played key roles in getting their team the win. On Christmas Day, Bears safety Dillon Thieneman snagged his fifth interception of the season in a narrow win over the Packers . On Saturday, Commanders linebacker Sonny Styles helped create two turnovers to defeat the Vikings . And on Sunday, Raiders quarterback Fernando Mendoza connected with tight end Brock Bowers on a late fourth-and-2 to put away the Titans . In addition to our 1-32 ranking, we asked our NFL Nation reporters to pick the Rookie of the Year from each team, including the aforementioned players who had a strong Week 16. To form the 1-32 list, our panel of more than a dozen NFL analysts evaluates how all 32 teams stack up against one another. Here are some highlights from this week's rankings: After an upset loss to the Patriots last Monday caused Kansas City to fall to No. 8 in our rankings, the Chiefs climbed two spots with a 20-9 win over the 49ers . Kansas City held running back Christian McCaffrey to his fewest rushing yards in a game with the 49ers (20). The Chiefs kept San Francisco out of the end zone on two straight drives that advanced past the 5-yard line to help give the top-ranked 49ers only their second loss of the season. The Vikings were at No. 5 in our rankings before Week 15, but back-to-back losses have dropped them to No. 10. Quarterback Kirk Cousins hasn't brought the stability the team expected when it acquired him in a midseason trade , recording a minus-0.14 EPA per dropback since arriving in Minnesota, per NFL Next Gen Stats. That's worse than what Kyler Murray (minus-0.10) had in his six appearances for the team this season. New Orleans looks like a different team recently, scoring 30-plus points in three straight games for the first time since 2020, per ESPN Research. That has pushed the Saints up to No. 25 in our rankings. The common denominator from those past three games has been quarterback Spencer Rattler , who was named starter after Tyler Shough injured his throwing shoulder in Week 13. Rattler's Total QBR since Week 14 (67.7) ranks ninth highest in the NFL. Let's get into the full list, starting with the same team as last week . Jump to a team: ARI | ATL | BAL | BUF | CAR | CHI | CIN CLE | DAL | DEN | DET | GB | HOU | IND JAX | KC | LAC | LAR | LV | MIA | MIN NE | NO | NYG | NYJ | PHI | PIT | SF SEA | TB | TEN | WSH 1. San Francisco 49ers (13-2) Week 16 result: Lost to the Chiefs 20-9 Week 16 ranking: 1 Rookie of the year: RB Kaelon Black (Round 3, No. 90 overall) There's a case for fifth-round linebacker Jaden Dugger , but Black's impact goes beyond his 490 rushing yards and four rushing scores (both second among rookies). He has finally given the Niners a trusted option beyond starter Christian McCaffrey , allowing them to keep McCaffrey fresh and ready for the postseason. Black has the upside to become the team's eventual starter. For now, he has been a key part in a rushing attack that has revitalized itself after a disappointing 2025 season. -- Nick Wagoner 2. Buffalo Bills (13-2) Week 16 result: Beat the Broncos 24-20 Week 16 ranking: 2 Rookie of the year: CB Davison Igbinosun (Round 2, No. 62 overall) The Bills' secondary has been a problem this season, but it's easy to see why Igbinosun could be a cornerstone player for the future. His 17 pass breakups rank fourth in the NFL, and his two interceptions lead all Bills defensive backs. Igbinosun's teammates and c",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2026-12-29T11:43:03Z",
+   "type": "Story",
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
+   "description": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "story_id": "49794361"
+  },
+  {
+   "published": "2026-12-29T00:22:52Z",
+   "type": "Story",
+   "headline": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
+   "description": "NFL players set the tone in Week 16 by arriving in style.",
+   "byline": "Cameron Wolfe",
+   "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+   "story_id": "50875482"
+  },
+  {
+   "published": "2026-12-29T15:18:17Z",
+   "type": "Story",
+   "headline": "Week 17 odds for every game: Bears early favorites over Lions",
+   "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
+   "byline": "ESPN",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
+   "story_id": "50901579"
+  },
+  {
+   "published": "2026-12-28T21:47:25Z",
+   "type": "Story",
+   "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+   "description": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+   "byline": "Anthony Gharib",
+   "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+   "story_id": "50860890"
+  }
+ ],
+ "league_news": [
+  {
+   "published": "2026-12-30T11:44:15Z",
+   "type": "Story",
+   "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
+   "description": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+   "byline": "Jeremy Fowler and Dan Graziano",
+   "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+   "story_id": "50909936"
+  },
+  {
+   "published": "2026-12-30T11:00:00Z",
+   "type": "Story",
+   "headline": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
+   "description": "Cousins' bad plays at critical times means the Vikings are searching for answers as the postseason nears.",
+   "byline": "Kevin Seifert",
+   "url": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
+   "story_id": "50914950"
+  },
+  {
+   "published": "2026-12-30T11:00:03Z",
+   "type": "Story",
+   "headline": "Why the Cowboys' offense isn't as good as you might think",
+   "description": "Dallas has piled up a lot of offensive stats, but it hasn't come through when needed most.",
+   "byline": "Todd Archer",
+   "url": "https://www.espn.com/nfl/story/_/id/50915244/cowboys-offense-dak-prescott-brian-schottenheimer",
+   "story_id": "50915244"
+  },
+  {
+   "published": "2026-12-30T07:35:16Z",
+   "type": "Story",
+   "headline": "Will the New York Jets be able to hold onto Enagbare in the NFL offseason?",
+   "description": "The New York Jets may be out of postseason contention, but Kingsley Enagbare's stock is only going up after a huge performance in a comfortable win over the New England Patriots.",
+   "byline": "Leonard Solms",
+   "url": "https://www.espn.com/espn/story/_/id/50918147/kingsley-enagbare-nfl-week-16-jaxon-smith-njigba-history",
+   "story_id": "50918147"
+  },
+  {
+   "published": "2026-12-30T00:04:56Z",
+   "type": "Story",
+   "headline": "5 ways Aaron Glenn has flipped the Jets' narrative, including one about his job security",
+   "description": "The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger.",
+   "byline": "Rich Cimini",
+   "url": "https://www.espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
+   "story_id": "50913417"
+  },
+  {
+   "published": "2026-12-29T23:25:50Z",
+   "type": "Media",
+   "headline": "Cockcroft: Make sure you start DeMarcco Hellams in Week 17",
+   "description": "Cockcroft: Make sure you start DeMarcco Hellams in Week 17",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50914130/make-sure-start-demarcco-hellams-week-17",
+   "story_id": "50914130"
+  },
+  {
+   "published": "2026-12-29T23:23:21Z",
+   "type": "Media",
+   "headline": "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals",
+   "description": "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50914114/the-ashton-jeanty-fantasy-upside-week-17-vs-cardinals",
+   "story_id": "50914114"
+  },
+  {
+   "published": "2026-12-29T23:15:03Z",
+   "type": "Media",
+   "headline": "Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17",
+   "description": "Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50913980/why-cockcroft-encouraging-fantasy-managers-take-raiders-defense-week-17",
+   "story_id": "50913980"
+  },
+  {
+   "published": "2026-12-30T00:45:23Z",
+   "type": "Story",
+   "headline": "Chiefs second-year DE Ashton Gillotte records two sacks, forced fumble vs. 49ers",
+   "description": "If Kansas City wants to continue leaning on its defense in the playoffs, Ashton Gillotte will need to continue his stellar play.",
+   "byline": "Nate Taylor",
+   "url": "https://www.espn.com/nfl/story/_/id/50913760/chiefs-defense-gillotte-stars-sacks-win-49ers",
+   "story_id": "50913760"
+  },
+  {
+   "published": "2026-12-29T23:47:19Z",
+   "type": "HeadlineNews",
+   "headline": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
+   "description": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
+   "byline": null,
+   "url": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
+   "story_id": "50913905"
+  },
+  {
+   "published": "2026-12-30T05:50:00Z",
+   "type": "HeadlineNews",
+   "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+   "description": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\"",
+   "byline": "Courtney Cronin",
+   "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+   "story_id": "50913686"
+  },
+  {
+   "published": "2026-12-30T00:14:30Z",
+   "type": "Story",
+   "headline": "Jacory Croskey-Merritt has given Commanders' run game a needed spark",
+   "description": "With a host of receivers down, Jacory Croskey-Merritt and the Washington run game are beginning to step up.",
+   "byline": "John Keim",
+   "url": "https://www.espn.com/nfl/story/_/id/50912702/croskey-merritt-commanders-rush-jags-playoffs-nfc-east",
+   "story_id": "50912702"
+  },
+  {
+   "published": "2026-12-30T11:16:35Z",
+   "type": "HeadlineNews",
+   "headline": "Miami QB Darian Mensah, projected top-10 pick, weighing 5th season vs. NFL draft",
+   "description": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
+   "byline": "Andrea Adelson",
+   "url": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
+   "story_id": "50913354"
+  },
+  {
+   "published": "2026-12-29T21:55:22Z",
+   "type": "Media",
+   "headline": "Ian Rapoport: Giants haven't ruled out Jaxson Dart's return for the playoffs",
+   "description": "Ian Rapoport: Giants haven't ruled out Jaxson Dart's return for the playoffs",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50913010/giants-ruled-jaxson-dart-return-playoffs",
+   "story_id": "50913010"
+  },
+  {
+   "published": "2026-12-29T21:41:58Z",
+   "type": "HeadlineNews",
+   "headline": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
+   "description": "Former All-Pro linebacker Matt Milano has signed with the Bears on their practice squad, a source told ESPN's Adam Schefter on Tuesday.",
+   "byline": null,
+   "url": "https://www.espn.com/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad",
+   "story_id": "50912996"
+  },
+  {
+   "published": "2026-12-29T21:33:05Z",
+   "type": "Story",
+   "headline": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "description": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
+   "byline": "Doug Greenberg",
+   "url": "https://www.espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach",
+   "story_id": "48476156"
+  },
+  {
+   "published": "2026-12-29T20:57:24Z",
+   "type": "Story",
+   "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+   "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+   "byline": "Doug Greenberg",
+   "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+   "story_id": "47809892"
+  },
+  {
+   "published": "2026-12-29T20:04:31Z",
+   "type": "Story",
+   "headline": "2026 expected fantasy points against (xFPA) by position",
+   "description": "Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
+   "story_id": "49869463"
+  },
+  {
+   "published": "2026-12-29T20:01:21Z",
+   "type": "Story",
+   "headline": "Gibbs, Hubbard among most common players on rosters of fantasy football finalists",
+   "description": "Tristan H. Cockcroft highlights the players found on the highest percentage of teams in ESPN Fantasy championships.",
+   "byline": "Tristan H. Cockcroft",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team",
+   "story_id": "50911352"
+  },
+  {
+   "published": "2026-12-29T20:00:06Z",
+   "type": "Story",
+   "headline": "Expected fantasy points (xFP): 2026 leaderboard for TEs",
+   "description": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/49869668/2026-fantasy-football-expected-fantasy-points-xfp-te",
+   "story_id": "49869668"
+  },
+  {
+   "published": "2026-12-29T19:59:04Z",
+   "type": "Story",
+   "headline": "Expected fantasy points (xFP): 2026 leaderboard for WRs",
+   "description": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/49869659/fantasy-football-2026-expected-fantasy-points-xfp-wr",
+   "story_id": "49869659"
+  },
+  {
+   "published": "2026-12-29T20:04:54Z",
+   "type": "Story",
+   "headline": "Expected fantasy points (xFP): 2026 leaderboard for QBs",
+   "description": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/49869566/2026-fantasy-football-expected-fantasy-points-xfp-qb",
+   "story_id": "49869566"
+  },
+  {
+   "published": "2026-12-29T19:56:38Z",
+   "type": "Story",
+   "headline": "Fantasy football consistency ratings: 2024 to 2026",
+   "description": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
+   "byline": "Tristan H. Cockcroft",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
+   "story_id": "49954186"
+  },
+  {
+   "published": "2026-12-29T20:04:49Z",
+   "type": "Story",
+   "headline": "Expected fantasy points (xFP): 2026 leaderboard for RBs",
+   "description": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/49869631/2026-fantasy-football-expected-fantasy-points-xfp-rb",
+   "story_id": "49869631"
+  },
+  {
+   "published": "2026-12-29T19:54:17Z",
+   "type": "Story",
+   "headline": "NFL expected touchdown (xTD) leaderboard for 2026",
+   "description": "Opportunity-adjusted TD leaders tell you not only who's scoring but who's getting the opportunities to score.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/49869194/2026-fantasy-football-rankings-nfl-expected-td-opportunity-xtd",
+   "story_id": "49869194"
+  },
+  {
+   "published": "2026-12-29T19:49:26Z",
+   "type": "Story",
+   "headline": "Fantasy football consistency ratings for 2026",
+   "description": "The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026.",
+   "byline": "Tristan H. Cockcroft",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50119375/2026-fantasy-football-rankings-start-sit",
+   "story_id": "50119375"
+  },
+  {
+   "published": "2026-12-29T19:55:23Z",
+   "type": "Story",
+   "headline": "Fantasy football 2026 defensive depth charts",
+   "description": "Your guide to each NFL team's most valuable fantasy defensive players for the 2026 season.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/47879765/fantasy-football-2026-defensive-depth-charts",
+   "story_id": "47879765"
+  },
+  {
+   "published": "2026-12-29T19:55:15Z",
+   "type": "Story",
+   "headline": "Fantasy football 2026 offensive depth charts",
+   "description": "Your guide to each NFL team's most valuable offensive players from a fantasy standpoint for the 2026 season.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/47879613/fantasy-football-2026-offensive-depth-charts",
+   "story_id": "47879613"
+  },
+  {
+   "published": "2026-12-29T20:03:19Z",
+   "type": "Story",
+   "headline": "Fantasy football Knockout league: Advice for the final showdown",
+   "description": "Breaking down the most common players on eliminated teams and highlighting which big-name players to add for Week 17.",
+   "byline": "Tristan H. Cockcroft",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50911515/fantasy-football-knockout-league-pickups-week-17-nfl",
+   "story_id": "50911515"
+  },
+  {
+   "published": "2026-12-29T19:25:40Z",
+   "type": "Story",
+   "headline": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings",
+   "description": "Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
+   "byline": "Mike Clay",
+   "url": "https://www.espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
+   "story_id": "50117108"
+  }
+ ]
+}
