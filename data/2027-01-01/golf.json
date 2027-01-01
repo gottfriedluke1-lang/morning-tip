@@ -1,0 +1,21 @@
+{
+ "news": [
+  {
+   "published": "2026-12-31T14:14:18Z",
+   "type": "Media",
+   "headline": "The biggest sports moments of 2026",
+   "description": "The biggest sports moments of 2026 ",
+   "byline": null,
+   "url": "https://www.espn.com/video/clip/_/id/50923168/the-biggest-sports-moments-2026",
+   "story_id": "50923168"
+  }
+ ],
+ "events": [
+  {
+   "name": "The American Express",
+   "date": "2027-01-21T05:00Z",
+   "status": null,
+   "leaders": []
+  }
+ ]
+}
