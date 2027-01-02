@@ -1,0 +1,892 @@
+{
+ "schedule": {
+  "record": "19-14-7",
+  "last": [
+   {
+    "date": "2026-12-11T00:00Z",
+    "id": "401892899",
+    "name": "Calgary Flames at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "CGY",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2026-12-12T00:00Z",
+    "id": "401892907",
+    "name": "New York Islanders at Carolina Hurricanes",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "CAR",
+      "home": true,
+      "score": "3",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "CARNHL"
+    ]
+   },
+   {
+    "date": "2026-12-16T02:00Z",
+    "id": "401892940",
+    "name": "New York Islanders at Utah Mammoth",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "UTA",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Utah 16",
+     "Mammoth+"
+    ]
+   },
+   {
+    "date": "2026-12-17T02:00Z",
+    "id": "401892943",
+    "name": "New York Islanders at Colorado Avalanche",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "COL",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Altitude Sports",
+     "KTVD-TV (My20)",
+     "KUSA-TV (9NEWS)"
+    ]
+   },
+   {
+    "date": "2026-12-19T03:00Z",
+    "id": "401892960",
+    "name": "New York Islanders at Vegas Golden Knights",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "VGK",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "3",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "Scripps Sports"
+    ]
+   },
+   {
+    "date": "2026-12-21T00:00Z",
+    "id": "401892975",
+    "name": "New York Rangers at New York Islanders",
+    "status": "Final/OT",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "4",
+      "winner": true
+     },
+     {
+      "abbr": "NYR",
+      "home": false,
+      "score": "3",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG",
+     "MSG2"
+    ]
+   },
+   {
+    "date": "2026-12-23T00:00Z",
+    "id": "401892984",
+    "name": "Boston Bruins at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "BOS",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   },
+   {
+    "date": "2026-12-27T00:00Z",
+    "id": "401892995",
+    "name": "New York Islanders at Boston Bruins",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "BOS",
+      "home": true,
+      "score": "5",
+      "winner": true
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": "2",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "NESN"
+    ]
+   },
+   {
+    "date": "2026-12-28T00:00Z",
+    "id": "401893010",
+    "name": "Ottawa Senators at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": true
+     },
+     {
+      "abbr": "OTT",
+      "home": false,
+      "score": "1",
+      "winner": false
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSG2"
+    ]
+   },
+   {
+    "date": "2026-12-30T21:00Z",
+    "id": "401893030",
+    "name": "Washington Capitals at New York Islanders",
+    "status": "Final",
+    "teams": [
+     {
+      "abbr": "NYI",
+      "home": true,
+      "score": "2",
+      "winner": false
+     },
+     {
+      "abbr": "WSH",
+      "home": false,
+      "score": "4",
+      "winner": true
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   }
+  ],
+  "next": [
+   {
+    "date": "2027-01-03T03:00Z",
+    "id": "401893060",
+    "name": "New York Islanders at Seattle Kraken",
+    "status": "1/2 - 10:00 PM EST",
+    "teams": [
+     {
+      "abbr": "SEA",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN",
+     "KONG",
+     "Prime Video (Local)"
+    ]
+   },
+   {
+    "date": "2027-01-06T02:00Z",
+    "id": "401893079",
+    "name": "New York Islanders at Vancouver Canucks",
+    "status": "1/5 - 9:00 PM EST",
+    "teams": [
+     {
+      "abbr": "VAN",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2027-01-08T01:00Z",
+    "id": "401893092",
+    "name": "New York Islanders at Calgary Flames",
+    "status": "1/7 - 8:00 PM EST",
+    "teams": [
+     {
+      "abbr": "CGY",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   },
+   {
+    "date": "2027-01-09T20:30Z",
+    "id": "401893103",
+    "name": "New York Islanders at Edmonton Oilers",
+    "status": "1/9 - 3:30 PM EST",
+    "teams": [
+     {
+      "abbr": "EDM",
+      "home": true,
+      "score": null,
+      "winner": null
+     },
+     {
+      "abbr": "NYI",
+      "home": false,
+      "score": null,
+      "winner": null
+     }
+    ],
+    "tv": [
+     "ESPN+",
+     "MSGSN"
+    ]
+   }
+  ]
+ },
+ "recent": [],
+ "news": [
+  {
+   "published": "2027-01-02T01:49:21Z",
+   "type": "Story",
+   "headline": "Medal-round predictions, top players for the 2027 World Junior Championship",
+   "description": "As the knockout round begins, here are the keys to each quarterfinal and picks for who makes the podium.",
+   "byline": "Rachel Kryshak",
+   "url": "https://www.espn.com/nhl/story/_/id/50941633/2027-iihf-world-junior-championship-top-teams-players-medals-predictions-picks",
+   "story_id": "50941633",
+   "story": {
+    "headline": "Medal-round predictions, top players for the 2027 World Junior Championship",
+    "byline": "Rachel Kryshak",
+    "published": "2027-01-02T01:49:21Z",
+    "text": "The preliminary round of the IIHF World Junior Championship is in the books, and the host country can exhale, for now. Canada went 4-0-0-0, outscored its opponents 27-6 and capped the tournament with a 5-1 statement win over Czechia on New Year's Eve. The United States also escaped unbeaten and looks confident heading into the medal round. The quarterfinals are Saturday. Teams are reseeded for the semifinals, with the highest remaining seed drawing the lowest based on group placement, points and goal differential. Given the unpredictability of the quarterfinals in the past, at least one upset seems likely. Here's how I see each quarterfinal playing out, including key players for each country, along with my predictions on who wins the tournament. Keys to the quarterfinals Finland vs. Switzerland 1 p.m. ET | Red Deer Never count out the Finns, not that anyone should be tempted this year. Oscar Hemming leads the tournament with 10 points, Matias Vanhanen has nine and Oliver Suvanto has seven, including four goals. That's 26 points from one line. Hemming missed last year's event over a contract dispute and has played like he is making up for lost time, driving the net and winning battles as a true power forward. The goaltending was the question coming in, and a .901 team save percentage with a good penalty kill has been more than enough thus far. If Finland's top line continues its dominance, there is very little Switzerland can do to stop the group. Switzerland has Jonah Neuenschwander, a likely top-five pick in 2027, who broke out with two goals and an assist in a 7-3 win over Latvia. Lars Steiner is the other threat. The problem is keeping the puck out: The Swiss goaltending has struggled in the tournament, and they've given up a power-play goal on one of every three opportunities. Matia Nico Birchler, who has both Swiss wins and an .893 save percentage, is the better bet to start, and needs to be ready for a 40-plus shot workload. If Neuenschwander takes over, and Birchler catches lightning in a bottle with a .920 save percentage outing, the Swiss have a chance. Finland's top line makes that unlikely, and frankly, Finland looks like a team that should be taken seriously for gold. Czechia vs. Sweden 3:30 p.m. ET | Edmonton This is the game of the quarterfinals: a rematch of last year's gold medal game, which Sweden won 4-2. Czechia looked every bit a contender for three games in this tournament before Canada outshot them 53-23, and it took 48 saves from Michal Oršulák to keep that score at 5-1. Vojtěch Čihař and Vít Záhejský each have seven points, Václav Nestrašil has four goals and Petr Tomek was arguably their best player against Canada. Special teams is usually a difference-maker in this tournament, and Czechia's penalty kill has been elite. Adam Novotny has struggled to find his game in the tournament, and Czechia needs him to find his goal-scoring form if they are going to be a threat in the medal round. Sweden is 2-2 and has been outscored 14-11. There were real positives against the Americans, including 48 shots, but Love Härenstam was pulled after allowing five goals on 20 shots. It's reasonable to expect he would rebound if given the opportunity. Eddie Genborg has five points, and Sascha Boumedienne can take over a game from the back end, which is to say, write off the Swedes at your own risk. If Härenstam looks like the goalie who went 6-0-0 last year, Sweden likely wins a tight one. Czechia has been the steadier team, and fiv",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2027-01-01T12:00:19Z",
+   "type": "Story",
+   "headline": "NHL Power Rankings: The top January game for all 32 teams",
+   "description": "Here are the games to circle on your calendar for the coming month. Plus, an updated 1-32 list.",
+   "byline": "ESPN Staff",
+   "url": "https://www.espn.com/nhl/story/_/id/50931920/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
+   "story_id": "50931920",
+   "story": {
+    "headline": "NHL Power Rankings: The top January game for all 32 teams",
+    "byline": "ESPN Staff",
+    "published": "2027-01-01T12:00:19Z",
+    "text": "With the start of a new month, the top Stanley Cup contenders have started to separate themselves from the pack. That starts with our No. 1 team -- again -- in the Carolina Hurricanes . Though their hold on the top spot remains, there was much upheaval in the rest of the rankings. In addition to the results of our new poll, this week we are also taking a look at the top game for each team in the month of January. How we rank: A panel of ESPN hockey commentators, analysts, reporters and editors sends a 1-32 poll based on the games through Wednesday. Those ballots are combined to come up with the rankings you see below. Note: Previous ranking for each team refers to the previous edition, published Dec. 11 . Points percentages are through the games of Dec. 31. 1. Carolina Hurricanes Previous ranking: 1 Points percentage: 81.25% Jan. 17 vs. the Golden Knights: This exercise is difficult for some teams. Others just won the Stanley Cup in 2026 and will have a rematch against the team they beat in that series this month. Next! Next seven days: vs. NSH (Jan. 2), vs. STL (Jan. 5), vs. PIT (Jan. 7) 2. Edmonton Oilers Previous ranking: 5 Points percentage: 73.81% Jan. 7 vs. the Panthers: For a pair of teams that are in opposite conferences -- and on opposite corners of the continent -- there is a lot of juice for Panthers-Oilers games, a result of two straight Stanley Cup Finals (both won by Florida). Next seven days: @ DET (Jan. 2), @ PIT (Jan. 3), @ NSH (Jan. 5), vs. FLA (Jan. 7) 3. Minnesota Wild Previous ranking: 3 Points percentage: 69.51% Jan. 7 at the Golden Knights: This is the final matchup of the regular season between these two likely playoff-bound clubs -- before perhaps a rematch in the conference finals? Minnesota has won the first two this season, by the way. Next seven days: @ PIT (Jan. 1), vs. STL (Jan. 2), @ ANA (Jan. 5), @ VGK (Jan. 7) 4. Colorado Avalanche Previous ranking: 4 Points percentage: 65.38% Jan. 22 at the Stars, Jan. 24 vs. the Stars: Honorable mention to the similar home-and-home series they'll play against Vegas earlier in the month, but such a duo of games means a lot more when it's a divisional rivalry with both clubs fighting for playoff positioning. Next seven days: @ VGK (Jan. 2), vs. VGK (Jan. 4), vs. OTT (Jan. 6) 5. Ottawa Senators Previous ranking: 6 Points percentage: 67.07% Jan. 18 at the Panthers: There's no question that the Senators are for real given what they've done so far. But the Panthers are right on their heels for the Atlantic Division crown ... and there's also the whole \"playing against former captain Brady Tkachuk \" angle. Next seven days: @ WSH (Jan. 2), @ UTA (Jan. 5), @ COL (Jan. 6) 6. New Jersey Devils Previous ranking: 2 Points percentage: 65.85% Jan. 28 at the Oilers: This matchup late in the month against one of the titans of the West also serves as the opening tilt of a seven-game trip for New Jersey. Next seven days: @ ANA (Jan. 1), @ LA (Jan. 2), @ SJ (Jan. 4), vs. CBJ (Jan. 7) 7. Florida Panthers Previous ranking: 9 Points percentage: 66.25% Jan. 21 vs. the Hurricanes: There's a lot of hockey to be played between now and the Eastern Conference finals, but it would not be shocking to see these two teams squaring off in the penultimate round of the 2027 Stanley Cup playoffs. Next seven days: @ NSH (Jan. 1), vs. MTL (Jan. 2), @ CGY (Jan. 5), @ EDM (Jan. 7) 8. Vegas Golden Knights Previous ranking: 7 Points percentage: 63.10% Jan. 20 vs. the Oilers: Edmonton has been keeping Vegas at ",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2027-01-01T11:55:43Z",
+   "type": "Story",
+   "headline": "NHL Tonight: What to watch in the first five games of 2027",
+   "description": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+   "byline": "ESPN staff",
+   "url": "https://www.espn.com/nhl/story/_/id/50930824/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+   "story_id": "50930824",
+   "story": {
+    "headline": "NHL Tonight: What to watch in the first five games of 2027",
+    "byline": "ESPN staff",
+    "published": "2027-01-01T11:55:43Z",
+    "text": "The NHL closed out the 2026 calendar year with eight games on Dec. 31, and the first day of 2027 includes five matchups. As a quirk of the schedule, all five are of the interconference variety -- of varying likelihood of being the eventual Stanley Cup Final pairing. Read on for a look at what you need to know for each game, including betting information and broadcast details. Odds are provided by DraftKings and subject to change. Florida Panthers at Nashville Predators 2 p.m. ET (ESPN+) | FLA -120, O/U: 6.5 Of the five matchups, these teams are the most likely to make noise in the 2027 postseason. As play begins Friday, the Panthers are in second place in the Atlantic Division with 53 points through 40 games, including a 7-1-2 record in their past 10 games. The Predators are third in the Central with 51 points through 40 games, with a 6-2-2 mark in their past 10. If this matchup looks a bit familiar, that's no coincidence; the Panthers won 3-2 in overtime Monday in Sunrise. Matthew Tkachuk leads the Cats in scoring this season (11 goals, 37 assists), and Filip Forsberg remains atop the Preds' leaderboard (15 goals, 29 assists). Boston Bruins at Chicago Blackhawks 3 p.m. ET (ESPN+) | BOS -155, O/U: 6.5 It's an Original Six showdown! And although the two teams are separated by 13 points in the standings, their previous matchup was a close one. The Bruins earned a 5-4 victory in OT in Boston on Halloween, with Elias Lindholm scoring the winning goal. Lindholm is among the key injured Bruins -- joined by Will Borgen , Hampus Lindholm and Nikita Zadorov -- while the Blackhawks will be without Connor Bedard , and potentially Patrick Kane and Bowen Byram as well. A recent 3-7-0 stretch has dropped the Bruins out of the playoff picture, as they are three points back of the Sabres and Lightning for the wild-card positions. The Blackhawks are closer to the bottom than the playoffs, as they are 10 points up on the Canucks but 18 behind the second Western wild-card spot. New Jersey Devils at Anaheim Ducks 4 p.m. ET (ESPN+) | NJ -148, O/U: 6.5 Most teams hit a slump at one point or another, and the Devils are definitely mired in one heading into this game. The pucks aren't going in, as they've scored two or fewer goals in seven of their past eight games (losing all but one of them). But perhaps there is a light at the end of the tunnel in Orange County, California? The Ducks have given up 3.63 goals per game this season, which is the third most, behind only the Blackhawks and Canucks. Despite the losing streak, the Devils remain in second place in the Metro Division heading into Friday with 54 points in 41 games. Anaheim is four points back of San Jose for the Pacific's No. 3 seed, with 41 points in 41 games. As always, keep your eyes on New Jersey's Jack Hughes (18 goals, 34 assists) and Anaheim's Cutter Gauthier (32 goals, 15 assists). Philadelphia Flyers at San Jose Sharks 4 p.m. ET (ESPN+) | SJ -118, O/U: 6.5 The Flyers' Western road trip has not gotten off to the greatest start, as they lost at the Blackhawks and the Kraken before they begin a tour of California. They are still within 10 points of a playoff spot in the East, but they need to start stringing together some Ws. Meanwhile, the Sharks dropped their last game 5-1 to the Flames but remain in the third spot in the Pacific as play begins Friday. The young star for each team has not done particularly well against this particular opponent: Macklin Celebrini has only one point in four care",
+    "embedded_posts": []
+   }
+  },
+  {
+   "published": "2027-01-01T09:11:36Z",
+   "type": "Preview",
+   "headline": "Kraken face the Islanders in a non-conference matchup",
+   "description": "New York Islanders (19-14-7, in the Metropolitan Division) vs. Seattle Kraken (16-15-7, in the Pacific Division)",
+   "byline": null,
+   "url": "http://www.espn.com/nhl/preview?gameId=401893060",
+   "story_id": null
+  },
+  {
+   "published": "2026-12-31T19:57:01Z",
+   "type": "Story",
+   "headline": "Nikita Kucherov matchmaker: 8 possible trades for the reigning NHL MVP",
+   "description": "Tampa Bay has suspended its star winger until it can trade him. Here's what a deal could look like.",
+   "byline": "Ryan Clark and Greg Wyshynski",
+   "url": "https://www.espn.com/nhl/story/_/id/50928947/nhl-2026-27-nikita-kucherov-trade-teams-lightning-prospects-draft-picks-rumors-buzz",
+   "story_id": "50928947",
+   "story": {
+    "headline": "Nikita Kucherov matchmaker: 8 possible trades for the reigning NHL MVP",
+    "byline": "Ryan Clark and Greg Wyshynski",
+    "published": "2026-12-31T19:57:01Z",
+    "text": "Tampa Bay Lightning star Nikita Kucherov -- the reigning Hart Trophy winner as NHL MVP -- asked for a trade in late October, a development that shocked the hockey world. It appeared that player and team would be able to coexist for the remainder of the season (and into the playoffs), especially as Kucherov once again led the team in scoring. But on Wednesday, the Lightning suspended Kucherov indefinitely until they could facilitate a trade. On Thursday, ESPN's Emily Kaplan reported that Kucherov is comfortable sitting out the season , if necessary, and is looking at being a short-erm solution in any trade destination. But in the wake of the news, 31 NHL fanbases went into overdrive figuring out how their favorite team could land the future Hall of Famer. The short answer is that most teams would be interested in Kucherov, although some wouldn't be able to make it work from a salary cap perspective -- and others aren't at the point in their contention cycle where mortgaging the future to add a player like him makes sense. Also, Kucherov has a modified no-trade clause with a 10-team list. That clause would need to be waived if a team is not on that list. Below, ESPN reporters Ryan S. Clark and Greg Wyshynski identified eight teams that could present particularly compelling packages to Lightning GM Julien BriseBois. But first, what is Tampa Bay's strategy here, based on recent blockbuster trades involving star players? Jump to a deal: CAR | DAL | MTL NSH | NYI | NYR | UTA | VGK Inside the Lightning's strategy -- and what they can expect in return In the short term, the Lightning are pushing for what would be a 10th consecutive playoff berth, including Stanley Cup titles in 2020 and 2021 . They came into the final day of 2026 in the first wild-card position in the East, two points back of third-place Montreal in the Atlantic Division. As for the long term, the Lightning want to do more than just reach the playoffs, as they're seeking to win the fourth Stanley Cup in franchise history with a core led by John Carlson , Erik Cernak , Anthony Cirelli , Jake Guentzel , Brandon Hagel , Victor Hedman , Ryan McDonagh , Brayden Point and Andrei Vasilevskiy . BriseBois said at the time of the initial trade request that the Lightning \"unequivocally have no intention of trading Nikita,\" only to then state Wednesday that Kucherov's behavior \"has fallen short of the standards our organization has established.\" This comes after Kucherov had a bizarre exchange with Lightning coach Jon Cooper on Tuesday during the team's 5-4 shootout loss to the Predators. Here's the thing about Hart Trophy winners. They don't come cheap. The NHL has already seen one trade this season involving a Hart Trophy winner when Connor Hellebuyck was dealt to the New Jersey Devils . In exchange for Hellebuyck, the Winnipeg Jets received forwards Dawson Mercer and Nick Bjugstad , goalie Nico Daws , prospect forward Alexander Command , a 2027 seventh-round pick and a 2029 second-round pick. Winnipeg was able to attract quite a bit in return with Hellebuyck entering the third season of a seven-year contract. Tampa Bay is in a different situation with Kucherov nearing the end of his deal before reaching the open market in the summer -- and apparently, a new long-term deal is not guaranteed for his acquiring team. At worst? He's a short-term boost. At best? He is part of a team's plan for the foreseeable future, as the 33-year-old is still performing at a high level. -- Clark 8 potential",
+    "embedded_posts": []
+   }
+  }
+ ],
+ "standings_east": [
+  {
+   "team": "CAR",
+   "div": "M",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 40,
+   "w": 31,
+   "l": 6,
+   "otl": 3,
+   "pts": 65,
+   "pct": 0.812,
+   "rw": 27,
+   "gf": 169,
+   "ga": 88,
+   "l10": "8-2-0",
+   "streak": "W4"
+  },
+  {
+   "team": "OTT",
+   "div": "A",
+   "div_seq": 1,
+   "wc_seq": 0,
+   "gp": 41,
+   "w": 25,
+   "l": 11,
+   "otl": 5,
+   "pts": 55,
+   "pct": 0.671,
+   "rw": 22,
+   "gf": 134,
+   "ga": 111,
+   "l10": "6-2-2",
+   "streak": "W2"
+  },
+  {
+   "team": "FLA",
+   "div": "A",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 41,
+   "w": 24,
+   "l": 11,
+   "otl": 6,
+   "pts": 54,
+   "pct": 0.659,
+   "rw": 19,
+   "gf": 138,
+   "ga": 119,
+   "l10": "6-1-3",
+   "streak": "OT1"
+  },
+  {
+   "team": "NJD",
+   "div": "M",
+   "div_seq": 2,
+   "wc_seq": 0,
+   "gp": 42,
+   "w": 27,
+   "l": 15,
+   "otl": 0,
+   "pts": 54,
+   "pct": 0.643,
+   "rw": 21,
+   "gf": 157,
+   "ga": 123,
+   "l10": "3-7-0",
+   "streak": "L6"
+  },
+  {
+   "team": "MTL",
+   "div": "A",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 42,
+   "w": 21,
+   "l": 13,
+   "otl": 8,
+   "pts": 50,
+   "pct": 0.595,
+   "rw": 13,
+   "gf": 124,
+   "ga": 124,
+   "l10": "6-1-3",
+   "streak": "W1"
+  },
+  {
+   "team": "NYR",
+   "div": "M",
+   "div_seq": 3,
+   "wc_seq": 0,
+   "gp": 41,
+   "w": 22,
+   "l": 16,
+   "otl": 3,
+   "pts": 47,
+   "pct": 0.573,
+   "rw": 21,
+   "gf": 120,
+   "ga": 129,
+   "l10": "7-2-1",
+   "streak": "W4"
+  },
+  {
+   "team": "WSH",
+   "div": "M",
+   "div_seq": 4,
+   "wc_seq": 1,
+   "gp": 38,
+   "w": 23,
+   "l": 15,
+   "otl": 0,
+   "pts": 46,
+   "pct": 0.605,
+   "rw": 21,
+   "gf": 143,
+   "ga": 123,
+   "l10": "8-2-0",
+   "streak": "W5"
+  },
+  {
+   "team": "BUF",
+   "div": "A",
+   "div_seq": 4,
+   "wc_seq": 2,
+   "gp": 40,
+   "w": 20,
+   "l": 14,
+   "otl": 6,
+   "pts": 46,
+   "pct": 0.575,
+   "rw": 14,
+   "gf": 131,
+   "ga": 132,
+   "l10": "7-2-1",
+   "streak": "OT1"
+  },
+  {
+   "team": "TBL",
+   "div": "A",
+   "div_seq": 5,
+   "wc_seq": 3,
+   "gp": 41,
+   "w": 20,
+   "l": 15,
+   "otl": 6,
+   "pts": 46,
+   "pct": 0.561,
+   "rw": 17,
+   "gf": 123,
+   "ga": 130,
+   "l10": "3-5-2",
+   "streak": "L1"
+  },
+  {
+   "team": "NYI",
+   "div": "M",
+   "div_seq": 5,
+   "wc_seq": 4,
+   "gp": 40,
+   "w": 19,
+   "l": 14,
+   "otl": 7,
+   "pts": 45,
+   "pct": 0.562,
+   "rw": 13,
+   "gf": 116,
+   "ga": 116,
+   "l10": "5-4-1",
+   "streak": "L1"
+  },
+  {
+   "team": "BOS",
+   "div": "A",
+   "div_seq": 6,
+   "wc_seq": 5,
+   "gp": 41,
+   "w": 21,
+   "l": 19,
+   "otl": 1,
+   "pts": 43,
+   "pct": 0.524,
+   "rw": 16,
+   "gf": 135,
+   "ga": 129,
+   "l10": "3-7-0",
+   "streak": "L2"
+  },
+  {
+   "team": "CBJ",
+   "div": "M",
+   "div_seq": 6,
+   "wc_seq": 6,
+   "gp": 40,
+   "w": 19,
+   "l": 19,
+   "otl": 2,
+   "pts": 40,
+   "pct": 0.5,
+   "rw": 9,
+   "gf": 115,
+   "ga": 138,
+   "l10": "5-4-1",
+   "streak": "L1"
+  },
+  {
+   "team": "PHI",
+   "div": "M",
+   "div_seq": 7,
+   "wc_seq": 7,
+   "gp": 42,
+   "w": 16,
+   "l": 19,
+   "otl": 7,
+   "pts": 39,
+   "pct": 0.464,
+   "rw": 14,
+   "gf": 112,
+   "ga": 130,
+   "l10": "6-3-1",
+   "streak": "W1"
+  },
+  {
+   "team": "DET",
+   "div": "A",
+   "div_seq": 7,
+   "wc_seq": 8,
+   "gp": 41,
+   "w": 15,
+   "l": 21,
+   "otl": 5,
+   "pts": 35,
+   "pct": 0.427,
+   "rw": 13,
+   "gf": 115,
+   "ga": 130,
+   "l10": "5-4-1",
+   "streak": "L2"
+  },
+  {
+   "team": "PIT",
+   "div": "M",
+   "div_seq": 8,
+   "wc_seq": 9,
+   "gp": 41,
+   "w": 15,
+   "l": 23,
+   "otl": 3,
+   "pts": 33,
+   "pct": 0.402,
+   "rw": 7,
+   "gf": 126,
+   "ga": 153,
+   "l10": "3-6-1",
+   "streak": "L5"
+  },
+  {
+   "team": "TOR",
+   "div": "A",
+   "div_seq": 8,
+   "wc_seq": 10,
+   "gp": 42,
+   "w": 13,
+   "l": 22,
+   "otl": 7,
+   "pts": 33,
+   "pct": 0.393,
+   "rw": 11,
+   "gf": 117,
+   "ga": 141,
+   "l10": "2-6-2",
+   "streak": "L1"
+  }
+ ],
+ "skaters": [
+  {
+   "name": "Matthew Schaefer",
+   "gp": 40,
+   "g": 13,
+   "a": 24,
+   "p": 37,
+   "pm": -3,
+   "ppg": 2,
+   "toi_min": 27.4
+  },
+  {
+   "name": "Bo Horvat",
+   "gp": 35,
+   "g": 13,
+   "a": 16,
+   "p": 29,
+   "pm": -5,
+   "ppg": 5,
+   "toi_min": 20.8
+  },
+  {
+   "name": "Simon Holmstrom",
+   "gp": 40,
+   "g": 13,
+   "a": 13,
+   "p": 26,
+   "pm": 3,
+   "ppg": 2,
+   "toi_min": 18.4
+  },
+  {
+   "name": "Brayden Schenn",
+   "gp": 40,
+   "g": 8,
+   "a": 15,
+   "p": 23,
+   "pm": -4,
+   "ppg": 1,
+   "toi_min": 16.4
+  },
+  {
+   "name": "Victor Eklund",
+   "gp": 40,
+   "g": 9,
+   "a": 9,
+   "p": 18,
+   "pm": 0,
+   "ppg": 2,
+   "toi_min": 14.6
+  },
+  {
+   "name": "Matias Maccelli",
+   "gp": 31,
+   "g": 5,
+   "a": 11,
+   "p": 16,
+   "pm": 0,
+   "ppg": 0,
+   "toi_min": 14.8
+  },
+  {
+   "name": "Emil Heineman",
+   "gp": 40,
+   "g": 6,
+   "a": 10,
+   "p": 16,
+   "pm": 13,
+   "ppg": 1,
+   "toi_min": 15.9
+  },
+  {
+   "name": "Jean-Gabriel Pageau",
+   "gp": 37,
+   "g": 5,
+   "a": 10,
+   "p": 15,
+   "pm": -1,
+   "ppg": 0,
+   "toi_min": 15.6
+  },
+  {
+   "name": "Mathew Barzal",
+   "gp": 22,
+   "g": 4,
+   "a": 10,
+   "p": 14,
+   "pm": -1,
+   "ppg": 1,
+   "toi_min": 18.3
+  },
+  {
+   "name": "Ondrej Palat",
+   "gp": 40,
+   "g": 5,
+   "a": 7,
+   "p": 12,
+   "pm": -6,
+   "ppg": 0,
+   "toi_min": 13.4
+  },
+  {
+   "name": "Anthony Duclair",
+   "gp": 26,
+   "g": 7,
+   "a": 4,
+   "p": 11,
+   "pm": -9,
+   "ppg": 1,
+   "toi_min": 13.2
+  },
+  {
+   "name": "Tony DeAngelo",
+   "gp": 34,
+   "g": 3,
+   "a": 7,
+   "p": 10,
+   "pm": -9,
+   "ppg": 0,
+   "toi_min": 18.4
+  },
+  {
+   "name": "Logan Stanley",
+   "gp": 37,
+   "g": 1,
+   "a": 9,
+   "p": 10,
+   "pm": 4,
+   "ppg": 0,
+   "toi_min": 21.1
+  },
+  {
+   "name": "Kyle Palmieri",
+   "gp": 23,
+   "g": 4,
+   "a": 5,
+   "p": 9,
+   "pm": 2,
+   "ppg": 0,
+   "toi_min": 16.1
+  },
+  {
+   "name": "Casey Cizikas",
+   "gp": 40,
+   "g": 2,
+   "a": 6,
+   "p": 8,
+   "pm": 8,
+   "ppg": 0,
+   "toi_min": 12.3
+  },
+  {
+   "name": "Matthew Kessel",
+   "gp": 28,
+   "g": 1,
+   "a": 7,
+   "p": 8,
+   "pm": 2,
+   "ppg": 0,
+   "toi_min": 14.6
+  }
+ ],
+ "goalies": [
+  {
+   "name": "Semyon Varlamov",
+   "gp": 16,
+   "rec": "5-5-4",
+   "sv": 0.896,
+   "gaa": 2.89
+  },
+  {
+   "name": "Ilya Sorokin",
+   "gp": 27,
+   "rec": "14-9-3",
+   "sv": 0.918,
+   "gaa": 2.44
+  },
+  {
+   "name": "Joshua Kotai",
+   "gp": 1,
+   "rec": "0-0-0",
+   "sv": 0.833,
+   "gaa": 3.55
+  }
+ ]
+}
